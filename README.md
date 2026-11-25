@@ -8,6 +8,7 @@ Each folder is one post. `style.py` holds the shared look.
 | Post | Folder |
 |---|---|
 | [When we talk about traffic violence](https://maxmautner.com/crashes) | [`2026-09-28-traffic-violence`](2026-09-28-traffic-violence) |
+| [California chose its housing shortage](https://maxmautner.com/infill) | [`2026-09-29-sprawl-infill`](2026-09-29-sprawl-infill) |
 | [1 in 4 new California homes is in someone's backyard](https://maxmautner.com/adus) | [`2026-10-02-backyard-homes`](2026-10-02-backyard-homes) |
 | [Driving 5 mph slower beats driving 5% less](https://maxmautner.com/slower) | [`2026-10-03-speed-and-miles`](2026-10-03-speed-and-miles) |
 | [How fast is a car, after you pay for it?](https://maxmautner.com/howfast) | [`2026-10-12-car-speed`](2026-10-12-car-speed) |
@@ -21,7 +22,7 @@ Each folder is one post. `style.py` holds the shared look.
 | [Bay Area transit gets an efficiency review. The 101 express lanes never got one.](https://maxmautner.com/rtm-oversight) | [`2026-11-05-rtm-oversight`](2026-11-05-rtm-oversight) |
 | [Caltrain's savings plan skips every saving big enough to matter](https://maxmautner.com/caltrain-efficiency) | [`2026-11-06-caltrain-efficiency`](2026-11-06-caltrain-efficiency) |
 | [Measure RTM gives BART ~$310 million a year. Its biggest savings depend on union contracts that end in June 2027.](https://maxmautner.com/bart-efficiency) | [`2026-11-11-bart-efficiency`](2026-11-11-bart-efficiency) |
-| [California chose its housing shortage](https://maxmautner.com/infill) | [`2026-09-29-sprawl-infill`](2026-09-29-sprawl-infill) |
+| [In the US, trains carry freight. In Japan, they carry people.](https://maxmautner.com/rail-freight) | [`2026-11-24-rail-freight`](2026-11-24-rail-freight) |
 
 ## Running a post's charts
 
@@ -44,4 +45,5 @@ Each post folder has its own README listing its inputs, sources, method, and lim
   links to that tag. Changes after publication show up in the history.
 - Data fetched from the web is committed under the post's `data/` folder with its fetch
   date, so charts reproduce exactly as published even after the source is revised.
-- Hand-entered numbers live in each post's `inputs.py`, next to their citations.
+- Hand-entered numbers live next to their citations, in each post's `inputs.py` (posts
+  through 2026-10-13) or `inputs/` folder (posts from 2026-10-17 on).
