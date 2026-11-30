@@ -23,6 +23,7 @@ Each folder is one post. `style.py` holds the shared look.
 | [Caltrain's savings plan skips every saving big enough to matter](https://maxmautner.com/caltrain-efficiency) | [`2026-11-06-caltrain-efficiency`](2026-11-06-caltrain-efficiency) |
 | [Measure RTM gives BART ~$310 million a year. Its biggest savings depend on union contracts that end in June 2027.](https://maxmautner.com/bart-efficiency) | [`2026-11-11-bart-efficiency`](2026-11-11-bart-efficiency) |
 | [In the US, trains carry freight. In Japan, they carry people.](https://maxmautner.com/rail-freight) | [`2026-11-24-rail-freight`](2026-11-24-rail-freight) |
+| [Darkness kills pedestrians](https://maxmautner.com/after-dark) | [`2026-11-28-after-dark`](2026-11-28-after-dark) |
 
 ## Running a post's charts
 
