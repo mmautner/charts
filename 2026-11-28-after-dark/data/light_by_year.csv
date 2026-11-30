@@ -1,0 +1,121 @@
+year,light,deaths,group
+2010,dark,3030,US
+2010,dawn or dusk,161,US
+2010,daylight,1092,US
+2010,unknown,19,US
+2011,dark,3204,US
+2011,dawn or dusk,162,US
+2011,daylight,1068,US
+2011,unknown,23,US
+2012,dark,3452,US
+2012,dawn or dusk,177,US
+2012,daylight,1168,US
+2012,unknown,21,US
+2013,dark,3405,US
+2013,dawn or dusk,181,US
+2013,daylight,1166,US
+2013,unknown,27,US
+2014,dark,3510,US
+2014,dawn or dusk,185,US
+2014,daylight,1191,US
+2014,unknown,24,US
+2015,dark,4040,US
+2015,dawn or dusk,188,US
+2015,daylight,1245,US
+2015,unknown,21,US
+2016,dark,4543,US
+2016,dawn or dusk,205,US
+2016,daylight,1311,US
+2016,unknown,21,US
+2017,dark,4522,US
+2017,dawn or dusk,235,US
+2017,daylight,1297,US
+2017,unknown,21,US
+2018,dark,4834,US
+2018,dawn or dusk,232,US
+2018,daylight,1277,US
+2018,unknown,31,US
+2019,dark,4719,US
+2019,dawn or dusk,237,US
+2019,daylight,1280,US
+2019,unknown,36,US
+2020,dark,4994,US
+2020,dawn or dusk,246,US
+2020,daylight,1278,US
+2020,unknown,47,US
+2021,dark,5712,US
+2021,dawn or dusk,247,US
+2021,daylight,1443,US
+2021,unknown,68,US
+2022,dark,5860,US
+2022,dawn or dusk,271,US
+2022,daylight,1408,US
+2022,unknown,54,US
+2023,dark,5636,US
+2023,dawn or dusk,278,US
+2023,daylight,1406,US
+2023,unknown,47,US
+2024,dark,5383,US
+2024,dawn or dusk,252,US
+2024,daylight,1401,US
+2024,unknown,44,US
+2010,dark,1962,"US without California, Texas and Florida"
+2010,dawn or dusk,97,"US without California, Texas and Florida"
+2010,daylight,790,"US without California, Texas and Florida"
+2010,unknown,17,"US without California, Texas and Florida"
+2011,dark,2050,"US without California, Texas and Florida"
+2011,dawn or dusk,119,"US without California, Texas and Florida"
+2011,daylight,725,"US without California, Texas and Florida"
+2011,unknown,15,"US without California, Texas and Florida"
+2012,dark,2253,"US without California, Texas and Florida"
+2012,dawn or dusk,112,"US without California, Texas and Florida"
+2012,daylight,822,"US without California, Texas and Florida"
+2012,unknown,19,"US without California, Texas and Florida"
+2013,dark,2146,"US without California, Texas and Florida"
+2013,dawn or dusk,109,"US without California, Texas and Florida"
+2013,daylight,790,"US without California, Texas and Florida"
+2013,unknown,21,"US without California, Texas and Florida"
+2014,dark,2174,"US without California, Texas and Florida"
+2014,dawn or dusk,126,"US without California, Texas and Florida"
+2014,daylight,816,"US without California, Texas and Florida"
+2014,unknown,18,"US without California, Texas and Florida"
+2015,dark,2520,"US without California, Texas and Florida"
+2015,dawn or dusk,114,"US without California, Texas and Florida"
+2015,daylight,848,"US without California, Texas and Florida"
+2015,unknown,15,"US without California, Texas and Florida"
+2016,dark,2803,"US without California, Texas and Florida"
+2016,dawn or dusk,123,"US without California, Texas and Florida"
+2016,daylight,876,"US without California, Texas and Florida"
+2016,unknown,17,"US without California, Texas and Florida"
+2017,dark,2853,"US without California, Texas and Florida"
+2017,dawn or dusk,149,"US without California, Texas and Florida"
+2017,daylight,856,"US without California, Texas and Florida"
+2017,unknown,15,"US without California, Texas and Florida"
+2018,dark,3070,"US without California, Texas and Florida"
+2018,dawn or dusk,129,"US without California, Texas and Florida"
+2018,daylight,852,"US without California, Texas and Florida"
+2018,unknown,23,"US without California, Texas and Florida"
+2019,dark,2836,"US without California, Texas and Florida"
+2019,dawn or dusk,150,"US without California, Texas and Florida"
+2019,daylight,883,"US without California, Texas and Florida"
+2019,unknown,29,"US without California, Texas and Florida"
+2020,dark,3090,"US without California, Texas and Florida"
+2020,dawn or dusk,161,"US without California, Texas and Florida"
+2020,daylight,876,"US without California, Texas and Florida"
+2020,unknown,42,"US without California, Texas and Florida"
+2021,dark,3445,"US without California, Texas and Florida"
+2021,dawn or dusk,155,"US without California, Texas and Florida"
+2021,daylight,1003,"US without California, Texas and Florida"
+2021,unknown,52,"US without California, Texas and Florida"
+2022,dark,3634,"US without California, Texas and Florida"
+2022,dawn or dusk,159,"US without California, Texas and Florida"
+2022,daylight,968,"US without California, Texas and Florida"
+2022,unknown,43,"US without California, Texas and Florida"
+2023,dark,3453,"US without California, Texas and Florida"
+2023,dawn or dusk,189,"US without California, Texas and Florida"
+2023,daylight,959,"US without California, Texas and Florida"
+2023,unknown,41,"US without California, Texas and Florida"
+2024,dark,3385,"US without California, Texas and Florida"
+2024,dawn or dusk,169,"US without California, Texas and Florida"
+2024,daylight,970,"US without California, Texas and Florida"
+2024,unknown,35,"US without California, Texas and Florida"

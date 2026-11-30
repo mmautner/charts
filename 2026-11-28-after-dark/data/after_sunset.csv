@@ -1,0 +1,49 @@
+group,hours_after_sunset,deaths
+US,0,8505
+US,1,8991
+US,2,6553
+US,3,5021
+US,4,3924
+US,5,3273
+US,6,2780
+US,7,2392
+US,8,2341
+US,9,2198
+US,10,2146
+US,11,2202
+US,12,2108
+US,13,1705
+US,14,1154
+US,15,1037
+US,16,1001
+US,17,951
+US,18,1066
+US,19,1170
+US,20,1161
+US,21,1157
+US,22,1335
+US,23,1555
+"US without California, Texas and Florida",0,5382
+"US without California, Texas and Florida",1,5714
+"US without California, Texas and Florida",2,4107
+"US without California, Texas and Florida",3,3120
+"US without California, Texas and Florida",4,2419
+"US without California, Texas and Florida",5,2028
+"US without California, Texas and Florida",6,1651
+"US without California, Texas and Florida",7,1422
+"US without California, Texas and Florida",8,1410
+"US without California, Texas and Florida",9,1237
+"US without California, Texas and Florida",10,1230
+"US without California, Texas and Florida",11,1295
+"US without California, Texas and Florida",12,1262
+"US without California, Texas and Florida",13,1206
+"US without California, Texas and Florida",14,798
+"US without California, Texas and Florida",15,701
+"US without California, Texas and Florida",16,672
+"US without California, Texas and Florida",17,684
+"US without California, Texas and Florida",18,728
+"US without California, Texas and Florida",19,844
+"US without California, Texas and Florida",20,815
+"US without California, Texas and Florida",21,816
+"US without California, Texas and Florida",22,916
+"US without California, Texas and Florida",23,1030

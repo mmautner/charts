@@ -1,0 +1,165 @@
+group,measure,value
+US,deaths 2010,4302.00
+US,deaths 2024,7080.00
+US,dark 2010,3030.00
+US,dark 2024,5383.00
+US,dark change 2010-24 %,77.66
+US,daylight 2010,1092.00
+US,daylight 2024,1401.00
+US,daylight change 2010-24 %,28.30
+US,share of 2010-24 rise after dark %,84.70
+US,dark share 2010 %,70.43
+US,dark share 2024 %,76.03
+"US without California, Texas and Florida",deaths 2010,2866.00
+"US without California, Texas and Florida",deaths 2024,4559.00
+"US without California, Texas and Florida",dark 2010,1962.00
+"US without California, Texas and Florida",dark 2024,3385.00
+"US without California, Texas and Florida",dark change 2010-24 %,72.53
+"US without California, Texas and Florida",daylight 2010,790.00
+"US without California, Texas and Florida",daylight 2024,970.00
+"US without California, Texas and Florida",daylight change 2010-24 %,22.78
+"US without California, Texas and Florida",share of 2010-24 rise after dark %,84.05
+"US without California, Texas and Florida",dark share 2010 %,68.46
+"US without California, Texas and Florida",dark share 2024 %,74.25
+US,"fall back: evening 5-8pm per day, week before",5.30
+US,"fall back: evening 5-8pm per day, week after",7.85
+US,"fall back: evening 5-8pm per day, weeks 2-4 after",7.84
+US,"fall back: evening 5-8pm per day, weeks 2-4 before",4.33
+US,"fall back: midday 9am-4pm per day, week before",2.30
+US,"fall back: midday 9am-4pm per day, week after",2.35
+US,"fall back: midday 9am-4pm per day, weeks 2-4 after",2.08
+US,"fall back: midday 9am-4pm per day, weeks 2-4 before",2.14
+US,"fall back: morning 5-8am per day, week before",3.43
+US,"fall back: morning 5-8am per day, week after",2.01
+US,"fall back: morning 5-8am per day, weeks 2-4 after",1.85
+US,"fall back: morning 5-8am per day, weeks 2-4 before",2.90
+US,"fall back: other hours per day, week before",10.80
+US,"fall back: other hours per day, week after",8.57
+US,"fall back: other hours per day, weeks 2-4 after",8.29
+US,"fall back: other hours per day, weeks 2-4 before",10.20
+US,"fall back: all hours per day, 3 weeks before",20.46
+US,"fall back: all hours per day, 3 weeks after",20.26
+US,"fall back: morning deaths (15 yrs total), week -1, dark",288.00
+US,"fall back: morning deaths (15 yrs total), week -1, daylight",30.00
+US,"fall back: morning deaths (15 yrs total), week -1, dawn or dusk",42.00
+US,"fall back: morning deaths (15 yrs total), week +0, dark",121.00
+US,"fall back: morning deaths (15 yrs total), week +0, daylight",51.00
+US,"fall back: morning deaths (15 yrs total), week +0, dawn or dusk",34.00
+US,"fall back: morning deaths (15 yrs total), week +1, dark",134.00
+US,"fall back: morning deaths (15 yrs total), week +1, daylight",41.00
+US,"fall back: morning deaths (15 yrs total), week +1, dawn or dusk",32.00
+US,"spring forward: evening 5-8pm per day, week before",4.24
+US,"spring forward: evening 5-8pm per day, week after",1.70
+US,"spring forward: evening 5-8pm per day, weeks 2-4 after",1.43
+US,"spring forward: evening 5-8pm per day, weeks 2-4 before",4.81
+US,"spring forward: midday 9am-4pm per day, week before",1.93
+US,"spring forward: midday 9am-4pm per day, week after",1.98
+US,"spring forward: midday 9am-4pm per day, weeks 2-4 after",1.80
+US,"spring forward: midday 9am-4pm per day, weeks 2-4 before",1.78
+US,"spring forward: morning 5-8am per day, week before",1.45
+US,"spring forward: morning 5-8am per day, week after",2.65
+US,"spring forward: morning 5-8am per day, weeks 2-4 after",1.89
+US,"spring forward: morning 5-8am per day, weeks 2-4 before",1.77
+US,"spring forward: other hours per day, week before",7.56
+US,"spring forward: other hours per day, week after",9.51
+US,"spring forward: other hours per day, weeks 2-4 after",8.66
+US,"spring forward: other hours per day, weeks 2-4 before",8.16
+US,"spring forward: all hours per day, 3 weeks before",16.11
+US,"spring forward: all hours per day, 3 weeks after",14.44
+US,"spring forward: morning deaths (15 yrs total), week -1, dark",89.00
+US,"spring forward: morning deaths (15 yrs total), week -1, daylight",33.00
+US,"spring forward: morning deaths (15 yrs total), week -1, dawn or dusk",29.00
+US,"spring forward: morning deaths (15 yrs total), week +0, dark",208.00
+US,"spring forward: morning deaths (15 yrs total), week +0, daylight",33.00
+US,"spring forward: morning deaths (15 yrs total), week +0, dawn or dusk",37.00
+US,"spring forward: morning deaths (15 yrs total), week +1, dark",140.00
+US,"spring forward: morning deaths (15 yrs total), week +1, daylight",33.00
+US,"spring forward: morning deaths (15 yrs total), week +1, dawn or dusk",28.00
+"US without California, Texas and Florida","fall back: evening 5-8pm per day, week before",3.43
+"US without California, Texas and Florida","fall back: evening 5-8pm per day, week after",5.20
+"US without California, Texas and Florida","fall back: evening 5-8pm per day, weeks 2-4 after",5.24
+"US without California, Texas and Florida","fall back: evening 5-8pm per day, weeks 2-4 before",2.87
+"US without California, Texas and Florida","fall back: midday 9am-4pm per day, week before",1.50
+"US without California, Texas and Florida","fall back: midday 9am-4pm per day, week after",1.73
+"US without California, Texas and Florida","fall back: midday 9am-4pm per day, weeks 2-4 after",1.43
+"US without California, Texas and Florida","fall back: midday 9am-4pm per day, weeks 2-4 before",1.52
+"US without California, Texas and Florida","fall back: morning 5-8am per day, week before",2.33
+"US without California, Texas and Florida","fall back: morning 5-8am per day, week after",1.31
+"US without California, Texas and Florida","fall back: morning 5-8am per day, weeks 2-4 after",1.20
+"US without California, Texas and Florida","fall back: morning 5-8am per day, weeks 2-4 before",1.93
+"US without California, Texas and Florida","fall back: other hours per day, week before",6.72
+"US without California, Texas and Florida","fall back: other hours per day, week after",5.60
+"US without California, Texas and Florida","fall back: other hours per day, weeks 2-4 after",5.12
+"US without California, Texas and Florida","fall back: other hours per day, weeks 2-4 before",6.57
+"US without California, Texas and Florida","fall back: all hours per day, 3 weeks before",13.30
+"US without California, Texas and Florida","fall back: all hours per day, 3 weeks after",13.16
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week -1, dark",196.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week -1, daylight",20.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week -1, dawn or dusk",29.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +0, dark",73.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +0, daylight",37.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +0, dawn or dusk",24.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +1, dark",92.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +1, daylight",28.00
+"US without California, Texas and Florida","fall back: morning deaths (15 yrs total), week +1, dawn or dusk",20.00
+"US without California, Texas and Florida","spring forward: evening 5-8pm per day, week before",2.67
+"US without California, Texas and Florida","spring forward: evening 5-8pm per day, week after",1.15
+"US without California, Texas and Florida","spring forward: evening 5-8pm per day, weeks 2-4 after",0.92
+"US without California, Texas and Florida","spring forward: evening 5-8pm per day, weeks 2-4 before",3.03
+"US without California, Texas and Florida","spring forward: midday 9am-4pm per day, week before",1.29
+"US without California, Texas and Florida","spring forward: midday 9am-4pm per day, week after",1.29
+"US without California, Texas and Florida","spring forward: midday 9am-4pm per day, weeks 2-4 after",1.15
+"US without California, Texas and Florida","spring forward: midday 9am-4pm per day, weeks 2-4 before",1.17
+"US without California, Texas and Florida","spring forward: morning 5-8am per day, week before",0.83
+"US without California, Texas and Florida","spring forward: morning 5-8am per day, week after",1.70
+"US without California, Texas and Florida","spring forward: morning 5-8am per day, weeks 2-4 after",1.04
+"US without California, Texas and Florida","spring forward: morning 5-8am per day, weeks 2-4 before",1.10
+"US without California, Texas and Florida","spring forward: other hours per day, week before",4.71
+"US without California, Texas and Florida","spring forward: other hours per day, week after",5.85
+"US without California, Texas and Florida","spring forward: other hours per day, weeks 2-4 after",5.26
+"US without California, Texas and Florida","spring forward: other hours per day, weeks 2-4 before",4.96
+"US without California, Texas and Florida","spring forward: all hours per day, 3 weeks before",10.05
+"US without California, Texas and Florida","spring forward: all hours per day, 3 weeks after",8.85
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week -1, dark",55.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week -1, daylight",17.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week -1, dawn or dusk",14.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +0, dark",133.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +0, daylight",22.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +0, dawn or dusk",23.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +1, dark",75.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +1, daylight",17.00
+"US without California, Texas and Florida","spring forward: morning deaths (15 yrs total), week +1, dawn or dusk",16.00
+US,share of deaths in the 3 hours after sunset %,36.59
+"US without California, Texas and Florida",share of deaths in the 3 hours after sunset %,36.65
+US,dark per million residents 2010,9.79
+US,dark per million residents 2024,15.83
+US,dark per million residents change 2010-24 %,61.65
+US,daylight per million residents 2010,3.53
+US,daylight per million residents 2024,4.12
+US,daylight per million residents change 2010-24 %,16.74
+"US without California, Texas and Florida",dark per million residents 2010,8.61
+"US without California, Texas and Florida",dark per million residents 2024,13.76
+"US without California, Texas and Florida",dark per million residents change 2010-24 %,59.85
+"US without California, Texas and Florida",daylight per million residents 2010,3.47
+"US without California, Texas and Florida",daylight per million residents 2024,3.94
+"US without California, Texas and Florida",daylight per million residents change 2010-24 %,13.76
+US,"fall back: deaths per day 17:00-18:00, week before",0.36
+US,"fall back: deaths per day 17:00-18:00, week after",2.43
+US,"fall back: deaths per day 17:00-18:00, ratio",6.71
+US,"spring forward: deaths per day 6:00-7:00, week before",0.51
+US,"spring forward: deaths per day 6:00-7:00, week after",1.22
+US,"spring forward: deaths per day 6:00-7:00, ratio",2.37
+"US without California, Texas and Florida","fall back: deaths per day 17:00-18:00, week before",0.25
+"US without California, Texas and Florida","fall back: deaths per day 17:00-18:00, week after",1.72
+"US without California, Texas and Florida","fall back: deaths per day 17:00-18:00, ratio",6.96
+"US without California, Texas and Florida","spring forward: deaths per day 6:00-7:00, week before",0.33
+"US without California, Texas and Florida","spring forward: deaths per day 6:00-7:00, week after",0.75
+"US without California, Texas and Florida","spring forward: deaths per day 6:00-7:00, ratio",2.26
+US,dark: share on roads posted 40 mph or more %,69.45
+US,dark: share on roads posted 25 mph or less %,6.51
+US,daylight: share on roads posted 40 mph or more %,47.85
+US,daylight: share on roads posted 25 mph or less %,21.44
+"US without California, Texas and Florida",dark: share on roads posted 40 mph or more %,66.38
+"US without California, Texas and Florida",dark: share on roads posted 25 mph or less %,8.50
+"US without California, Texas and Florida",daylight: share on roads posted 40 mph or more %,45.97
+"US without California, Texas and Florida",daylight: share on roads posted 25 mph or less %,23.71

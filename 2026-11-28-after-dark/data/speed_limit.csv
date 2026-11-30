@@ -1,0 +1,49 @@
+light,speed_limit,deaths,group
+dark,25 mph or less,3137,US
+dark,30-35 mph,11576,US
+dark,40-45 mph,16263,US
+dark,50-55 mph,8976,US
+dark,60 mph or more,8213,US
+dark,unknown,2078,US
+dawn or dusk,25 mph or less,325,US
+dawn or dusk,30-35 mph,657,US
+dawn or dusk,40-45 mph,704,US
+dawn or dusk,50-55 mph,346,US
+dawn or dusk,60 mph or more,224,US
+dawn or dusk,unknown,135,US
+daylight,25 mph or less,2593,US
+daylight,30-35 mph,3713,US
+daylight,40-45 mph,2825,US
+daylight,50-55 mph,1541,US
+daylight,60 mph or more,1420,US
+daylight,unknown,1254,US
+unknown,25 mph or less,18,US
+unknown,30-35 mph,53,US
+unknown,40-45 mph,53,US
+unknown,50-55 mph,50,US
+unknown,60 mph or more,31,US
+unknown,unknown,185,US
+dark,25 mph or less,2510,"US without California, Texas and Florida"
+dark,30-35 mph,7422,"US without California, Texas and Florida"
+dark,40-45 mph,9558,"US without California, Texas and Florida"
+dark,50-55 mph,6021,"US without California, Texas and Florida"
+dark,60 mph or more,4034,"US without California, Texas and Florida"
+dark,unknown,1544,"US without California, Texas and Florida"
+dawn or dusk,25 mph or less,255,"US without California, Texas and Florida"
+dawn or dusk,30-35 mph,410,"US without California, Texas and Florida"
+dawn or dusk,40-45 mph,372,"US without California, Texas and Florida"
+dawn or dusk,50-55 mph,240,"US without California, Texas and Florida"
+dawn or dusk,60 mph or more,126,"US without California, Texas and Florida"
+dawn or dusk,unknown,95,"US without California, Texas and Florida"
+daylight,25 mph or less,1934,"US without California, Texas and Florida"
+daylight,30-35 mph,2474,"US without California, Texas and Florida"
+daylight,40-45 mph,1723,"US without California, Texas and Florida"
+daylight,50-55 mph,1181,"US without California, Texas and Florida"
+daylight,60 mph or more,846,"US without California, Texas and Florida"
+daylight,unknown,933,"US without California, Texas and Florida"
+unknown,25 mph or less,15,"US without California, Texas and Florida"
+unknown,30-35 mph,39,"US without California, Texas and Florida"
+unknown,40-45 mph,26,"US without California, Texas and Florida"
+unknown,50-55 mph,36,"US without California, Texas and Florida"
+unknown,60 mph or more,21,"US without California, Texas and Florida"
+unknown,unknown,175,"US without California, Texas and Florida"

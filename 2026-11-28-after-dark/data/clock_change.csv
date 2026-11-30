@@ -1,0 +1,423 @@
+group,event,week,band,light,deaths,days
+US,fall back,-4,evening 5-8pm,dark,311,105
+US,fall back,-4,evening 5-8pm,dawn or dusk,56,105
+US,fall back,-4,evening 5-8pm,daylight,62,105
+US,fall back,-4,evening 5-8pm,unknown,2,105
+US,fall back,-4,midday 9am-4pm,daylight,240,105
+US,fall back,-4,midday 9am-4pm,unknown,3,105
+US,fall back,-4,morning 5-8am,dark,202,105
+US,fall back,-4,morning 5-8am,dawn or dusk,32,105
+US,fall back,-4,morning 5-8am,daylight,41,105
+US,fall back,-4,morning 5-8am,unknown,4,105
+US,fall back,-4,other hours,dark,990,105
+US,fall back,-4,other hours,dawn or dusk,6,105
+US,fall back,-4,other hours,daylight,59,105
+US,fall back,-4,other hours,unknown,3,105
+US,fall back,-3,evening 5-8pm,dark,353,105
+US,fall back,-3,evening 5-8pm,dawn or dusk,28,105
+US,fall back,-3,evening 5-8pm,daylight,52,105
+US,fall back,-3,midday 9am-4pm,dark,1,105
+US,fall back,-3,midday 9am-4pm,daylight,223,105
+US,fall back,-3,midday 9am-4pm,unknown,2,105
+US,fall back,-3,morning 5-8am,dark,233,105
+US,fall back,-3,morning 5-8am,dawn or dusk,37,105
+US,fall back,-3,morning 5-8am,daylight,33,105
+US,fall back,-3,morning 5-8am,unknown,1,105
+US,fall back,-3,other hours,dark,988,105
+US,fall back,-3,other hours,dawn or dusk,5,105
+US,fall back,-3,other hours,daylight,80,105
+US,fall back,-3,other hours,unknown,4,105
+US,fall back,-2,evening 5-8pm,dark,409,105
+US,fall back,-2,evening 5-8pm,dawn or dusk,37,105
+US,fall back,-2,evening 5-8pm,daylight,51,105
+US,fall back,-2,evening 5-8pm,unknown,2,105
+US,fall back,-2,midday 9am-4pm,dark,1,105
+US,fall back,-2,midday 9am-4pm,daylight,204,105
+US,fall back,-2,midday 9am-4pm,unknown,1,105
+US,fall back,-2,morning 5-8am,dark,251,105
+US,fall back,-2,morning 5-8am,dawn or dusk,41,105
+US,fall back,-2,morning 5-8am,daylight,35,105
+US,fall back,-2,morning 5-8am,unknown,2,105
+US,fall back,-2,other hours,dark,991,105
+US,fall back,-2,other hours,dawn or dusk,3,105
+US,fall back,-2,other hours,daylight,83,105
+US,fall back,-2,other hours,unknown,2,105
+US,fall back,-1,evening 5-8pm,dark,483,105
+US,fall back,-1,evening 5-8pm,dawn or dusk,41,105
+US,fall back,-1,evening 5-8pm,daylight,32,105
+US,fall back,-1,midday 9am-4pm,daylight,240,105
+US,fall back,-1,midday 9am-4pm,unknown,1,105
+US,fall back,-1,morning 5-8am,dark,288,105
+US,fall back,-1,morning 5-8am,dawn or dusk,42,105
+US,fall back,-1,morning 5-8am,daylight,30,105
+US,fall back,-1,other hours,dark,1044,105
+US,fall back,-1,other hours,dawn or dusk,4,105
+US,fall back,-1,other hours,daylight,84,105
+US,fall back,-1,other hours,unknown,2,105
+US,fall back,0,evening 5-8pm,dark,741,105
+US,fall back,0,evening 5-8pm,dawn or dusk,59,105
+US,fall back,0,evening 5-8pm,daylight,19,105
+US,fall back,0,evening 5-8pm,unknown,5,105
+US,fall back,0,midday 9am-4pm,dawn or dusk,1,105
+US,fall back,0,midday 9am-4pm,daylight,245,105
+US,fall back,0,midday 9am-4pm,unknown,1,105
+US,fall back,0,morning 5-8am,dark,121,105
+US,fall back,0,morning 5-8am,dawn or dusk,34,105
+US,fall back,0,morning 5-8am,daylight,51,105
+US,fall back,0,morning 5-8am,unknown,5,105
+US,fall back,0,other hours,dark,810,105
+US,fall back,0,other hours,dawn or dusk,10,105
+US,fall back,0,other hours,daylight,78,105
+US,fall back,0,other hours,unknown,2,105
+US,fall back,1,evening 5-8pm,dark,746,105
+US,fall back,1,evening 5-8pm,dawn or dusk,39,105
+US,fall back,1,evening 5-8pm,daylight,19,105
+US,fall back,1,evening 5-8pm,unknown,4,105
+US,fall back,1,midday 9am-4pm,daylight,234,105
+US,fall back,1,midday 9am-4pm,unknown,4,105
+US,fall back,1,morning 5-8am,dark,134,105
+US,fall back,1,morning 5-8am,dawn or dusk,32,105
+US,fall back,1,morning 5-8am,daylight,41,105
+US,fall back,1,morning 5-8am,unknown,2,105
+US,fall back,1,other hours,dark,791,105
+US,fall back,1,other hours,dawn or dusk,14,105
+US,fall back,1,other hours,daylight,79,105
+US,fall back,1,other hours,unknown,2,105
+US,fall back,2,evening 5-8pm,dark,777,105
+US,fall back,2,evening 5-8pm,dawn or dusk,33,105
+US,fall back,2,evening 5-8pm,daylight,17,105
+US,fall back,2,evening 5-8pm,unknown,6,105
+US,fall back,2,midday 9am-4pm,daylight,184,105
+US,fall back,2,midday 9am-4pm,unknown,4,105
+US,fall back,2,morning 5-8am,dark,132,105
+US,fall back,2,morning 5-8am,dawn or dusk,21,105
+US,fall back,2,morning 5-8am,daylight,33,105
+US,fall back,2,morning 5-8am,unknown,1,105
+US,fall back,2,other hours,dark,782,105
+US,fall back,2,other hours,dawn or dusk,15,105
+US,fall back,2,other hours,daylight,52,105
+US,fall back,2,other hours,unknown,2,105
+US,fall back,3,evening 5-8pm,dark,780,105
+US,fall back,3,evening 5-8pm,dawn or dusk,34,105
+US,fall back,3,evening 5-8pm,daylight,14,105
+US,fall back,3,evening 5-8pm,unknown,2,105
+US,fall back,3,midday 9am-4pm,daylight,226,105
+US,fall back,3,midday 9am-4pm,unknown,3,105
+US,fall back,3,morning 5-8am,dark,136,105
+US,fall back,3,morning 5-8am,dawn or dusk,23,105
+US,fall back,3,morning 5-8am,daylight,24,105
+US,fall back,3,morning 5-8am,unknown,3,105
+US,fall back,3,other hours,dark,785,105
+US,fall back,3,other hours,dawn or dusk,18,105
+US,fall back,3,other hours,daylight,68,105
+US,fall back,3,other hours,unknown,2,105
+US,spring forward,-4,evening 5-8pm,dark,462,105
+US,spring forward,-4,evening 5-8pm,dawn or dusk,30,105
+US,spring forward,-4,evening 5-8pm,daylight,50,105
+US,spring forward,-4,evening 5-8pm,unknown,1,105
+US,spring forward,-4,midday 9am-4pm,daylight,182,105
+US,spring forward,-4,midday 9am-4pm,unknown,1,105
+US,spring forward,-4,morning 5-8am,dark,148,105
+US,spring forward,-4,morning 5-8am,dawn or dusk,33,105
+US,spring forward,-4,morning 5-8am,daylight,30,105
+US,spring forward,-4,morning 5-8am,unknown,1,105
+US,spring forward,-4,other hours,dark,734,105
+US,spring forward,-4,other hours,dawn or dusk,3,105
+US,spring forward,-4,other hours,daylight,44,105
+US,spring forward,-4,other hours,unknown,2,105
+US,spring forward,-3,evening 5-8pm,dark,421,105
+US,spring forward,-3,evening 5-8pm,dawn or dusk,41,105
+US,spring forward,-3,evening 5-8pm,daylight,36,105
+US,spring forward,-3,evening 5-8pm,unknown,1,105
+US,spring forward,-3,midday 9am-4pm,daylight,189,105
+US,spring forward,-3,midday 9am-4pm,unknown,1,105
+US,spring forward,-3,morning 5-8am,dark,120,105
+US,spring forward,-3,morning 5-8am,dawn or dusk,11,105
+US,spring forward,-3,morning 5-8am,daylight,33,105
+US,spring forward,-3,other hours,dark,782,105
+US,spring forward,-3,other hours,dawn or dusk,5,105
+US,spring forward,-3,other hours,daylight,58,105
+US,spring forward,-3,other hours,unknown,4,105
+US,spring forward,-2,evening 5-8pm,dark,395,105
+US,spring forward,-2,evening 5-8pm,dawn or dusk,34,105
+US,spring forward,-2,evening 5-8pm,daylight,41,105
+US,spring forward,-2,evening 5-8pm,unknown,2,105
+US,spring forward,-2,midday 9am-4pm,daylight,187,105
+US,spring forward,-2,morning 5-8am,dark,112,105
+US,spring forward,-2,morning 5-8am,dawn or dusk,25,105
+US,spring forward,-2,morning 5-8am,daylight,45,105
+US,spring forward,-2,morning 5-8am,unknown,1,105
+US,spring forward,-2,other hours,dark,867,105
+US,spring forward,-2,other hours,dawn or dusk,1,105
+US,spring forward,-2,other hours,daylight,66,105
+US,spring forward,-2,other hours,unknown,4,105
+US,spring forward,-1,evening 5-8pm,dark,383,105
+US,spring forward,-1,evening 5-8pm,dawn or dusk,24,105
+US,spring forward,-1,evening 5-8pm,daylight,36,105
+US,spring forward,-1,evening 5-8pm,unknown,2,105
+US,spring forward,-1,midday 9am-4pm,daylight,203,105
+US,spring forward,-1,morning 5-8am,dark,89,105
+US,spring forward,-1,morning 5-8am,dawn or dusk,29,105
+US,spring forward,-1,morning 5-8am,daylight,33,105
+US,spring forward,-1,morning 5-8am,unknown,1,105
+US,spring forward,-1,other hours,dark,728,105
+US,spring forward,-1,other hours,dawn or dusk,2,105
+US,spring forward,-1,other hours,daylight,62,105
+US,spring forward,-1,other hours,unknown,2,105
+US,spring forward,0,evening 5-8pm,dark,86,105
+US,spring forward,0,evening 5-8pm,dawn or dusk,22,105
+US,spring forward,0,evening 5-8pm,daylight,70,105
+US,spring forward,0,midday 9am-4pm,daylight,208,105
+US,spring forward,0,morning 5-8am,dark,208,105
+US,spring forward,0,morning 5-8am,dawn or dusk,37,105
+US,spring forward,0,morning 5-8am,daylight,33,105
+US,spring forward,0,other hours,dark,918,105
+US,spring forward,0,other hours,dawn or dusk,5,105
+US,spring forward,0,other hours,daylight,75,105
+US,spring forward,0,other hours,unknown,1,105
+US,spring forward,1,evening 5-8pm,dark,71,105
+US,spring forward,1,evening 5-8pm,dawn or dusk,22,105
+US,spring forward,1,evening 5-8pm,daylight,52,105
+US,spring forward,1,evening 5-8pm,unknown,2,105
+US,spring forward,1,midday 9am-4pm,daylight,204,105
+US,spring forward,1,morning 5-8am,dark,140,105
+US,spring forward,1,morning 5-8am,dawn or dusk,28,105
+US,spring forward,1,morning 5-8am,daylight,33,105
+US,spring forward,1,other hours,dark,795,105
+US,spring forward,1,other hours,dawn or dusk,3,105
+US,spring forward,1,other hours,daylight,62,105
+US,spring forward,2,evening 5-8pm,dark,62,105
+US,spring forward,2,evening 5-8pm,dawn or dusk,12,105
+US,spring forward,2,evening 5-8pm,daylight,76,105
+US,spring forward,2,midday 9am-4pm,daylight,198,105
+US,spring forward,2,midday 9am-4pm,unknown,2,105
+US,spring forward,2,morning 5-8am,dark,155,105
+US,spring forward,2,morning 5-8am,dawn or dusk,18,105
+US,spring forward,2,morning 5-8am,daylight,30,105
+US,spring forward,2,morning 5-8am,unknown,3,105
+US,spring forward,2,other hours,dark,846,105
+US,spring forward,2,other hours,dawn or dusk,4,105
+US,spring forward,2,other hours,daylight,68,105
+US,spring forward,3,evening 5-8pm,dark,46,105
+US,spring forward,3,evening 5-8pm,dawn or dusk,20,105
+US,spring forward,3,evening 5-8pm,daylight,86,105
+US,spring forward,3,evening 5-8pm,unknown,3,105
+US,spring forward,3,midday 9am-4pm,dark,1,105
+US,spring forward,3,midday 9am-4pm,daylight,161,105
+US,spring forward,3,midday 9am-4pm,unknown,1,105
+US,spring forward,3,morning 5-8am,dark,120,105
+US,spring forward,3,morning 5-8am,dawn or dusk,27,105
+US,spring forward,3,morning 5-8am,daylight,38,105
+US,spring forward,3,morning 5-8am,unknown,4,105
+US,spring forward,3,other hours,dark,888,105
+US,spring forward,3,other hours,dawn or dusk,11,105
+US,spring forward,3,other hours,daylight,50,105
+US,spring forward,3,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,-4,evening 5-8pm,dark,214,105
+"US without California, Texas and Florida",fall back,-4,evening 5-8pm,dawn or dusk,36,105
+"US without California, Texas and Florida",fall back,-4,evening 5-8pm,daylight,51,105
+"US without California, Texas and Florida",fall back,-4,evening 5-8pm,unknown,1,105
+"US without California, Texas and Florida",fall back,-4,midday 9am-4pm,daylight,173,105
+"US without California, Texas and Florida",fall back,-4,midday 9am-4pm,unknown,3,105
+"US without California, Texas and Florida",fall back,-4,morning 5-8am,dark,131,105
+"US without California, Texas and Florida",fall back,-4,morning 5-8am,dawn or dusk,22,105
+"US without California, Texas and Florida",fall back,-4,morning 5-8am,daylight,31,105
+"US without California, Texas and Florida",fall back,-4,morning 5-8am,unknown,2,105
+"US without California, Texas and Florida",fall back,-4,other hours,dark,627,105
+"US without California, Texas and Florida",fall back,-4,other hours,dawn or dusk,5,105
+"US without California, Texas and Florida",fall back,-4,other hours,daylight,37,105
+"US without California, Texas and Florida",fall back,-4,other hours,unknown,3,105
+"US without California, Texas and Florida",fall back,-3,evening 5-8pm,dark,228,105
+"US without California, Texas and Florida",fall back,-3,evening 5-8pm,dawn or dusk,16,105
+"US without California, Texas and Florida",fall back,-3,evening 5-8pm,daylight,33,105
+"US without California, Texas and Florida",fall back,-3,midday 9am-4pm,dark,1,105
+"US without California, Texas and Florida",fall back,-3,midday 9am-4pm,daylight,150,105
+"US without California, Texas and Florida",fall back,-3,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",fall back,-3,morning 5-8am,dark,151,105
+"US without California, Texas and Florida",fall back,-3,morning 5-8am,dawn or dusk,24,105
+"US without California, Texas and Florida",fall back,-3,morning 5-8am,daylight,20,105
+"US without California, Texas and Florida",fall back,-3,other hours,dark,630,105
+"US without California, Texas and Florida",fall back,-3,other hours,dawn or dusk,3,105
+"US without California, Texas and Florida",fall back,-3,other hours,daylight,61,105
+"US without California, Texas and Florida",fall back,-3,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,-2,evening 5-8pm,dark,268,105
+"US without California, Texas and Florida",fall back,-2,evening 5-8pm,dawn or dusk,24,105
+"US without California, Texas and Florida",fall back,-2,evening 5-8pm,daylight,33,105
+"US without California, Texas and Florida",fall back,-2,evening 5-8pm,unknown,1,105
+"US without California, Texas and Florida",fall back,-2,midday 9am-4pm,dark,1,105
+"US without California, Texas and Florida",fall back,-2,midday 9am-4pm,daylight,148,105
+"US without California, Texas and Florida",fall back,-2,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",fall back,-2,morning 5-8am,dark,170,105
+"US without California, Texas and Florida",fall back,-2,morning 5-8am,dawn or dusk,34,105
+"US without California, Texas and Florida",fall back,-2,morning 5-8am,daylight,20,105
+"US without California, Texas and Florida",fall back,-2,morning 5-8am,unknown,2,105
+"US without California, Texas and Florida",fall back,-2,other hours,dark,643,105
+"US without California, Texas and Florida",fall back,-2,other hours,dawn or dusk,2,105
+"US without California, Texas and Florida",fall back,-2,other hours,daylight,53,105
+"US without California, Texas and Florida",fall back,-2,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,-1,evening 5-8pm,dark,320,105
+"US without California, Texas and Florida",fall back,-1,evening 5-8pm,dawn or dusk,23,105
+"US without California, Texas and Florida",fall back,-1,evening 5-8pm,daylight,17,105
+"US without California, Texas and Florida",fall back,-1,midday 9am-4pm,daylight,156,105
+"US without California, Texas and Florida",fall back,-1,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",fall back,-1,morning 5-8am,dark,196,105
+"US without California, Texas and Florida",fall back,-1,morning 5-8am,dawn or dusk,29,105
+"US without California, Texas and Florida",fall back,-1,morning 5-8am,daylight,20,105
+"US without California, Texas and Florida",fall back,-1,other hours,dark,641,105
+"US without California, Texas and Florida",fall back,-1,other hours,dawn or dusk,3,105
+"US without California, Texas and Florida",fall back,-1,other hours,daylight,60,105
+"US without California, Texas and Florida",fall back,-1,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,0,evening 5-8pm,dark,492,105
+"US without California, Texas and Florida",fall back,0,evening 5-8pm,dawn or dusk,37,105
+"US without California, Texas and Florida",fall back,0,evening 5-8pm,daylight,12,105
+"US without California, Texas and Florida",fall back,0,evening 5-8pm,unknown,5,105
+"US without California, Texas and Florida",fall back,0,midday 9am-4pm,dawn or dusk,1,105
+"US without California, Texas and Florida",fall back,0,midday 9am-4pm,daylight,180,105
+"US without California, Texas and Florida",fall back,0,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",fall back,0,morning 5-8am,dark,73,105
+"US without California, Texas and Florida",fall back,0,morning 5-8am,dawn or dusk,24,105
+"US without California, Texas and Florida",fall back,0,morning 5-8am,daylight,37,105
+"US without California, Texas and Florida",fall back,0,morning 5-8am,unknown,4,105
+"US without California, Texas and Florida",fall back,0,other hours,dark,522,105
+"US without California, Texas and Florida",fall back,0,other hours,dawn or dusk,8,105
+"US without California, Texas and Florida",fall back,0,other hours,daylight,56,105
+"US without California, Texas and Florida",fall back,0,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,1,evening 5-8pm,dark,480,105
+"US without California, Texas and Florida",fall back,1,evening 5-8pm,dawn or dusk,25,105
+"US without California, Texas and Florida",fall back,1,evening 5-8pm,daylight,10,105
+"US without California, Texas and Florida",fall back,1,evening 5-8pm,unknown,3,105
+"US without California, Texas and Florida",fall back,1,midday 9am-4pm,daylight,165,105
+"US without California, Texas and Florida",fall back,1,morning 5-8am,dark,92,105
+"US without California, Texas and Florida",fall back,1,morning 5-8am,dawn or dusk,20,105
+"US without California, Texas and Florida",fall back,1,morning 5-8am,daylight,28,105
+"US without California, Texas and Florida",fall back,1,morning 5-8am,unknown,2,105
+"US without California, Texas and Florida",fall back,1,other hours,dark,486,105
+"US without California, Texas and Florida",fall back,1,other hours,dawn or dusk,9,105
+"US without California, Texas and Florida",fall back,1,other hours,daylight,54,105
+"US without California, Texas and Florida",fall back,1,other hours,unknown,2,105
+"US without California, Texas and Florida",fall back,2,evening 5-8pm,dark,529,105
+"US without California, Texas and Florida",fall back,2,evening 5-8pm,dawn or dusk,18,105
+"US without California, Texas and Florida",fall back,2,evening 5-8pm,daylight,10,105
+"US without California, Texas and Florida",fall back,2,evening 5-8pm,unknown,5,105
+"US without California, Texas and Florida",fall back,2,midday 9am-4pm,daylight,119,105
+"US without California, Texas and Florida",fall back,2,midday 9am-4pm,unknown,3,105
+"US without California, Texas and Florida",fall back,2,morning 5-8am,dark,83,105
+"US without California, Texas and Florida",fall back,2,morning 5-8am,dawn or dusk,11,105
+"US without California, Texas and Florida",fall back,2,morning 5-8am,daylight,19,105
+"US without California, Texas and Florida",fall back,2,morning 5-8am,unknown,1,105
+"US without California, Texas and Florida",fall back,2,other hours,dark,475,105
+"US without California, Texas and Florida",fall back,2,other hours,dawn or dusk,9,105
+"US without California, Texas and Florida",fall back,2,other hours,daylight,31,105
+"US without California, Texas and Florida",fall back,2,other hours,unknown,1,105
+"US without California, Texas and Florida",fall back,3,evening 5-8pm,dark,540,105
+"US without California, Texas and Florida",fall back,3,evening 5-8pm,dawn or dusk,18,105
+"US without California, Texas and Florida",fall back,3,evening 5-8pm,daylight,12,105
+"US without California, Texas and Florida",fall back,3,midday 9am-4pm,daylight,160,105
+"US without California, Texas and Florida",fall back,3,midday 9am-4pm,unknown,2,105
+"US without California, Texas and Florida",fall back,3,morning 5-8am,dark,89,105
+"US without California, Texas and Florida",fall back,3,morning 5-8am,dawn or dusk,14,105
+"US without California, Texas and Florida",fall back,3,morning 5-8am,daylight,17,105
+"US without California, Texas and Florida",fall back,3,morning 5-8am,unknown,3,105
+"US without California, Texas and Florida",fall back,3,other hours,dark,488,105
+"US without California, Texas and Florida",fall back,3,other hours,dawn or dusk,14,105
+"US without California, Texas and Florida",fall back,3,other hours,daylight,42,105
+"US without California, Texas and Florida",fall back,3,other hours,unknown,1,105
+"US without California, Texas and Florida",spring forward,-4,evening 5-8pm,dark,287,105
+"US without California, Texas and Florida",spring forward,-4,evening 5-8pm,dawn or dusk,15,105
+"US without California, Texas and Florida",spring forward,-4,evening 5-8pm,daylight,29,105
+"US without California, Texas and Florida",spring forward,-4,evening 5-8pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,-4,midday 9am-4pm,daylight,118,105
+"US without California, Texas and Florida",spring forward,-4,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,-4,morning 5-8am,dark,99,105
+"US without California, Texas and Florida",spring forward,-4,morning 5-8am,dawn or dusk,23,105
+"US without California, Texas and Florida",spring forward,-4,morning 5-8am,daylight,16,105
+"US without California, Texas and Florida",spring forward,-4,morning 5-8am,unknown,1,105
+"US without California, Texas and Florida",spring forward,-4,other hours,dark,441,105
+"US without California, Texas and Florida",spring forward,-4,other hours,dawn or dusk,3,105
+"US without California, Texas and Florida",spring forward,-4,other hours,daylight,30,105
+"US without California, Texas and Florida",spring forward,-4,other hours,unknown,1,105
+"US without California, Texas and Florida",spring forward,-3,evening 5-8pm,dark,272,105
+"US without California, Texas and Florida",spring forward,-3,evening 5-8pm,dawn or dusk,23,105
+"US without California, Texas and Florida",spring forward,-3,evening 5-8pm,daylight,19,105
+"US without California, Texas and Florida",spring forward,-3,evening 5-8pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,-3,midday 9am-4pm,daylight,132,105
+"US without California, Texas and Florida",spring forward,-3,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,-3,morning 5-8am,dark,69,105
+"US without California, Texas and Florida",spring forward,-3,morning 5-8am,dawn or dusk,9,105
+"US without California, Texas and Florida",spring forward,-3,morning 5-8am,daylight,19,105
+"US without California, Texas and Florida",spring forward,-3,other hours,dark,464,105
+"US without California, Texas and Florida",spring forward,-3,other hours,dawn or dusk,4,105
+"US without California, Texas and Florida",spring forward,-3,other hours,daylight,38,105
+"US without California, Texas and Florida",spring forward,-3,other hours,unknown,3,105
+"US without California, Texas and Florida",spring forward,-2,evening 5-8pm,dark,254,105
+"US without California, Texas and Florida",spring forward,-2,evening 5-8pm,dawn or dusk,23,105
+"US without California, Texas and Florida",spring forward,-2,evening 5-8pm,daylight,27,105
+"US without California, Texas and Florida",spring forward,-2,evening 5-8pm,unknown,2,105
+"US without California, Texas and Florida",spring forward,-2,midday 9am-4pm,daylight,118,105
+"US without California, Texas and Florida",spring forward,-2,morning 5-8am,dark,68,105
+"US without California, Texas and Florida",spring forward,-2,morning 5-8am,dawn or dusk,13,105
+"US without California, Texas and Florida",spring forward,-2,morning 5-8am,daylight,31,105
+"US without California, Texas and Florida",spring forward,-2,other hours,dark,520,105
+"US without California, Texas and Florida",spring forward,-2,other hours,dawn or dusk,1,105
+"US without California, Texas and Florida",spring forward,-2,other hours,daylight,54,105
+"US without California, Texas and Florida",spring forward,-2,other hours,unknown,4,105
+"US without California, Texas and Florida",spring forward,-1,evening 5-8pm,dark,246,105
+"US without California, Texas and Florida",spring forward,-1,evening 5-8pm,dawn or dusk,10,105
+"US without California, Texas and Florida",spring forward,-1,evening 5-8pm,daylight,22,105
+"US without California, Texas and Florida",spring forward,-1,evening 5-8pm,unknown,2,105
+"US without California, Texas and Florida",spring forward,-1,midday 9am-4pm,daylight,135,105
+"US without California, Texas and Florida",spring forward,-1,morning 5-8am,dark,55,105
+"US without California, Texas and Florida",spring forward,-1,morning 5-8am,dawn or dusk,14,105
+"US without California, Texas and Florida",spring forward,-1,morning 5-8am,daylight,17,105
+"US without California, Texas and Florida",spring forward,-1,morning 5-8am,unknown,1,105
+"US without California, Texas and Florida",spring forward,-1,other hours,dark,448,105
+"US without California, Texas and Florida",spring forward,-1,other hours,dawn or dusk,2,105
+"US without California, Texas and Florida",spring forward,-1,other hours,daylight,43,105
+"US without California, Texas and Florida",spring forward,-1,other hours,unknown,2,105
+"US without California, Texas and Florida",spring forward,0,evening 5-8pm,dark,58,105
+"US without California, Texas and Florida",spring forward,0,evening 5-8pm,dawn or dusk,15,105
+"US without California, Texas and Florida",spring forward,0,evening 5-8pm,daylight,48,105
+"US without California, Texas and Florida",spring forward,0,midday 9am-4pm,daylight,135,105
+"US without California, Texas and Florida",spring forward,0,morning 5-8am,dark,133,105
+"US without California, Texas and Florida",spring forward,0,morning 5-8am,dawn or dusk,23,105
+"US without California, Texas and Florida",spring forward,0,morning 5-8am,daylight,22,105
+"US without California, Texas and Florida",spring forward,0,other hours,dark,560,105
+"US without California, Texas and Florida",spring forward,0,other hours,dawn or dusk,4,105
+"US without California, Texas and Florida",spring forward,0,other hours,daylight,50,105
+"US without California, Texas and Florida",spring forward,1,evening 5-8pm,dark,37,105
+"US without California, Texas and Florida",spring forward,1,evening 5-8pm,dawn or dusk,12,105
+"US without California, Texas and Florida",spring forward,1,evening 5-8pm,daylight,38,105
+"US without California, Texas and Florida",spring forward,1,evening 5-8pm,unknown,2,105
+"US without California, Texas and Florida",spring forward,1,midday 9am-4pm,daylight,140,105
+"US without California, Texas and Florida",spring forward,1,morning 5-8am,dark,75,105
+"US without California, Texas and Florida",spring forward,1,morning 5-8am,dawn or dusk,16,105
+"US without California, Texas and Florida",spring forward,1,morning 5-8am,daylight,17,105
+"US without California, Texas and Florida",spring forward,1,other hours,dark,474,105
+"US without California, Texas and Florida",spring forward,1,other hours,dawn or dusk,1,105
+"US without California, Texas and Florida",spring forward,1,other hours,daylight,41,105
+"US without California, Texas and Florida",spring forward,2,evening 5-8pm,dark,46,105
+"US without California, Texas and Florida",spring forward,2,evening 5-8pm,dawn or dusk,9,105
+"US without California, Texas and Florida",spring forward,2,evening 5-8pm,daylight,47,105
+"US without California, Texas and Florida",spring forward,2,midday 9am-4pm,daylight,125,105
+"US without California, Texas and Florida",spring forward,2,midday 9am-4pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,2,morning 5-8am,dark,82,105
+"US without California, Texas and Florida",spring forward,2,morning 5-8am,dawn or dusk,13,105
+"US without California, Texas and Florida",spring forward,2,morning 5-8am,daylight,17,105
+"US without California, Texas and Florida",spring forward,2,morning 5-8am,unknown,2,105
+"US without California, Texas and Florida",spring forward,2,other hours,dark,494,105
+"US without California, Texas and Florida",spring forward,2,other hours,dawn or dusk,3,105
+"US without California, Texas and Florida",spring forward,2,other hours,daylight,48,105
+"US without California, Texas and Florida",spring forward,3,evening 5-8pm,dark,33,105
+"US without California, Texas and Florida",spring forward,3,evening 5-8pm,dawn or dusk,11,105
+"US without California, Texas and Florida",spring forward,3,evening 5-8pm,daylight,54,105
+"US without California, Texas and Florida",spring forward,3,evening 5-8pm,unknown,1,105
+"US without California, Texas and Florida",spring forward,3,midday 9am-4pm,dark,1,105
+"US without California, Texas and Florida",spring forward,3,midday 9am-4pm,daylight,94,105
+"US without California, Texas and Florida",spring forward,3,morning 5-8am,dark,67,105
+"US without California, Texas and Florida",spring forward,3,morning 5-8am,dawn or dusk,16,105
+"US without California, Texas and Florida",spring forward,3,morning 5-8am,daylight,22,105
+"US without California, Texas and Florida",spring forward,3,morning 5-8am,unknown,2,105
+"US without California, Texas and Florida",spring forward,3,other hours,dark,559,105
+"US without California, Texas and Florida",spring forward,3,other hours,dawn or dusk,3,105
+"US without California, Texas and Florida",spring forward,3,other hours,daylight,33,105
+"US without California, Texas and Florida",spring forward,3,other hours,unknown,2,105

@@ -1,0 +1,5 @@
+event,week,sunrise_hour,sunset_hour
+fall back,-1,7.539,18.275
+fall back,0,6.695,17.199
+spring forward,-1,6.603,18.212
+spring forward,0,7.402,19.281
