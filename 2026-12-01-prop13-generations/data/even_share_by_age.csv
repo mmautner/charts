@@ -1,0 +1,57 @@
+state,age,dollars,se,n,thin
+California,Under 35,894.5684,47.0739,27461,False
+California,35-44,1050.6872,30.7247,58734,False
+California,45-54,632.0902,27.4938,72144,False
+California,55-64,-76.5003,25.7289,92252,False
+California,65-74,-762.3275,28.5942,91663,False
+California,75-84,-1271.2215,39.6881,51861,False
+California,85+,-1747.7125,64.7897,17769,False
+Massachusetts,Under 35,-22.8645,78.7537,7219,False
+Massachusetts,35-44,44.4079,58.2298,13471,False
+Massachusetts,45-54,84.7762,54.2787,16285,False
+Massachusetts,55-64,0.5004,49.4026,21706,False
+Massachusetts,65-74,-18.6865,52.3593,20377,False
+Massachusetts,75-84,-69.5452,66.5471,10690,False
+Massachusetts,85+,-317.612,129.8917,3460,False
+Washington,Under 35,19.9596,50.4097,9926,False
+Washington,35-44,20.0809,43.4943,17218,False
+Washington,45-54,48.7306,43.3557,18092,False
+Washington,55-64,80.8184,39.5623,22499,False
+Washington,65-74,-63.1781,38.4331,24132,False
+Washington,75-84,-136.3917,44.5467,12632,False
+Washington,85+,-236.2071,103.1148,3336,False
+Colorado,Under 35,162.9564,42.9766,8922,False
+Colorado,35-44,78.7712,35.9265,14287,False
+Colorado,45-54,46.0442,38.6932,14748,False
+Colorado,55-64,-1.7774,31.5409,17714,False
+Colorado,65-74,-147.3253,34.3186,18377,False
+Colorado,75-84,-182.249,45.1441,9173,False
+Colorado,85+,-60.7388,87.6241,2572,False
+New York,Under 35,1.7823,70.879,18876,False
+New York,35-44,284.6507,60.4167,33168,False
+New York,45-54,248.3753,58.2298,41083,False
+New York,55-64,104.1823,52.3565,57233,False
+New York,65-74,-125.5104,49.5739,55546,False
+New York,75-84,-500.1823,76.3174,30484,False
+New York,85+,-859.947,128.9555,10821,False
+New Jersey,Under 35,201.127,73.6608,8615,False
+New Jersey,35-44,-169.2113,74.9822,17477,False
+New Jersey,45-54,12.3438,67.2713,21656,False
+New Jersey,55-64,100.362,63.5367,28310,False
+New Jersey,65-74,-2.2157,66.2658,25771,False
+New Jersey,75-84,-136.4394,73.5639,14313,False
+New Jersey,85+,-25.8798,144.4189,4916,False
+Oregon,Under 35,32.125,48.7082,4738,False
+Oregon,35-44,133.3027,41.0829,8751,False
+Oregon,45-54,4.5858,50.9468,9432,False
+Oregon,55-64,-40.8551,43.9091,11817,False
+Oregon,65-74,-77.5172,38.1364,14491,False
+Oregon,75-84,-4.3744,42.8938,7680,False
+Oregon,85+,-18.212,81.9938,2068,False
+Six other states combined,Under 35,60.6281,27.0062,58296,False
+Six other states combined,35-44,88.5732,25.4302,104372,False
+Six other states combined,45-54,107.5877,23.0878,121296,False
+Six other states combined,55-64,62.2666,24.2942,159279,False
+Six other states combined,65-74,-78.8608,22.4769,158694,False
+Six other states combined,75-84,-246.9563,29.79,84972,False
+Six other states combined,85+,-418.4075,62.9312,27173,False
