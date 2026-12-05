@@ -1,0 +1,2408 @@
+date,key,pct_of_2019,system
+2019-12-01,00040CR,100.0,Sounder (Seattle)
+2020-01-01,00040CR,99.25,Sounder (Seattle)
+2020-02-01,00040CR,100.45,Sounder (Seattle)
+2020-03-01,00040CR,95.63,Sounder (Seattle)
+2020-04-01,00040CR,87.41,Sounder (Seattle)
+2020-05-01,00040CR,79.49,Sounder (Seattle)
+2020-06-01,00040CR,72.44,Sounder (Seattle)
+2020-07-01,00040CR,64.81,Sounder (Seattle)
+2020-08-01,00040CR,57.04,Sounder (Seattle)
+2020-09-01,00040CR,49.67,Sounder (Seattle)
+2020-10-01,00040CR,41.18,Sounder (Seattle)
+2020-11-01,00040CR,34.1,Sounder (Seattle)
+2020-12-01,00040CR,27.45,Sounder (Seattle)
+2021-01-01,00040CR,20.02,Sounder (Seattle)
+2021-02-01,00040CR,12.91,Sounder (Seattle)
+2021-03-01,00040CR,10.7,Sounder (Seattle)
+2021-04-01,00040CR,11.2,Sounder (Seattle)
+2021-05-01,00040CR,11.61,Sounder (Seattle)
+2021-06-01,00040CR,12.05,Sounder (Seattle)
+2021-07-01,00040CR,12.55,Sounder (Seattle)
+2021-08-01,00040CR,13.12,Sounder (Seattle)
+2021-09-01,00040CR,13.78,Sounder (Seattle)
+2021-10-01,00040CR,14.46,Sounder (Seattle)
+2021-11-01,00040CR,15.35,Sounder (Seattle)
+2021-12-01,00040CR,15.92,Sounder (Seattle)
+2022-01-01,00040CR,16.45,Sounder (Seattle)
+2022-02-01,00040CR,17.09,Sounder (Seattle)
+2022-03-01,00040CR,18.05,Sounder (Seattle)
+2022-04-01,00040CR,19.04,Sounder (Seattle)
+2022-05-01,00040CR,20.24,Sounder (Seattle)
+2022-06-01,00040CR,21.5,Sounder (Seattle)
+2022-07-01,00040CR,22.53,Sounder (Seattle)
+2022-08-01,00040CR,23.91,Sounder (Seattle)
+2022-09-01,00040CR,24.89,Sounder (Seattle)
+2022-10-01,00040CR,26.04,Sounder (Seattle)
+2022-11-01,00040CR,26.94,Sounder (Seattle)
+2022-12-01,00040CR,27.53,Sounder (Seattle)
+2023-01-01,00040CR,29.11,Sounder (Seattle)
+2023-02-01,00040CR,30.1,Sounder (Seattle)
+2023-03-01,00040CR,31.17,Sounder (Seattle)
+2023-04-01,00040CR,31.97,Sounder (Seattle)
+2023-05-01,00040CR,33.02,Sounder (Seattle)
+2023-06-01,00040CR,33.7,Sounder (Seattle)
+2023-07-01,00040CR,34.26,Sounder (Seattle)
+2023-08-01,00040CR,35.07,Sounder (Seattle)
+2023-09-01,00040CR,35.77,Sounder (Seattle)
+2023-10-01,00040CR,36.69,Sounder (Seattle)
+2023-11-01,00040CR,37.32,Sounder (Seattle)
+2023-12-01,00040CR,38.07,Sounder (Seattle)
+2024-01-01,00040CR,38.53,Sounder (Seattle)
+2024-02-01,00040CR,39.43,Sounder (Seattle)
+2024-03-01,00040CR,39.65,Sounder (Seattle)
+2024-04-01,00040CR,40.48,Sounder (Seattle)
+2024-05-01,00040CR,40.9,Sounder (Seattle)
+2024-06-01,00040CR,40.97,Sounder (Seattle)
+2024-07-01,00040CR,41.56,Sounder (Seattle)
+2024-08-01,00040CR,41.48,Sounder (Seattle)
+2024-09-01,00040CR,41.57,Sounder (Seattle)
+2024-10-01,00040CR,41.79,Sounder (Seattle)
+2024-11-01,00040CR,41.61,Sounder (Seattle)
+2024-12-01,00040CR,41.55,Sounder (Seattle)
+2025-01-01,00040CR,41.66,Sounder (Seattle)
+2025-02-01,00040CR,41.12,Sounder (Seattle)
+2025-03-01,00040CR,41.25,Sounder (Seattle)
+2025-04-01,00040CR,41.33,Sounder (Seattle)
+2025-05-01,00040CR,41.24,Sounder (Seattle)
+2025-06-01,00040CR,41.67,Sounder (Seattle)
+2025-07-01,00040CR,42.2,Sounder (Seattle)
+2025-08-01,00040CR,42.32,Sounder (Seattle)
+2025-09-01,00040CR,42.89,Sounder (Seattle)
+2025-10-01,00040CR,43.48,Sounder (Seattle)
+2025-11-01,00040CR,43.66,Sounder (Seattle)
+2025-12-01,00040CR,44.0,Sounder (Seattle)
+2026-01-01,00040CR,44.34,Sounder (Seattle)
+2026-02-01,00040CR,45.15,Sounder (Seattle)
+2026-03-01,00040CR,45.52,Sounder (Seattle)
+2026-04-01,00040CR,45.97,Sounder (Seattle)
+2026-05-01,00040CR,46.05,Sounder (Seattle)
+2026-06-01,00040CR,46.17,Sounder (Seattle)
+2026-07-01,00040CR,46.1,Sounder (Seattle)
+2026-08-01,00040CR,46.26,Sounder (Seattle)
+2026-09-01,00040CR,46.19,Sounder (Seattle)
+2026-10-01,00040CR,45.88,Sounder (Seattle)
+2019-12-01,10003CR,100.0,Boston commuter rail
+2020-01-01,10003CR,100.15,Boston commuter rail
+2020-02-01,10003CR,100.24,Boston commuter rail
+2020-03-01,10003CR,97.14,Boston commuter rail
+2020-04-01,10003CR,90.25,Boston commuter rail
+2020-05-01,10003CR,83.33,Boston commuter rail
+2020-06-01,10003CR,77.66,Boston commuter rail
+2020-07-01,10003CR,71.4,Boston commuter rail
+2020-08-01,10003CR,65.08,Boston commuter rail
+2020-09-01,10003CR,59.11,Boston commuter rail
+2020-10-01,10003CR,52.04,Boston commuter rail
+2020-11-01,10003CR,46.78,Boston commuter rail
+2020-12-01,10003CR,40.36,Boston commuter rail
+2021-01-01,10003CR,32.89,Boston commuter rail
+2021-02-01,10003CR,26.18,Boston commuter rail
+2021-03-01,10003CR,22.15,Boston commuter rail
+2021-04-01,10003CR,21.92,Boston commuter rail
+2021-05-01,10003CR,21.99,Boston commuter rail
+2021-06-01,10003CR,21.94,Boston commuter rail
+2021-07-01,10003CR,21.79,Boston commuter rail
+2021-08-01,10003CR,21.81,Boston commuter rail
+2021-09-01,10003CR,23.12,Boston commuter rail
+2021-10-01,10003CR,25.17,Boston commuter rail
+2021-11-01,10003CR,26.27,Boston commuter rail
+2021-12-01,10003CR,27.92,Boston commuter rail
+2022-01-01,10003CR,29.75,Boston commuter rail
+2022-02-01,10003CR,32.12,Boston commuter rail
+2022-03-01,10003CR,35.57,Boston commuter rail
+2022-04-01,10003CR,38.79,Boston commuter rail
+2022-05-01,10003CR,41.75,Boston commuter rail
+2022-06-01,10003CR,44.88,Boston commuter rail
+2022-07-01,10003CR,47.54,Boston commuter rail
+2022-08-01,10003CR,50.55,Boston commuter rail
+2022-09-01,10003CR,52.97,Boston commuter rail
+2022-10-01,10003CR,55.27,Boston commuter rail
+2022-11-01,10003CR,57.38,Boston commuter rail
+2022-12-01,10003CR,59.54,Boston commuter rail
+2023-01-01,10003CR,62.66,Boston commuter rail
+2023-02-01,10003CR,64.99,Boston commuter rail
+2023-03-01,10003CR,67.31,Boston commuter rail
+2023-04-01,10003CR,69.24,Boston commuter rail
+2023-05-01,10003CR,71.82,Boston commuter rail
+2023-06-01,10003CR,73.69,Boston commuter rail
+2023-07-01,10003CR,75.57,Boston commuter rail
+2023-08-01,10003CR,77.59,Boston commuter rail
+2023-09-01,10003CR,78.59,Boston commuter rail
+2023-10-01,10003CR,80.32,Boston commuter rail
+2023-11-01,10003CR,81.79,Boston commuter rail
+2023-12-01,10003CR,82.94,Boston commuter rail
+2024-01-01,10003CR,84.62,Boston commuter rail
+2024-02-01,10003CR,86.31,Boston commuter rail
+2024-03-01,10003CR,87.35,Boston commuter rail
+2024-04-01,10003CR,88.91,Boston commuter rail
+2024-05-01,10003CR,90.26,Boston commuter rail
+2024-06-01,10003CR,91.54,Boston commuter rail
+2024-07-01,10003CR,93.24,Boston commuter rail
+2024-08-01,10003CR,94.19,Boston commuter rail
+2024-09-01,10003CR,95.79,Boston commuter rail
+2024-10-01,10003CR,96.99,Boston commuter rail
+2024-11-01,10003CR,96.94,Boston commuter rail
+2024-12-01,10003CR,97.12,Boston commuter rail
+2025-01-01,10003CR,96.85,Boston commuter rail
+2025-02-01,10003CR,96.36,Boston commuter rail
+2025-03-01,10003CR,96.15,Boston commuter rail
+2025-04-01,10003CR,96.03,Boston commuter rail
+2025-05-01,10003CR,95.37,Boston commuter rail
+2025-06-01,10003CR,94.68,Boston commuter rail
+2025-07-01,10003CR,94.18,Boston commuter rail
+2025-08-01,10003CR,93.26,Boston commuter rail
+2025-09-01,10003CR,92.51,Boston commuter rail
+2025-10-01,10003CR,91.66,Boston commuter rail
+2025-11-01,10003CR,92.18,Boston commuter rail
+2025-12-01,10003CR,93.47,Boston commuter rail
+2026-01-01,10003CR,93.7,Boston commuter rail
+2026-02-01,10003CR,93.9,Boston commuter rail
+2026-03-01,10003CR,94.99,Boston commuter rail
+2026-04-01,10003CR,95.89,Boston commuter rail
+2026-05-01,10003CR,96.61,Boston commuter rail
+2026-06-01,10003CR,97.62,Boston commuter rail
+2026-07-01,10003CR,98.89,Boston commuter rail
+2026-08-01,10003CR,100.26,Boston commuter rail
+2026-09-01,10003CR,101.45,Boston commuter rail
+2026-10-01,10003CR,102.78,Boston commuter rail
+2019-12-01,10003HR,100.0,Boston subway
+2020-01-01,10003HR,100.15,Boston subway
+2020-02-01,10003HR,100.1,Boston subway
+2020-03-01,10003HR,95.9,Boston subway
+2020-04-01,10003HR,87.89,Boston subway
+2020-05-01,10003HR,79.74,Boston subway
+2020-06-01,10003HR,72.71,Boston subway
+2020-07-01,10003HR,65.92,Boston subway
+2020-08-01,10003HR,59.46,Boston subway
+2020-09-01,10003HR,53.07,Boston subway
+2020-10-01,10003HR,46.43,Boston subway
+2020-11-01,10003HR,40.8,Boston subway
+2020-12-01,10003HR,35.46,Boston subway
+2021-01-01,10003HR,29.21,Boston subway
+2021-02-01,10003HR,23.64,Boston subway
+2021-03-01,10003HR,21.82,Boston subway
+2021-04-01,10003HR,23.63,Boston subway
+2021-05-01,10003HR,25.87,Boston subway
+2021-06-01,10003HR,28.17,Boston subway
+2021-07-01,10003HR,29.91,Boston subway
+2021-08-01,10003HR,31.69,Boston subway
+2021-09-01,10003HR,33.78,Boston subway
+2021-10-01,10003HR,36.09,Boston subway
+2021-11-01,10003HR,38.33,Boston subway
+2021-12-01,10003HR,40.25,Boston subway
+2022-01-01,10003HR,41.38,Boston subway
+2022-02-01,10003HR,43.1,Boston subway
+2022-03-01,10003HR,45.3,Boston subway
+2022-04-01,10003HR,47.19,Boston subway
+2022-05-01,10003HR,48.6,Boston subway
+2022-06-01,10003HR,49.57,Boston subway
+2022-07-01,10003HR,50.43,Boston subway
+2022-08-01,10003HR,50.69,Boston subway
+2022-09-01,10003HR,50.2,Boston subway
+2022-10-01,10003HR,50.47,Boston subway
+2022-11-01,10003HR,50.85,Boston subway
+2022-12-01,10003HR,51.14,Boston subway
+2023-01-01,10003HR,52.3,Boston subway
+2023-02-01,10003HR,52.6,Boston subway
+2023-03-01,10003HR,52.62,Boston subway
+2023-04-01,10003HR,52.52,Boston subway
+2023-05-01,10003HR,52.79,Boston subway
+2023-06-01,10003HR,52.82,Boston subway
+2023-07-01,10003HR,52.97,Boston subway
+2023-08-01,10003HR,53.81,Boston subway
+2023-09-01,10003HR,54.61,Boston subway
+2023-10-01,10003HR,54.45,Boston subway
+2023-11-01,10003HR,54.08,Boston subway
+2023-12-01,10003HR,54.0,Boston subway
+2024-01-01,10003HR,53.97,Boston subway
+2024-02-01,10003HR,53.99,Boston subway
+2024-03-01,10003HR,53.79,Boston subway
+2024-04-01,10003HR,54.0,Boston subway
+2024-05-01,10003HR,53.77,Boston subway
+2024-06-01,10003HR,53.28,Boston subway
+2024-07-01,10003HR,53.19,Boston subway
+2024-08-01,10003HR,52.78,Boston subway
+2024-09-01,10003HR,52.93,Boston subway
+2024-10-01,10003HR,53.57,Boston subway
+2024-11-01,10003HR,53.77,Boston subway
+2024-12-01,10003HR,54.29,Boston subway
+2025-01-01,10003HR,54.91,Boston subway
+2025-02-01,10003HR,55.6,Boston subway
+2025-03-01,10003HR,56.35,Boston subway
+2025-04-01,10003HR,57.28,Boston subway
+2025-05-01,10003HR,58.22,Boston subway
+2025-06-01,10003HR,59.01,Boston subway
+2025-07-01,10003HR,60.09,Boston subway
+2025-08-01,10003HR,61.01,Boston subway
+2025-09-01,10003HR,61.98,Boston subway
+2025-10-01,10003HR,63.17,Boston subway
+2025-11-01,10003HR,64.5,Boston subway
+2025-12-01,10003HR,65.45,Boston subway
+2026-01-01,10003HR,65.74,Boston subway
+2026-02-01,10003HR,66.23,Boston subway
+2026-03-01,10003HR,67.38,Boston subway
+2026-04-01,10003HR,68.4,Boston subway
+2026-05-01,10003HR,69.15,Boston subway
+2026-06-01,10003HR,71.12,Boston subway
+2026-07-01,10003HR,71.46,Boston subway
+2026-08-01,10003HR,71.74,Boston subway
+2026-09-01,10003HR,72.16,Boston subway
+2026-10-01,10003HR,72.7,Boston subway
+2019-12-01,20008HR,100.0,New York City subway
+2020-01-01,20008HR,101.17,New York City subway
+2020-02-01,20008HR,102.5,New York City subway
+2020-03-01,20008HR,98.61,New York City subway
+2020-04-01,20008HR,90.83,New York City subway
+2020-05-01,20008HR,83.1,New York City subway
+2020-06-01,20008HR,76.37,New York City subway
+2020-07-01,20008HR,70.1,New York City subway
+2020-08-01,20008HR,64.09,New York City subway
+2020-09-01,20008HR,58.52,New York City subway
+2020-10-01,20008HR,52.47,New York City subway
+2020-11-01,20008HR,46.61,New York City subway
+2020-12-01,20008HR,40.77,New York City subway
+2021-01-01,20008HR,34.97,New York City subway
+2021-02-01,20008HR,29.13,New York City subway
+2021-03-01,20008HR,28.0,New York City subway
+2021-04-01,20008HR,30.56,New York City subway
+2021-05-01,20008HR,33.39,New York City subway
+2021-06-01,20008HR,36.3,New York City subway
+2021-07-01,20008HR,38.55,New York City subway
+2021-08-01,20008HR,40.39,New York City subway
+2021-09-01,20008HR,41.98,New York City subway
+2021-10-01,20008HR,44.02,New York City subway
+2021-11-01,20008HR,46.13,New York City subway
+2021-12-01,20008HR,48.16,New York City subway
+2022-01-01,20008HR,49.43,New York City subway
+2022-02-01,20008HR,51.49,New York City subway
+2022-03-01,20008HR,53.56,New York City subway
+2022-04-01,20008HR,55.72,New York City subway
+2022-05-01,20008HR,57.51,New York City subway
+2022-06-01,20008HR,58.84,New York City subway
+2022-07-01,20008HR,59.67,New York City subway
+2022-08-01,20008HR,60.88,New York City subway
+2022-09-01,20008HR,62.41,New York City subway
+2022-10-01,20008HR,63.42,New York City subway
+2022-11-01,20008HR,64.73,New York City subway
+2022-12-01,20008HR,65.83,New York City subway
+2023-01-01,20008HR,67.39,New York City subway
+2023-02-01,20008HR,68.35,New York City subway
+2023-03-01,20008HR,69.5,New York City subway
+2023-04-01,20008HR,69.97,New York City subway
+2023-05-01,20008HR,71.18,New York City subway
+2023-06-01,20008HR,71.67,New York City subway
+2023-07-01,20008HR,72.05,New York City subway
+2023-08-01,20008HR,72.77,New York City subway
+2023-09-01,20008HR,73.39,New York City subway
+2023-10-01,20008HR,73.75,New York City subway
+2023-11-01,20008HR,74.03,New York City subway
+2023-12-01,20008HR,74.42,New York City subway
+2024-01-01,20008HR,75.2,New York City subway
+2024-02-01,20008HR,75.94,New York City subway
+2024-03-01,20008HR,76.34,New York City subway
+2024-04-01,20008HR,77.29,New York City subway
+2024-05-01,20008HR,77.82,New York City subway
+2024-06-01,20008HR,78.2,New York City subway
+2024-07-01,20008HR,78.84,New York City subway
+2024-08-01,20008HR,79.01,New York City subway
+2024-09-01,20008HR,79.28,New York City subway
+2024-10-01,20008HR,80.23,New York City subway
+2024-11-01,20008HR,80.56,New York City subway
+2024-12-01,20008HR,81.03,New York City subway
+2025-01-01,20008HR,81.27,New York City subway
+2025-02-01,20008HR,81.23,New York City subway
+2025-03-01,20008HR,81.48,New York City subway
+2025-04-01,20008HR,81.83,New York City subway
+2025-05-01,20008HR,82.04,New York City subway
+2025-06-01,20008HR,82.47,New York City subway
+2025-07-01,20008HR,82.99,New York City subway
+2025-08-01,20008HR,83.51,New York City subway
+2025-09-01,20008HR,84.02,New York City subway
+2025-10-01,20008HR,84.18,New York City subway
+2025-11-01,20008HR,84.47,New York City subway
+2025-12-01,20008HR,84.99,New York City subway
+2026-01-01,20008HR,85.1,New York City subway
+2026-02-01,20008HR,85.18,New York City subway
+2026-03-01,20008HR,85.7,New York City subway
+2026-04-01,20008HR,85.94,New York City subway
+2026-05-01,20008HR,86.04,New York City subway
+2026-06-01,20008HR,86.67,New York City subway
+2026-07-01,20008HR,87.18,New York City subway
+2026-08-01,20008HR,87.17,New York City subway
+2026-09-01,20008HR,87.22,New York City subway
+2026-10-01,20008HR,87.69,New York City subway
+2019-12-01,20075HR,100.0,PATCO (Philadelphia and New Jersey)
+2020-01-01,20075HR,100.34,PATCO (Philadelphia and New Jersey)
+2020-02-01,20075HR,100.74,PATCO (Philadelphia and New Jersey)
+2020-03-01,20075HR,96.8,PATCO (Philadelphia and New Jersey)
+2020-04-01,20075HR,89.06,PATCO (Philadelphia and New Jersey)
+2020-05-01,20075HR,81.31,PATCO (Philadelphia and New Jersey)
+2020-06-01,20075HR,74.61,PATCO (Philadelphia and New Jersey)
+2020-07-01,20075HR,68.07,PATCO (Philadelphia and New Jersey)
+2020-08-01,20075HR,61.49,PATCO (Philadelphia and New Jersey)
+2020-09-01,20075HR,55.08,PATCO (Philadelphia and New Jersey)
+2020-10-01,20075HR,48.07,PATCO (Philadelphia and New Jersey)
+2020-11-01,20075HR,41.87,PATCO (Philadelphia and New Jersey)
+2020-12-01,20075HR,35.56,PATCO (Philadelphia and New Jersey)
+2021-01-01,20075HR,28.83,PATCO (Philadelphia and New Jersey)
+2021-02-01,20075HR,22.36,PATCO (Philadelphia and New Jersey)
+2021-03-01,20075HR,20.09,PATCO (Philadelphia and New Jersey)
+2021-04-01,20075HR,21.6,PATCO (Philadelphia and New Jersey)
+2021-05-01,20075HR,23.12,PATCO (Philadelphia and New Jersey)
+2021-06-01,20075HR,24.51,PATCO (Philadelphia and New Jersey)
+2021-07-01,20075HR,25.79,PATCO (Philadelphia and New Jersey)
+2021-08-01,20075HR,27.13,PATCO (Philadelphia and New Jersey)
+2021-09-01,20075HR,28.48,PATCO (Philadelphia and New Jersey)
+2021-10-01,20075HR,29.88,PATCO (Philadelphia and New Jersey)
+2021-11-01,20075HR,31.53,PATCO (Philadelphia and New Jersey)
+2021-12-01,20075HR,33.16,PATCO (Philadelphia and New Jersey)
+2022-01-01,20075HR,33.89,PATCO (Philadelphia and New Jersey)
+2022-02-01,20075HR,35.27,PATCO (Philadelphia and New Jersey)
+2022-03-01,20075HR,36.93,PATCO (Philadelphia and New Jersey)
+2022-04-01,20075HR,38.33,PATCO (Philadelphia and New Jersey)
+2022-05-01,20075HR,39.56,PATCO (Philadelphia and New Jersey)
+2022-06-01,20075HR,40.65,PATCO (Philadelphia and New Jersey)
+2022-07-01,20075HR,41.21,PATCO (Philadelphia and New Jersey)
+2022-08-01,20075HR,41.99,PATCO (Philadelphia and New Jersey)
+2022-09-01,20075HR,42.59,PATCO (Philadelphia and New Jersey)
+2022-10-01,20075HR,43.03,PATCO (Philadelphia and New Jersey)
+2022-11-01,20075HR,43.47,PATCO (Philadelphia and New Jersey)
+2022-12-01,20075HR,43.85,PATCO (Philadelphia and New Jersey)
+2023-01-01,20075HR,45.36,PATCO (Philadelphia and New Jersey)
+2023-02-01,20075HR,46.15,PATCO (Philadelphia and New Jersey)
+2023-03-01,20075HR,46.55,PATCO (Philadelphia and New Jersey)
+2023-04-01,20075HR,46.77,PATCO (Philadelphia and New Jersey)
+2023-05-01,20075HR,47.33,PATCO (Philadelphia and New Jersey)
+2023-06-01,20075HR,47.61,PATCO (Philadelphia and New Jersey)
+2023-07-01,20075HR,47.83,PATCO (Philadelphia and New Jersey)
+2023-08-01,20075HR,48.08,PATCO (Philadelphia and New Jersey)
+2023-09-01,20075HR,48.06,PATCO (Philadelphia and New Jersey)
+2023-10-01,20075HR,48.48,PATCO (Philadelphia and New Jersey)
+2023-11-01,20075HR,48.79,PATCO (Philadelphia and New Jersey)
+2023-12-01,20075HR,49.08,PATCO (Philadelphia and New Jersey)
+2024-01-01,20075HR,49.09,PATCO (Philadelphia and New Jersey)
+2024-02-01,20075HR,49.28,PATCO (Philadelphia and New Jersey)
+2024-03-01,20075HR,49.22,PATCO (Philadelphia and New Jersey)
+2024-04-01,20075HR,49.68,PATCO (Philadelphia and New Jersey)
+2024-05-01,20075HR,49.85,PATCO (Philadelphia and New Jersey)
+2024-06-01,20075HR,49.77,PATCO (Philadelphia and New Jersey)
+2024-07-01,20075HR,50.18,PATCO (Philadelphia and New Jersey)
+2024-08-01,20075HR,50.21,PATCO (Philadelphia and New Jersey)
+2024-09-01,20075HR,50.49,PATCO (Philadelphia and New Jersey)
+2024-10-01,20075HR,50.84,PATCO (Philadelphia and New Jersey)
+2024-11-01,20075HR,50.73,PATCO (Philadelphia and New Jersey)
+2024-12-01,20075HR,50.81,PATCO (Philadelphia and New Jersey)
+2025-01-01,20075HR,50.91,PATCO (Philadelphia and New Jersey)
+2025-02-01,20075HR,51.17,PATCO (Philadelphia and New Jersey)
+2025-03-01,20075HR,51.44,PATCO (Philadelphia and New Jersey)
+2025-04-01,20075HR,51.64,PATCO (Philadelphia and New Jersey)
+2025-05-01,20075HR,51.73,PATCO (Philadelphia and New Jersey)
+2025-06-01,20075HR,52.02,PATCO (Philadelphia and New Jersey)
+2025-07-01,20075HR,52.31,PATCO (Philadelphia and New Jersey)
+2025-08-01,20075HR,52.44,PATCO (Philadelphia and New Jersey)
+2025-09-01,20075HR,52.67,PATCO (Philadelphia and New Jersey)
+2025-10-01,20075HR,52.63,PATCO (Philadelphia and New Jersey)
+2025-11-01,20075HR,52.65,PATCO (Philadelphia and New Jersey)
+2025-12-01,20075HR,52.81,PATCO (Philadelphia and New Jersey)
+2026-01-01,20075HR,52.6,PATCO (Philadelphia and New Jersey)
+2026-02-01,20075HR,52.21,PATCO (Philadelphia and New Jersey)
+2026-03-01,20075HR,52.46,PATCO (Philadelphia and New Jersey)
+2026-04-01,20075HR,52.56,PATCO (Philadelphia and New Jersey)
+2026-05-01,20075HR,52.62,PATCO (Philadelphia and New Jersey)
+2026-06-01,20075HR,52.96,PATCO (Philadelphia and New Jersey)
+2026-07-01,20075HR,53.42,PATCO (Philadelphia and New Jersey)
+2026-08-01,20075HR,53.65,PATCO (Philadelphia and New Jersey)
+2026-09-01,20075HR,54.03,PATCO (Philadelphia and New Jersey)
+2026-10-01,20075HR,54.46,PATCO (Philadelphia and New Jersey)
+2019-12-01,20078CR,100.0,Metro-North (New York)
+2020-01-01,20078CR,100.1,Metro-North (New York)
+2020-02-01,20078CR,100.28,Metro-North (New York)
+2020-03-01,20078CR,95.67,Metro-North (New York)
+2020-04-01,20078CR,87.65,Metro-North (New York)
+2020-05-01,20078CR,79.58,Metro-North (New York)
+2020-06-01,20078CR,72.11,Metro-North (New York)
+2020-07-01,20078CR,65.0,Metro-North (New York)
+2020-08-01,20078CR,58.16,Metro-North (New York)
+2020-09-01,20078CR,51.91,Metro-North (New York)
+2020-10-01,20078CR,44.99,Metro-North (New York)
+2020-11-01,20078CR,38.81,Metro-North (New York)
+2020-12-01,20078CR,32.14,Metro-North (New York)
+2021-01-01,20078CR,25.75,Metro-North (New York)
+2021-02-01,20078CR,19.91,Metro-North (New York)
+2021-03-01,20078CR,18.39,Metro-North (New York)
+2021-04-01,20078CR,19.99,Metro-North (New York)
+2021-05-01,20078CR,21.95,Metro-North (New York)
+2021-06-01,20078CR,24.07,Metro-North (New York)
+2021-07-01,20078CR,25.86,Metro-North (New York)
+2021-08-01,20078CR,27.49,Metro-North (New York)
+2021-09-01,20078CR,29.04,Metro-North (New York)
+2021-10-01,20078CR,31.0,Metro-North (New York)
+2021-11-01,20078CR,33.29,Metro-North (New York)
+2021-12-01,20078CR,35.28,Metro-North (New York)
+2022-01-01,20078CR,36.69,Metro-North (New York)
+2022-02-01,20078CR,38.69,Metro-North (New York)
+2022-03-01,20078CR,41.59,Metro-North (New York)
+2022-04-01,20078CR,44.18,Metro-North (New York)
+2022-05-01,20078CR,46.61,Metro-North (New York)
+2022-06-01,20078CR,48.9,Metro-North (New York)
+2022-07-01,20078CR,50.57,Metro-North (New York)
+2022-08-01,20078CR,52.57,Metro-North (New York)
+2022-09-01,20078CR,54.6,Metro-North (New York)
+2022-10-01,20078CR,56.3,Metro-North (New York)
+2022-11-01,20078CR,57.75,Metro-North (New York)
+2022-12-01,20078CR,59.63,Metro-North (New York)
+2023-01-01,20078CR,62.04,Metro-North (New York)
+2023-02-01,20078CR,63.3,Metro-North (New York)
+2023-03-01,20078CR,64.3,Metro-North (New York)
+2023-04-01,20078CR,65.23,Metro-North (New York)
+2023-05-01,20078CR,66.63,Metro-North (New York)
+2023-06-01,20078CR,67.55,Metro-North (New York)
+2023-07-01,20078CR,68.47,Metro-North (New York)
+2023-08-01,20078CR,69.43,Metro-North (New York)
+2023-09-01,20078CR,69.85,Metro-North (New York)
+2023-10-01,20078CR,70.81,Metro-North (New York)
+2023-11-01,20078CR,71.74,Metro-North (New York)
+2023-12-01,20078CR,72.58,Metro-North (New York)
+2024-01-01,20078CR,73.19,Metro-North (New York)
+2024-02-01,20078CR,74.08,Metro-North (New York)
+2024-03-01,20078CR,74.57,Metro-North (New York)
+2024-04-01,20078CR,75.56,Metro-North (New York)
+2024-05-01,20078CR,76.2,Metro-North (New York)
+2024-06-01,20078CR,76.72,Metro-North (New York)
+2024-07-01,20078CR,77.7,Metro-North (New York)
+2024-08-01,20078CR,78.09,Metro-North (New York)
+2024-09-01,20078CR,79.02,Metro-North (New York)
+2024-10-01,20078CR,80.08,Metro-North (New York)
+2024-11-01,20078CR,80.4,Metro-North (New York)
+2024-12-01,20078CR,81.0,Metro-North (New York)
+2025-01-01,20078CR,81.41,Metro-North (New York)
+2025-02-01,20078CR,81.52,Metro-North (New York)
+2025-03-01,20078CR,82.04,Metro-North (New York)
+2025-04-01,20078CR,82.54,Metro-North (New York)
+2025-05-01,20078CR,82.85,Metro-North (New York)
+2025-06-01,20078CR,83.25,Metro-North (New York)
+2025-07-01,20078CR,83.84,Metro-North (New York)
+2025-08-01,20078CR,84.23,Metro-North (New York)
+2025-09-01,20078CR,84.78,Metro-North (New York)
+2025-10-01,20078CR,85.02,Metro-North (New York)
+2025-11-01,20078CR,85.1,Metro-North (New York)
+2025-12-01,20078CR,85.49,Metro-North (New York)
+2026-01-01,20078CR,84.73,Metro-North (New York)
+2026-02-01,20078CR,84.08,Metro-North (New York)
+2026-03-01,20078CR,83.82,Metro-North (New York)
+2026-04-01,20078CR,83.5,Metro-North (New York)
+2026-05-01,20078CR,82.96,Metro-North (New York)
+2026-06-01,20078CR,83.09,Metro-North (New York)
+2026-07-01,20078CR,82.71,Metro-North (New York)
+2026-08-01,20078CR,82.27,Metro-North (New York)
+2026-09-01,20078CR,81.73,Metro-North (New York)
+2026-10-01,20078CR,81.28,Metro-North (New York)
+2019-12-01,20080CR,100.0,NJ Transit trains
+2020-01-01,20080CR,100.27,NJ Transit trains
+2020-02-01,20080CR,100.25,NJ Transit trains
+2020-03-01,20080CR,97.35,NJ Transit trains
+2020-04-01,20080CR,89.62,NJ Transit trains
+2020-05-01,20080CR,81.39,NJ Transit trains
+2020-06-01,20080CR,73.72,NJ Transit trains
+2020-07-01,20080CR,66.51,NJ Transit trains
+2020-08-01,20080CR,59.58,NJ Transit trains
+2020-09-01,20080CR,52.73,NJ Transit trains
+2020-10-01,20080CR,45.74,NJ Transit trains
+2020-11-01,20080CR,38.98,NJ Transit trains
+2020-12-01,20080CR,32.18,NJ Transit trains
+2021-01-01,20080CR,25.78,NJ Transit trains
+2021-02-01,20080CR,19.62,NJ Transit trains
+2021-03-01,20080CR,16.16,NJ Transit trains
+2021-04-01,20080CR,17.18,NJ Transit trains
+2021-05-01,20080CR,19.21,NJ Transit trains
+2021-06-01,20080CR,21.22,NJ Transit trains
+2021-07-01,20080CR,23.15,NJ Transit trains
+2021-08-01,20080CR,24.85,NJ Transit trains
+2021-09-01,20080CR,26.56,NJ Transit trains
+2021-10-01,20080CR,28.69,NJ Transit trains
+2021-11-01,20080CR,31.22,NJ Transit trains
+2021-12-01,20080CR,33.41,NJ Transit trains
+2022-01-01,20080CR,34.48,NJ Transit trains
+2022-02-01,20080CR,36.23,NJ Transit trains
+2022-03-01,20080CR,38.43,NJ Transit trains
+2022-04-01,20080CR,40.9,NJ Transit trains
+2022-05-01,20080CR,42.81,NJ Transit trains
+2022-06-01,20080CR,44.51,NJ Transit trains
+2022-07-01,20080CR,45.71,NJ Transit trains
+2022-08-01,20080CR,47.19,NJ Transit trains
+2022-09-01,20080CR,48.71,NJ Transit trains
+2022-10-01,20080CR,49.81,NJ Transit trains
+2022-11-01,20080CR,50.69,NJ Transit trains
+2022-12-01,20080CR,51.92,NJ Transit trains
+2023-01-01,20080CR,54.17,NJ Transit trains
+2023-02-01,20080CR,55.39,NJ Transit trains
+2023-03-01,20080CR,56.44,NJ Transit trains
+2023-04-01,20080CR,57.47,NJ Transit trains
+2023-05-01,20080CR,58.81,NJ Transit trains
+2023-06-01,20080CR,59.75,NJ Transit trains
+2023-07-01,20080CR,60.75,NJ Transit trains
+2023-08-01,20080CR,61.67,NJ Transit trains
+2023-09-01,20080CR,62.33,NJ Transit trains
+2023-10-01,20080CR,63.26,NJ Transit trains
+2023-11-01,20080CR,64.01,NJ Transit trains
+2023-12-01,20080CR,64.73,NJ Transit trains
+2024-01-01,20080CR,65.11,NJ Transit trains
+2024-02-01,20080CR,65.82,NJ Transit trains
+2024-03-01,20080CR,66.32,NJ Transit trains
+2024-04-01,20080CR,66.9,NJ Transit trains
+2024-05-01,20080CR,67.1,NJ Transit trains
+2024-06-01,20080CR,67.18,NJ Transit trains
+2024-07-01,20080CR,67.08,NJ Transit trains
+2024-08-01,20080CR,66.03,NJ Transit trains
+2024-09-01,20080CR,66.38,NJ Transit trains
+2024-10-01,20080CR,66.87,NJ Transit trains
+2024-11-01,20080CR,66.99,NJ Transit trains
+2024-12-01,20080CR,67.29,NJ Transit trains
+2025-01-01,20080CR,67.36,NJ Transit trains
+2025-02-01,20080CR,67.11,NJ Transit trains
+2025-03-01,20080CR,67.26,NJ Transit trains
+2025-04-01,20080CR,67.42,NJ Transit trains
+2025-05-01,20080CR,67.13,NJ Transit trains
+2025-06-01,20080CR,67.5,NJ Transit trains
+2025-07-01,20080CR,68.26,NJ Transit trains
+2025-08-01,20080CR,69.6,NJ Transit trains
+2025-09-01,20080CR,69.96,NJ Transit trains
+2025-10-01,20080CR,69.88,NJ Transit trains
+2025-11-01,20080CR,70.06,NJ Transit trains
+2025-12-01,20080CR,70.2,NJ Transit trains
+2026-01-01,20080CR,70.19,NJ Transit trains
+2026-02-01,20080CR,69.85,NJ Transit trains
+2026-03-01,20080CR,69.49,NJ Transit trains
+2026-04-01,20080CR,69.38,NJ Transit trains
+2026-05-01,20080CR,69.49,NJ Transit trains
+2026-06-01,20080CR,69.98,NJ Transit trains
+2026-07-01,20080CR,69.96,NJ Transit trains
+2026-08-01,20080CR,70.04,NJ Transit trains
+2026-09-01,20080CR,70.17,NJ Transit trains
+2026-10-01,20080CR,70.57,NJ Transit trains
+2019-12-01,20098HR,100.0,PATH (New York and New Jersey)
+2020-01-01,20098HR,100.17,PATH (New York and New Jersey)
+2020-02-01,20098HR,100.4,PATH (New York and New Jersey)
+2020-03-01,20098HR,95.92,PATH (New York and New Jersey)
+2020-04-01,20098HR,87.79,PATH (New York and New Jersey)
+2020-05-01,20098HR,79.63,PATH (New York and New Jersey)
+2020-06-01,20098HR,72.38,PATH (New York and New Jersey)
+2020-07-01,20098HR,65.21,PATH (New York and New Jersey)
+2020-08-01,20098HR,58.35,PATH (New York and New Jersey)
+2020-09-01,20098HR,51.9,PATH (New York and New Jersey)
+2020-10-01,20098HR,44.93,PATH (New York and New Jersey)
+2020-11-01,20098HR,38.88,PATH (New York and New Jersey)
+2020-12-01,20098HR,32.85,PATH (New York and New Jersey)
+2021-01-01,20098HR,26.57,PATH (New York and New Jersey)
+2021-02-01,20098HR,20.57,PATH (New York and New Jersey)
+2021-03-01,20098HR,18.98,PATH (New York and New Jersey)
+2021-04-01,20098HR,20.83,PATH (New York and New Jersey)
+2021-05-01,20098HR,22.79,PATH (New York and New Jersey)
+2021-06-01,20098HR,24.78,PATH (New York and New Jersey)
+2021-07-01,20098HR,26.54,PATH (New York and New Jersey)
+2021-08-01,20098HR,28.06,PATH (New York and New Jersey)
+2021-09-01,20098HR,29.73,PATH (New York and New Jersey)
+2021-10-01,20098HR,31.58,PATH (New York and New Jersey)
+2021-11-01,20098HR,33.68,PATH (New York and New Jersey)
+2021-12-01,20098HR,35.53,PATH (New York and New Jersey)
+2022-01-01,20098HR,36.38,PATH (New York and New Jersey)
+2022-02-01,20098HR,38.08,PATH (New York and New Jersey)
+2022-03-01,20098HR,40.21,PATH (New York and New Jersey)
+2022-04-01,20098HR,42.16,PATH (New York and New Jersey)
+2022-05-01,20098HR,43.98,PATH (New York and New Jersey)
+2022-06-01,20098HR,45.58,PATH (New York and New Jersey)
+2022-07-01,20098HR,46.63,PATH (New York and New Jersey)
+2022-08-01,20098HR,47.97,PATH (New York and New Jersey)
+2022-09-01,20098HR,49.21,PATH (New York and New Jersey)
+2022-10-01,20098HR,50.14,PATH (New York and New Jersey)
+2022-11-01,20098HR,50.83,PATH (New York and New Jersey)
+2022-12-01,20098HR,51.61,PATH (New York and New Jersey)
+2023-01-01,20098HR,53.44,PATH (New York and New Jersey)
+2023-02-01,20098HR,54.37,PATH (New York and New Jersey)
+2023-03-01,20098HR,55.1,PATH (New York and New Jersey)
+2023-04-01,20098HR,55.7,PATH (New York and New Jersey)
+2023-05-01,20098HR,56.77,PATH (New York and New Jersey)
+2023-06-01,20098HR,57.24,PATH (New York and New Jersey)
+2023-07-01,20098HR,57.89,PATH (New York and New Jersey)
+2023-08-01,20098HR,58.64,PATH (New York and New Jersey)
+2023-09-01,20098HR,59.03,PATH (New York and New Jersey)
+2023-10-01,20098HR,59.85,PATH (New York and New Jersey)
+2023-11-01,20098HR,60.43,PATH (New York and New Jersey)
+2023-12-01,20098HR,61.05,PATH (New York and New Jersey)
+2024-01-01,20098HR,61.5,PATH (New York and New Jersey)
+2024-02-01,20098HR,62.25,PATH (New York and New Jersey)
+2024-03-01,20098HR,62.67,PATH (New York and New Jersey)
+2024-04-01,20098HR,63.56,PATH (New York and New Jersey)
+2024-05-01,20098HR,64.17,PATH (New York and New Jersey)
+2024-06-01,20098HR,64.78,PATH (New York and New Jersey)
+2024-07-01,20098HR,65.67,PATH (New York and New Jersey)
+2024-08-01,20098HR,65.95,PATH (New York and New Jersey)
+2024-09-01,20098HR,66.83,PATH (New York and New Jersey)
+2024-10-01,20098HR,67.89,PATH (New York and New Jersey)
+2024-11-01,20098HR,68.47,PATH (New York and New Jersey)
+2024-12-01,20098HR,69.22,PATH (New York and New Jersey)
+2025-01-01,20098HR,69.62,PATH (New York and New Jersey)
+2025-02-01,20098HR,69.21,PATH (New York and New Jersey)
+2025-03-01,20098HR,69.62,PATH (New York and New Jersey)
+2025-04-01,20098HR,70.04,PATH (New York and New Jersey)
+2025-05-01,20098HR,70.26,PATH (New York and New Jersey)
+2025-06-01,20098HR,70.49,PATH (New York and New Jersey)
+2025-07-01,20098HR,70.83,PATH (New York and New Jersey)
+2025-08-01,20098HR,71.06,PATH (New York and New Jersey)
+2025-09-01,20098HR,71.28,PATH (New York and New Jersey)
+2025-10-01,20098HR,71.06,PATH (New York and New Jersey)
+2025-11-01,20098HR,71.06,PATH (New York and New Jersey)
+2025-12-01,20098HR,71.2,PATH (New York and New Jersey)
+2026-01-01,20098HR,71.19,PATH (New York and New Jersey)
+2026-02-01,20098HR,71.87,PATH (New York and New Jersey)
+2026-03-01,20098HR,72.49,PATH (New York and New Jersey)
+2026-04-01,20098HR,72.71,PATH (New York and New Jersey)
+2026-05-01,20098HR,72.85,PATH (New York and New Jersey)
+2026-06-01,20098HR,73.73,PATH (New York and New Jersey)
+2026-07-01,20098HR,74.25,PATH (New York and New Jersey)
+2026-08-01,20098HR,74.89,PATH (New York and New Jersey)
+2026-09-01,20098HR,75.37,PATH (New York and New Jersey)
+2026-10-01,20098HR,76.8,PATH (New York and New Jersey)
+2019-12-01,20099HR,100.0,Staten Island Railway
+2020-01-01,20099HR,99.6,Staten Island Railway
+2020-02-01,20099HR,99.67,Staten Island Railway
+2020-03-01,20099HR,95.55,Staten Island Railway
+2020-04-01,20099HR,87.24,Staten Island Railway
+2020-05-01,20099HR,78.28,Staten Island Railway
+2020-06-01,20099HR,71.16,Staten Island Railway
+2020-07-01,20099HR,64.89,Staten Island Railway
+2020-08-01,20099HR,59.13,Staten Island Railway
+2020-09-01,20099HR,52.48,Staten Island Railway
+2020-10-01,20099HR,46.85,Staten Island Railway
+2020-11-01,20099HR,40.93,Staten Island Railway
+2020-12-01,20099HR,35.1,Staten Island Railway
+2021-01-01,20099HR,28.67,Staten Island Railway
+2021-02-01,20099HR,23.01,Staten Island Railway
+2021-03-01,20099HR,20.6,Staten Island Railway
+2021-04-01,20099HR,22.82,Staten Island Railway
+2021-05-01,20099HR,24.72,Staten Island Railway
+2021-06-01,20099HR,26.54,Staten Island Railway
+2021-07-01,20099HR,27.92,Staten Island Railway
+2021-08-01,20099HR,29.3,Staten Island Railway
+2021-09-01,20099HR,31.12,Staten Island Railway
+2021-10-01,20099HR,31.44,Staten Island Railway
+2021-11-01,20099HR,33.91,Staten Island Railway
+2021-12-01,20099HR,35.91,Staten Island Railway
+2022-01-01,20099HR,37.2,Staten Island Railway
+2022-02-01,20099HR,38.91,Staten Island Railway
+2022-03-01,20099HR,41.35,Staten Island Railway
+2022-04-01,20099HR,42.56,Staten Island Railway
+2022-05-01,20099HR,44.45,Staten Island Railway
+2022-06-01,20099HR,45.93,Staten Island Railway
+2022-07-01,20099HR,46.41,Staten Island Railway
+2022-08-01,20099HR,47.07,Staten Island Railway
+2022-09-01,20099HR,47.88,Staten Island Railway
+2022-10-01,20099HR,48.28,Staten Island Railway
+2022-11-01,20099HR,48.38,Staten Island Railway
+2022-12-01,20099HR,48.6,Staten Island Railway
+2023-01-01,20099HR,50.87,Staten Island Railway
+2023-02-01,20099HR,52.11,Staten Island Railway
+2023-03-01,20099HR,53.68,Staten Island Railway
+2023-04-01,20099HR,55.03,Staten Island Railway
+2023-05-01,20099HR,56.84,Staten Island Railway
+2023-06-01,20099HR,58.22,Staten Island Railway
+2023-07-01,20099HR,59.65,Staten Island Railway
+2023-08-01,20099HR,61.07,Staten Island Railway
+2023-09-01,20099HR,62.32,Staten Island Railway
+2023-10-01,20099HR,64.44,Staten Island Railway
+2023-11-01,20099HR,66.03,Staten Island Railway
+2023-12-01,20099HR,67.18,Staten Island Railway
+2024-01-01,20099HR,67.28,Staten Island Railway
+2024-02-01,20099HR,67.8,Staten Island Railway
+2024-03-01,20099HR,67.48,Staten Island Railway
+2024-04-01,20099HR,67.94,Staten Island Railway
+2024-05-01,20099HR,68.21,Staten Island Railway
+2024-06-01,20099HR,68.09,Staten Island Railway
+2024-07-01,20099HR,68.54,Staten Island Railway
+2024-08-01,20099HR,68.57,Staten Island Railway
+2024-09-01,20099HR,68.99,Staten Island Railway
+2024-10-01,20099HR,69.17,Staten Island Railway
+2024-11-01,20099HR,68.81,Staten Island Railway
+2024-12-01,20099HR,69.1,Staten Island Railway
+2025-01-01,20099HR,69.04,Staten Island Railway
+2025-02-01,20099HR,68.91,Staten Island Railway
+2025-03-01,20099HR,69.17,Staten Island Railway
+2025-04-01,20099HR,69.65,Staten Island Railway
+2025-05-01,20099HR,69.73,Staten Island Railway
+2025-06-01,20099HR,70.12,Staten Island Railway
+2025-07-01,20099HR,70.81,Staten Island Railway
+2025-08-01,20099HR,71.28,Staten Island Railway
+2025-09-01,20099HR,71.29,Staten Island Railway
+2025-10-01,20099HR,70.65,Staten Island Railway
+2025-11-01,20099HR,70.29,Staten Island Railway
+2025-12-01,20099HR,70.32,Staten Island Railway
+2026-01-01,20099HR,70.21,Staten Island Railway
+2026-02-01,20099HR,70.12,Staten Island Railway
+2026-03-01,20099HR,70.6,Staten Island Railway
+2026-04-01,20099HR,70.61,Staten Island Railway
+2026-05-01,20099HR,70.45,Staten Island Railway
+2026-06-01,20099HR,71.03,Staten Island Railway
+2026-07-01,20099HR,71.17,Staten Island Railway
+2026-08-01,20099HR,71.28,Staten Island Railway
+2026-09-01,20099HR,71.41,Staten Island Railway
+2026-10-01,20099HR,72.4,Staten Island Railway
+2019-12-01,20100CR,100.0,Long Island Rail Road
+2020-01-01,20100CR,101.42,Long Island Rail Road
+2020-02-01,20100CR,102.71,Long Island Rail Road
+2020-03-01,20100CR,99.17,Long Island Rail Road
+2020-04-01,20100CR,90.82,Long Island Rail Road
+2020-05-01,20100CR,82.65,Long Island Rail Road
+2020-06-01,20100CR,75.76,Long Island Rail Road
+2020-07-01,20100CR,69.06,Long Island Rail Road
+2020-08-01,20100CR,62.49,Long Island Rail Road
+2020-09-01,20100CR,56.47,Long Island Rail Road
+2020-10-01,20100CR,50.21,Long Island Rail Road
+2020-11-01,20100CR,44.37,Long Island Rail Road
+2020-12-01,20100CR,38.06,Long Island Rail Road
+2021-01-01,20100CR,30.97,Long Island Rail Road
+2021-02-01,20100CR,24.46,Long Island Rail Road
+2021-03-01,20100CR,22.77,Long Island Rail Road
+2021-04-01,20100CR,25.22,Long Island Rail Road
+2021-05-01,20100CR,27.76,Long Island Rail Road
+2021-06-01,20100CR,30.42,Long Island Rail Road
+2021-07-01,20100CR,32.67,Long Island Rail Road
+2021-08-01,20100CR,34.66,Long Island Rail Road
+2021-09-01,20100CR,36.79,Long Island Rail Road
+2021-10-01,20100CR,38.85,Long Island Rail Road
+2021-11-01,20100CR,41.02,Long Island Rail Road
+2021-12-01,20100CR,43.04,Long Island Rail Road
+2022-01-01,20100CR,46.92,Long Island Rail Road
+2022-02-01,20100CR,50.52,Long Island Rail Road
+2022-03-01,20100CR,54.15,Long Island Rail Road
+2022-04-01,20100CR,57.34,Long Island Rail Road
+2022-05-01,20100CR,60.2,Long Island Rail Road
+2022-06-01,20100CR,62.16,Long Island Rail Road
+2022-07-01,20100CR,63.79,Long Island Rail Road
+2022-08-01,20100CR,65.79,Long Island Rail Road
+2022-09-01,20100CR,67.0,Long Island Rail Road
+2022-10-01,20100CR,68.27,Long Island Rail Road
+2022-11-01,20100CR,69.57,Long Island Rail Road
+2022-12-01,20100CR,71.44,Long Island Rail Road
+2023-01-01,20100CR,71.58,Long Island Rail Road
+2023-02-01,20100CR,71.71,Long Island Rail Road
+2023-03-01,20100CR,71.94,Long Island Rail Road
+2023-04-01,20100CR,71.94,Long Island Rail Road
+2023-05-01,20100CR,72.23,Long Island Rail Road
+2023-06-01,20100CR,72.44,Long Island Rail Road
+2023-07-01,20100CR,72.68,Long Island Rail Road
+2023-08-01,20100CR,72.9,Long Island Rail Road
+2023-09-01,20100CR,73.09,Long Island Rail Road
+2023-10-01,20100CR,73.34,Long Island Rail Road
+2023-11-01,20100CR,73.51,Long Island Rail Road
+2023-12-01,20100CR,73.38,Long Island Rail Road
+2024-01-01,20100CR,73.43,Long Island Rail Road
+2024-02-01,20100CR,74.79,Long Island Rail Road
+2024-03-01,20100CR,74.56,Long Island Rail Road
+2024-04-01,20100CR,75.99,Long Island Rail Road
+2024-05-01,20100CR,77.2,Long Island Rail Road
+2024-06-01,20100CR,78.06,Long Island Rail Road
+2024-07-01,20100CR,79.38,Long Island Rail Road
+2024-08-01,20100CR,80.45,Long Island Rail Road
+2024-09-01,20100CR,81.42,Long Island Rail Road
+2024-10-01,20100CR,82.77,Long Island Rail Road
+2024-11-01,20100CR,83.79,Long Island Rail Road
+2024-12-01,20100CR,85.1,Long Island Rail Road
+2025-01-01,20100CR,86.46,Long Island Rail Road
+2025-02-01,20100CR,86.37,Long Island Rail Road
+2025-03-01,20100CR,87.73,Long Island Rail Road
+2025-04-01,20100CR,87.77,Long Island Rail Road
+2025-05-01,20100CR,87.85,Long Island Rail Road
+2025-06-01,20100CR,88.2,Long Island Rail Road
+2025-07-01,20100CR,88.4,Long Island Rail Road
+2025-08-01,20100CR,88.47,Long Island Rail Road
+2025-09-01,20100CR,88.83,Long Island Rail Road
+2025-10-01,20100CR,89.02,Long Island Rail Road
+2025-11-01,20100CR,89.1,Long Island Rail Road
+2025-12-01,20100CR,89.46,Long Island Rail Road
+2026-01-01,20100CR,89.48,Long Island Rail Road
+2026-02-01,20100CR,89.48,Long Island Rail Road
+2026-03-01,20100CR,89.61,Long Island Rail Road
+2026-04-01,20100CR,89.76,Long Island Rail Road
+2026-05-01,20100CR,89.02,Long Island Rail Road
+2026-06-01,20100CR,89.16,Long Island Rail Road
+2026-07-01,20100CR,89.31,Long Island Rail Road
+2026-08-01,20100CR,89.31,Long Island Rail Road
+2026-09-01,20100CR,89.31,Long Island Rail Road
+2026-10-01,20100CR,89.19,Long Island Rail Road
+2019-12-01,30019CR,100.0,SEPTA Regional Rail (Philadelphia)
+2020-01-01,30019CR,99.94,SEPTA Regional Rail (Philadelphia)
+2020-02-01,30019CR,99.85,SEPTA Regional Rail (Philadelphia)
+2020-03-01,30019CR,95.52,SEPTA Regional Rail (Philadelphia)
+2020-04-01,30019CR,87.13,SEPTA Regional Rail (Philadelphia)
+2020-05-01,30019CR,78.67,SEPTA Regional Rail (Philadelphia)
+2020-06-01,30019CR,71.62,SEPTA Regional Rail (Philadelphia)
+2020-07-01,30019CR,65.07,SEPTA Regional Rail (Philadelphia)
+2020-08-01,30019CR,58.55,SEPTA Regional Rail (Philadelphia)
+2020-09-01,30019CR,51.36,SEPTA Regional Rail (Philadelphia)
+2020-10-01,30019CR,43.66,SEPTA Regional Rail (Philadelphia)
+2020-11-01,30019CR,37.04,SEPTA Regional Rail (Philadelphia)
+2020-12-01,30019CR,30.33,SEPTA Regional Rail (Philadelphia)
+2021-01-01,30019CR,23.29,SEPTA Regional Rail (Philadelphia)
+2021-02-01,30019CR,16.52,SEPTA Regional Rail (Philadelphia)
+2021-03-01,30019CR,14.1,SEPTA Regional Rail (Philadelphia)
+2021-04-01,30019CR,15.23,SEPTA Regional Rail (Philadelphia)
+2021-05-01,30019CR,16.79,SEPTA Regional Rail (Philadelphia)
+2021-06-01,30019CR,19.57,SEPTA Regional Rail (Philadelphia)
+2021-07-01,30019CR,21.18,SEPTA Regional Rail (Philadelphia)
+2021-08-01,30019CR,22.92,SEPTA Regional Rail (Philadelphia)
+2021-09-01,30019CR,24.84,SEPTA Regional Rail (Philadelphia)
+2021-10-01,30019CR,27.55,SEPTA Regional Rail (Philadelphia)
+2021-11-01,30019CR,30.13,SEPTA Regional Rail (Philadelphia)
+2021-12-01,30019CR,32.39,SEPTA Regional Rail (Philadelphia)
+2022-01-01,30019CR,33.63,SEPTA Regional Rail (Philadelphia)
+2022-02-01,30019CR,36.35,SEPTA Regional Rail (Philadelphia)
+2022-03-01,30019CR,39.46,SEPTA Regional Rail (Philadelphia)
+2022-04-01,30019CR,42.26,SEPTA Regional Rail (Philadelphia)
+2022-05-01,30019CR,44.76,SEPTA Regional Rail (Philadelphia)
+2022-06-01,30019CR,46.54,SEPTA Regional Rail (Philadelphia)
+2022-07-01,30019CR,47.77,SEPTA Regional Rail (Philadelphia)
+2022-08-01,30019CR,49.3,SEPTA Regional Rail (Philadelphia)
+2022-09-01,30019CR,50.25,SEPTA Regional Rail (Philadelphia)
+2022-10-01,30019CR,50.39,SEPTA Regional Rail (Philadelphia)
+2022-11-01,30019CR,50.72,SEPTA Regional Rail (Philadelphia)
+2022-12-01,30019CR,51.53,SEPTA Regional Rail (Philadelphia)
+2023-01-01,30019CR,53.2,SEPTA Regional Rail (Philadelphia)
+2023-02-01,30019CR,53.75,SEPTA Regional Rail (Philadelphia)
+2023-03-01,30019CR,54.0,SEPTA Regional Rail (Philadelphia)
+2023-04-01,30019CR,54.12,SEPTA Regional Rail (Philadelphia)
+2023-05-01,30019CR,54.61,SEPTA Regional Rail (Philadelphia)
+2023-06-01,30019CR,54.4,SEPTA Regional Rail (Philadelphia)
+2023-07-01,30019CR,54.78,SEPTA Regional Rail (Philadelphia)
+2023-08-01,30019CR,55.01,SEPTA Regional Rail (Philadelphia)
+2023-09-01,30019CR,55.6,SEPTA Regional Rail (Philadelphia)
+2023-10-01,30019CR,56.74,SEPTA Regional Rail (Philadelphia)
+2023-11-01,30019CR,57.81,SEPTA Regional Rail (Philadelphia)
+2023-12-01,30019CR,58.24,SEPTA Regional Rail (Philadelphia)
+2024-01-01,30019CR,59.01,SEPTA Regional Rail (Philadelphia)
+2024-02-01,30019CR,60.25,SEPTA Regional Rail (Philadelphia)
+2024-03-01,30019CR,61.14,SEPTA Regional Rail (Philadelphia)
+2024-04-01,30019CR,62.34,SEPTA Regional Rail (Philadelphia)
+2024-05-01,30019CR,63.63,SEPTA Regional Rail (Philadelphia)
+2024-06-01,30019CR,64.02,SEPTA Regional Rail (Philadelphia)
+2024-07-01,30019CR,65.39,SEPTA Regional Rail (Philadelphia)
+2024-08-01,30019CR,66.45,SEPTA Regional Rail (Philadelphia)
+2024-09-01,30019CR,67.5,SEPTA Regional Rail (Philadelphia)
+2024-10-01,30019CR,68.75,SEPTA Regional Rail (Philadelphia)
+2024-11-01,30019CR,69.4,SEPTA Regional Rail (Philadelphia)
+2024-12-01,30019CR,70.21,SEPTA Regional Rail (Philadelphia)
+2025-01-01,30019CR,70.89,SEPTA Regional Rail (Philadelphia)
+2025-02-01,30019CR,71.57,SEPTA Regional Rail (Philadelphia)
+2025-03-01,30019CR,72.18,SEPTA Regional Rail (Philadelphia)
+2025-04-01,30019CR,73.18,SEPTA Regional Rail (Philadelphia)
+2025-05-01,30019CR,73.58,SEPTA Regional Rail (Philadelphia)
+2025-06-01,30019CR,74.23,SEPTA Regional Rail (Philadelphia)
+2025-07-01,30019CR,75.36,SEPTA Regional Rail (Philadelphia)
+2025-08-01,30019CR,75.96,SEPTA Regional Rail (Philadelphia)
+2025-09-01,30019CR,77.26,SEPTA Regional Rail (Philadelphia)
+2025-10-01,30019CR,77.45,SEPTA Regional Rail (Philadelphia)
+2025-11-01,30019CR,77.4,SEPTA Regional Rail (Philadelphia)
+2025-12-01,30019CR,77.91,SEPTA Regional Rail (Philadelphia)
+2026-01-01,30019CR,78.17,SEPTA Regional Rail (Philadelphia)
+2026-02-01,30019CR,77.83,SEPTA Regional Rail (Philadelphia)
+2026-03-01,30019CR,78.17,SEPTA Regional Rail (Philadelphia)
+2026-04-01,30019CR,78.51,SEPTA Regional Rail (Philadelphia)
+2026-05-01,30019CR,78.84,SEPTA Regional Rail (Philadelphia)
+2026-06-01,30019CR,79.71,SEPTA Regional Rail (Philadelphia)
+2026-07-01,30019CR,78.45,SEPTA Regional Rail (Philadelphia)
+2026-08-01,30019CR,77.25,SEPTA Regional Rail (Philadelphia)
+2026-09-01,30019CR,75.74,SEPTA Regional Rail (Philadelphia)
+2026-10-01,30019CR,74.89,SEPTA Regional Rail (Philadelphia)
+2019-12-01,30019HR,100.0,SEPTA subway (Philadelphia)
+2020-01-01,30019HR,100.36,SEPTA subway (Philadelphia)
+2020-02-01,30019HR,100.45,SEPTA subway (Philadelphia)
+2020-03-01,30019HR,97.37,SEPTA subway (Philadelphia)
+2020-04-01,30019HR,90.27,SEPTA subway (Philadelphia)
+2020-05-01,30019HR,83.13,SEPTA subway (Philadelphia)
+2020-06-01,30019HR,77.88,SEPTA subway (Philadelphia)
+2020-07-01,30019HR,72.76,SEPTA subway (Philadelphia)
+2020-08-01,30019HR,67.41,SEPTA subway (Philadelphia)
+2020-09-01,30019HR,61.35,SEPTA subway (Philadelphia)
+2020-10-01,30019HR,54.58,SEPTA subway (Philadelphia)
+2020-11-01,30019HR,48.34,SEPTA subway (Philadelphia)
+2020-12-01,30019HR,42.32,SEPTA subway (Philadelphia)
+2021-01-01,30019HR,36.03,SEPTA subway (Philadelphia)
+2021-02-01,30019HR,30.05,SEPTA subway (Philadelphia)
+2021-03-01,30019HR,27.2,SEPTA subway (Philadelphia)
+2021-04-01,30019HR,28.7,SEPTA subway (Philadelphia)
+2021-05-01,30019HR,30.07,SEPTA subway (Philadelphia)
+2021-06-01,30019HR,31.39,SEPTA subway (Philadelphia)
+2021-07-01,30019HR,33.14,SEPTA subway (Philadelphia)
+2021-08-01,30019HR,35.02,SEPTA subway (Philadelphia)
+2021-09-01,30019HR,37.55,SEPTA subway (Philadelphia)
+2021-10-01,30019HR,40.16,SEPTA subway (Philadelphia)
+2021-11-01,30019HR,42.9,SEPTA subway (Philadelphia)
+2021-12-01,30019HR,45.27,SEPTA subway (Philadelphia)
+2022-01-01,30019HR,47.13,SEPTA subway (Philadelphia)
+2022-02-01,30019HR,49.6,SEPTA subway (Philadelphia)
+2022-03-01,30019HR,52.13,SEPTA subway (Philadelphia)
+2022-04-01,30019HR,54.16,SEPTA subway (Philadelphia)
+2022-05-01,30019HR,56.11,SEPTA subway (Philadelphia)
+2022-06-01,30019HR,57.53,SEPTA subway (Philadelphia)
+2022-07-01,30019HR,58.59,SEPTA subway (Philadelphia)
+2022-08-01,30019HR,60.0,SEPTA subway (Philadelphia)
+2022-09-01,30019HR,60.21,SEPTA subway (Philadelphia)
+2022-10-01,30019HR,60.27,SEPTA subway (Philadelphia)
+2022-11-01,30019HR,60.56,SEPTA subway (Philadelphia)
+2022-12-01,30019HR,61.29,SEPTA subway (Philadelphia)
+2023-01-01,30019HR,62.51,SEPTA subway (Philadelphia)
+2023-02-01,30019HR,62.8,SEPTA subway (Philadelphia)
+2023-03-01,30019HR,63.06,SEPTA subway (Philadelphia)
+2023-04-01,30019HR,63.14,SEPTA subway (Philadelphia)
+2023-05-01,30019HR,63.54,SEPTA subway (Philadelphia)
+2023-06-01,30019HR,63.53,SEPTA subway (Philadelphia)
+2023-07-01,30019HR,62.08,SEPTA subway (Philadelphia)
+2023-08-01,30019HR,60.71,SEPTA subway (Philadelphia)
+2023-09-01,30019HR,60.46,SEPTA subway (Philadelphia)
+2023-10-01,30019HR,60.68,SEPTA subway (Philadelphia)
+2023-11-01,30019HR,60.47,SEPTA subway (Philadelphia)
+2023-12-01,30019HR,59.58,SEPTA subway (Philadelphia)
+2024-01-01,30019HR,59.16,SEPTA subway (Philadelphia)
+2024-02-01,30019HR,59.25,SEPTA subway (Philadelphia)
+2024-03-01,30019HR,58.76,SEPTA subway (Philadelphia)
+2024-04-01,30019HR,59.47,SEPTA subway (Philadelphia)
+2024-05-01,30019HR,59.81,SEPTA subway (Philadelphia)
+2024-06-01,30019HR,60.14,SEPTA subway (Philadelphia)
+2024-07-01,30019HR,61.41,SEPTA subway (Philadelphia)
+2024-08-01,30019HR,62.71,SEPTA subway (Philadelphia)
+2024-09-01,30019HR,63.52,SEPTA subway (Philadelphia)
+2024-10-01,30019HR,64.32,SEPTA subway (Philadelphia)
+2024-11-01,30019HR,64.82,SEPTA subway (Philadelphia)
+2024-12-01,30019HR,65.29,SEPTA subway (Philadelphia)
+2025-01-01,30019HR,65.87,SEPTA subway (Philadelphia)
+2025-02-01,30019HR,66.18,SEPTA subway (Philadelphia)
+2025-03-01,30019HR,66.64,SEPTA subway (Philadelphia)
+2025-04-01,30019HR,66.76,SEPTA subway (Philadelphia)
+2025-05-01,30019HR,67.04,SEPTA subway (Philadelphia)
+2025-06-01,30019HR,67.48,SEPTA subway (Philadelphia)
+2025-07-01,30019HR,67.47,SEPTA subway (Philadelphia)
+2025-08-01,30019HR,66.59,SEPTA subway (Philadelphia)
+2025-09-01,30019HR,66.35,SEPTA subway (Philadelphia)
+2025-10-01,30019HR,65.81,SEPTA subway (Philadelphia)
+2025-11-01,30019HR,65.81,SEPTA subway (Philadelphia)
+2025-12-01,30019HR,65.9,SEPTA subway (Philadelphia)
+2026-01-01,30019HR,65.93,SEPTA subway (Philadelphia)
+2026-02-01,30019HR,65.54,SEPTA subway (Philadelphia)
+2026-03-01,30019HR,65.57,SEPTA subway (Philadelphia)
+2026-04-01,30019HR,65.13,SEPTA subway (Philadelphia)
+2026-05-01,30019HR,64.47,SEPTA subway (Philadelphia)
+2026-06-01,30019HR,64.37,SEPTA subway (Philadelphia)
+2026-07-01,30019HR,65.38,SEPTA subway (Philadelphia)
+2026-08-01,30019HR,66.41,SEPTA subway (Philadelphia)
+2026-09-01,30019HR,67.95,SEPTA subway (Philadelphia)
+2026-10-01,30019HR,68.51,SEPTA subway (Philadelphia)
+2019-12-01,30030HR,100.0,Washington Metro
+2020-01-01,30030HR,101.45,Washington Metro
+2020-02-01,30030HR,102.41,Washington Metro
+2020-03-01,30030HR,98.06,Washington Metro
+2020-04-01,30030HR,89.31,Washington Metro
+2020-05-01,30030HR,81.04,Washington Metro
+2020-06-01,30030HR,73.26,Washington Metro
+2020-07-01,30030HR,65.06,Washington Metro
+2020-08-01,30030HR,57.72,Washington Metro
+2020-09-01,30030HR,50.44,Washington Metro
+2020-10-01,30030HR,42.1,Washington Metro
+2020-11-01,30030HR,35.2,Washington Metro
+2020-12-01,30030HR,28.8,Washington Metro
+2021-01-01,30030HR,21.46,Washington Metro
+2021-02-01,30030HR,14.56,Washington Metro
+2021-03-01,30030HR,11.73,Washington Metro
+2021-04-01,30030HR,12.77,Washington Metro
+2021-05-01,30030HR,13.95,Washington Metro
+2021-06-01,30030HR,15.34,Washington Metro
+2021-07-01,30030HR,16.97,Washington Metro
+2021-08-01,30030HR,18.27,Washington Metro
+2021-09-01,30030HR,19.72,Washington Metro
+2021-10-01,30030HR,21.15,Washington Metro
+2021-11-01,30030HR,22.35,Washington Metro
+2021-12-01,30030HR,23.52,Washington Metro
+2022-01-01,30030HR,24.28,Washington Metro
+2022-02-01,30030HR,25.31,Washington Metro
+2022-03-01,30030HR,27.03,Washington Metro
+2022-04-01,30030HR,28.81,Washington Metro
+2022-05-01,30030HR,30.39,Washington Metro
+2022-06-01,30030HR,31.93,Washington Metro
+2022-07-01,30030HR,33.46,Washington Metro
+2022-08-01,30030HR,35.1,Washington Metro
+2022-09-01,30030HR,36.5,Washington Metro
+2022-10-01,30030HR,38.09,Washington Metro
+2022-11-01,30030HR,39.74,Washington Metro
+2022-12-01,30030HR,41.29,Washington Metro
+2023-01-01,30030HR,43.67,Washington Metro
+2023-02-01,30030HR,45.56,Washington Metro
+2023-03-01,30030HR,47.75,Washington Metro
+2023-04-01,30030HR,49.5,Washington Metro
+2023-05-01,30030HR,51.51,Washington Metro
+2023-06-01,30030HR,53.21,Washington Metro
+2023-07-01,30030HR,53.85,Washington Metro
+2023-08-01,30030HR,54.57,Washington Metro
+2023-09-01,30030HR,55.36,Washington Metro
+2023-10-01,30030HR,56.29,Washington Metro
+2023-11-01,30030HR,56.98,Washington Metro
+2023-12-01,30030HR,57.27,Washington Metro
+2024-01-01,30030HR,57.44,Washington Metro
+2024-02-01,30030HR,58.18,Washington Metro
+2024-03-01,30030HR,58.74,Washington Metro
+2024-04-01,30030HR,59.57,Washington Metro
+2024-05-01,30030HR,60.06,Washington Metro
+2024-06-01,30030HR,60.25,Washington Metro
+2024-07-01,30030HR,61.52,Washington Metro
+2024-08-01,30030HR,62.5,Washington Metro
+2024-09-01,30030HR,63.66,Washington Metro
+2024-10-01,30030HR,65.16,Washington Metro
+2024-11-01,30030HR,65.9,Washington Metro
+2024-12-01,30030HR,67.03,Washington Metro
+2025-01-01,30030HR,68.05,Washington Metro
+2025-02-01,30030HR,68.74,Washington Metro
+2025-03-01,30030HR,70.47,Washington Metro
+2025-04-01,30030HR,72.23,Washington Metro
+2025-05-01,30030HR,73.67,Washington Metro
+2025-06-01,30030HR,75.38,Washington Metro
+2025-07-01,30030HR,76.41,Washington Metro
+2025-08-01,30030HR,77.26,Washington Metro
+2025-09-01,30030HR,78.11,Washington Metro
+2025-10-01,30030HR,78.23,Washington Metro
+2025-11-01,30030HR,78.54,Washington Metro
+2025-12-01,30030HR,79.14,Washington Metro
+2026-01-01,30030HR,79.26,Washington Metro
+2026-02-01,30030HR,79.87,Washington Metro
+2026-03-01,30030HR,79.83,Washington Metro
+2026-04-01,30030HR,79.79,Washington Metro
+2026-05-01,30030HR,79.82,Washington Metro
+2026-06-01,30030HR,80.14,Washington Metro
+2026-07-01,30030HR,80.62,Washington Metro
+2026-08-01,30030HR,80.88,Washington Metro
+2026-09-01,30030HR,81.21,Washington Metro
+2026-10-01,30030HR,82.07,Washington Metro
+2019-12-01,30034CR,100.0,MARC (Maryland)
+2020-01-01,30034CR,101.4,MARC (Maryland)
+2020-02-01,30034CR,102.42,MARC (Maryland)
+2020-03-01,30034CR,98.18,MARC (Maryland)
+2020-04-01,30034CR,89.43,MARC (Maryland)
+2020-05-01,30034CR,80.75,MARC (Maryland)
+2020-06-01,30034CR,72.71,MARC (Maryland)
+2020-07-01,30034CR,64.65,MARC (Maryland)
+2020-08-01,30034CR,56.69,MARC (Maryland)
+2020-09-01,30034CR,49.26,MARC (Maryland)
+2020-10-01,30034CR,40.91,MARC (Maryland)
+2020-11-01,30034CR,33.91,MARC (Maryland)
+2020-12-01,30034CR,27.13,MARC (Maryland)
+2021-01-01,30034CR,19.14,MARC (Maryland)
+2021-02-01,30034CR,11.45,MARC (Maryland)
+2021-03-01,30034CR,7.92,MARC (Maryland)
+2021-04-01,30034CR,8.58,MARC (Maryland)
+2021-05-01,30034CR,9.14,MARC (Maryland)
+2021-06-01,30034CR,9.58,MARC (Maryland)
+2021-07-01,30034CR,10.44,MARC (Maryland)
+2021-08-01,30034CR,11.26,MARC (Maryland)
+2021-09-01,30034CR,12.33,MARC (Maryland)
+2021-10-01,30034CR,13.46,MARC (Maryland)
+2021-11-01,30034CR,14.77,MARC (Maryland)
+2021-12-01,30034CR,15.82,MARC (Maryland)
+2022-01-01,30034CR,16.59,MARC (Maryland)
+2022-02-01,30034CR,17.69,MARC (Maryland)
+2022-03-01,30034CR,19.31,MARC (Maryland)
+2022-04-01,30034CR,20.94,MARC (Maryland)
+2022-05-01,30034CR,22.8,MARC (Maryland)
+2022-06-01,30034CR,24.72,MARC (Maryland)
+2022-07-01,30034CR,25.79,MARC (Maryland)
+2022-08-01,30034CR,27.12,MARC (Maryland)
+2022-09-01,30034CR,28.09,MARC (Maryland)
+2022-10-01,30034CR,29.0,MARC (Maryland)
+2022-11-01,30034CR,29.78,MARC (Maryland)
+2022-12-01,30034CR,30.66,MARC (Maryland)
+2023-01-01,30034CR,32.13,MARC (Maryland)
+2023-02-01,30034CR,33.34,MARC (Maryland)
+2023-03-01,30034CR,34.44,MARC (Maryland)
+2023-04-01,30034CR,35.14,MARC (Maryland)
+2023-05-01,30034CR,36.1,MARC (Maryland)
+2023-06-01,30034CR,36.76,MARC (Maryland)
+2023-07-01,30034CR,37.29,MARC (Maryland)
+2023-08-01,30034CR,37.89,MARC (Maryland)
+2023-09-01,30034CR,38.41,MARC (Maryland)
+2023-10-01,30034CR,39.15,MARC (Maryland)
+2023-11-01,30034CR,39.84,MARC (Maryland)
+2023-12-01,30034CR,40.07,MARC (Maryland)
+2024-01-01,30034CR,40.52,MARC (Maryland)
+2024-02-01,30034CR,40.9,MARC (Maryland)
+2024-03-01,30034CR,41.17,MARC (Maryland)
+2024-04-01,30034CR,41.8,MARC (Maryland)
+2024-05-01,30034CR,41.98,MARC (Maryland)
+2024-06-01,30034CR,41.76,MARC (Maryland)
+2024-07-01,30034CR,42.43,MARC (Maryland)
+2024-08-01,30034CR,42.83,MARC (Maryland)
+2024-09-01,30034CR,43.12,MARC (Maryland)
+2024-10-01,30034CR,43.85,MARC (Maryland)
+2024-11-01,30034CR,43.93,MARC (Maryland)
+2024-12-01,30034CR,44.48,MARC (Maryland)
+2025-01-01,30034CR,44.55,MARC (Maryland)
+2025-02-01,30034CR,44.95,MARC (Maryland)
+2025-03-01,30034CR,46.46,MARC (Maryland)
+2025-04-01,30034CR,48.39,MARC (Maryland)
+2025-05-01,30034CR,49.86,MARC (Maryland)
+2025-06-01,30034CR,51.57,MARC (Maryland)
+2025-07-01,30034CR,53.14,MARC (Maryland)
+2025-08-01,30034CR,54.64,MARC (Maryland)
+2025-09-01,30034CR,56.34,MARC (Maryland)
+2025-10-01,30034CR,56.52,MARC (Maryland)
+2025-11-01,30034CR,56.78,MARC (Maryland)
+2025-12-01,30034CR,57.67,MARC (Maryland)
+2026-01-01,30034CR,58.0,MARC (Maryland)
+2026-02-01,30034CR,58.54,MARC (Maryland)
+2026-03-01,30034CR,58.51,MARC (Maryland)
+2026-04-01,30034CR,58.07,MARC (Maryland)
+2026-05-01,30034CR,57.66,MARC (Maryland)
+2026-06-01,30034CR,58.01,MARC (Maryland)
+2026-07-01,30034CR,57.99,MARC (Maryland)
+2026-08-01,30034CR,57.44,MARC (Maryland)
+2026-09-01,30034CR,57.43,MARC (Maryland)
+2026-10-01,30034CR,58.5,MARC (Maryland)
+2019-12-01,30034HR,100.0,Baltimore subway
+2020-01-01,30034HR,101.25,Baltimore subway
+2020-02-01,30034HR,102.62,Baltimore subway
+2020-03-01,30034HR,100.46,Baltimore subway
+2020-04-01,30034HR,93.37,Baltimore subway
+2020-05-01,30034HR,86.57,Baltimore subway
+2020-06-01,30034HR,80.14,Baltimore subway
+2020-07-01,30034HR,72.67,Baltimore subway
+2020-08-01,30034HR,65.99,Baltimore subway
+2020-09-01,30034HR,59.91,Baltimore subway
+2020-10-01,30034HR,52.16,Baltimore subway
+2020-11-01,30034HR,45.23,Baltimore subway
+2020-12-01,30034HR,38.81,Baltimore subway
+2021-01-01,30034HR,31.79,Baltimore subway
+2021-02-01,30034HR,24.58,Baltimore subway
+2021-03-01,30034HR,20.89,Baltimore subway
+2021-04-01,30034HR,21.55,Baltimore subway
+2021-05-01,30034HR,22.0,Baltimore subway
+2021-06-01,30034HR,22.08,Baltimore subway
+2021-07-01,30034HR,22.44,Baltimore subway
+2021-08-01,30034HR,22.67,Baltimore subway
+2021-09-01,30034HR,23.15,Baltimore subway
+2021-10-01,30034HR,23.63,Baltimore subway
+2021-11-01,30034HR,25.76,Baltimore subway
+2021-12-01,30034HR,27.63,Baltimore subway
+2022-01-01,30034HR,28.76,Baltimore subway
+2022-02-01,30034HR,29.91,Baltimore subway
+2022-03-01,30034HR,30.62,Baltimore subway
+2022-04-01,30034HR,30.69,Baltimore subway
+2022-05-01,30034HR,30.89,Baltimore subway
+2022-06-01,30034HR,30.78,Baltimore subway
+2022-07-01,30034HR,29.5,Baltimore subway
+2022-08-01,30034HR,29.31,Baltimore subway
+2022-09-01,30034HR,29.74,Baltimore subway
+2022-10-01,30034HR,30.37,Baltimore subway
+2022-11-01,30034HR,28.82,Baltimore subway
+2022-12-01,30034HR,27.18,Baltimore subway
+2023-01-01,30034HR,26.46,Baltimore subway
+2023-02-01,30034HR,25.73,Baltimore subway
+2023-03-01,30034HR,25.07,Baltimore subway
+2023-04-01,30034HR,24.9,Baltimore subway
+2023-05-01,30034HR,24.43,Baltimore subway
+2023-06-01,30034HR,24.0,Baltimore subway
+2023-07-01,30034HR,23.48,Baltimore subway
+2023-08-01,30034HR,22.27,Baltimore subway
+2023-09-01,30034HR,20.33,Baltimore subway
+2023-10-01,30034HR,18.66,Baltimore subway
+2023-11-01,30034HR,21.57,Baltimore subway
+2023-12-01,30034HR,25.31,Baltimore subway
+2024-01-01,30034HR,28.77,Baltimore subway
+2024-02-01,30034HR,32.81,Baltimore subway
+2024-03-01,30034HR,36.87,Baltimore subway
+2024-04-01,30034HR,40.72,Baltimore subway
+2024-05-01,30034HR,44.98,Baltimore subway
+2024-06-01,30034HR,50.0,Baltimore subway
+2024-07-01,30034HR,56.46,Baltimore subway
+2024-08-01,30034HR,62.84,Baltimore subway
+2024-09-01,30034HR,68.28,Baltimore subway
+2024-10-01,30034HR,73.69,Baltimore subway
+2024-11-01,30034HR,74.26,Baltimore subway
+2024-12-01,30034HR,75.77,Baltimore subway
+2025-01-01,30034HR,77.47,Baltimore subway
+2025-02-01,30034HR,77.94,Baltimore subway
+2025-03-01,30034HR,78.95,Baltimore subway
+2025-04-01,30034HR,78.52,Baltimore subway
+2025-05-01,30034HR,77.97,Baltimore subway
+2025-06-01,30034HR,76.43,Baltimore subway
+2025-07-01,30034HR,73.81,Baltimore subway
+2025-08-01,30034HR,70.65,Baltimore subway
+2025-09-01,30034HR,68.7,Baltimore subway
+2025-10-01,30034HR,66.51,Baltimore subway
+2025-11-01,30034HR,65.41,Baltimore subway
+2025-12-01,30034HR,63.14,Baltimore subway
+2026-01-01,30034HR,60.54,Baltimore subway
+2026-02-01,30034HR,58.38,Baltimore subway
+2026-03-01,30034HR,56.53,Baltimore subway
+2026-04-01,30034HR,56.54,Baltimore subway
+2026-05-01,30034HR,56.63,Baltimore subway
+2026-06-01,30034HR,58.36,Baltimore subway
+2026-07-01,30034HR,58.55,Baltimore subway
+2026-08-01,30034HR,59.27,Baltimore subway
+2026-09-01,30034HR,59.65,Baltimore subway
+2026-10-01,30034HR,60.44,Baltimore subway
+2019-12-01,30073CR,100.0,Virginia Railway Express
+2020-01-01,30073CR,101.95,Virginia Railway Express
+2020-02-01,30073CR,102.32,Virginia Railway Express
+2020-03-01,30073CR,97.87,Virginia Railway Express
+2020-04-01,30073CR,88.95,Virginia Railway Express
+2020-05-01,30073CR,80.2,Virginia Railway Express
+2020-06-01,30073CR,71.82,Virginia Railway Express
+2020-07-01,30073CR,63.17,Virginia Railway Express
+2020-08-01,30073CR,54.72,Virginia Railway Express
+2020-09-01,30073CR,46.93,Virginia Railway Express
+2020-10-01,30073CR,38.14,Virginia Railway Express
+2020-11-01,30073CR,31.32,Virginia Railway Express
+2020-12-01,30073CR,24.74,Virginia Railway Express
+2021-01-01,30073CR,16.69,Virginia Railway Express
+2021-02-01,30073CR,9.37,Virginia Railway Express
+2021-03-01,30073CR,5.85,Virginia Railway Express
+2021-04-01,30073CR,6.36,Virginia Railway Express
+2021-05-01,30073CR,6.92,Virginia Railway Express
+2021-06-01,30073CR,7.61,Virginia Railway Express
+2021-07-01,30073CR,8.31,Virginia Railway Express
+2021-08-01,30073CR,9.04,Virginia Railway Express
+2021-09-01,30073CR,9.71,Virginia Railway Express
+2021-10-01,30073CR,10.37,Virginia Railway Express
+2021-11-01,30073CR,11.14,Virginia Railway Express
+2021-12-01,30073CR,11.84,Virginia Railway Express
+2022-01-01,30073CR,12.23,Virginia Railway Express
+2022-02-01,30073CR,12.93,Virginia Railway Express
+2022-03-01,30073CR,14.21,Virginia Railway Express
+2022-04-01,30073CR,15.52,Virginia Railway Express
+2022-05-01,30073CR,16.97,Virginia Railway Express
+2022-06-01,30073CR,18.33,Virginia Railway Express
+2022-07-01,30073CR,19.33,Virginia Railway Express
+2022-08-01,30073CR,20.67,Virginia Railway Express
+2022-09-01,30073CR,22.54,Virginia Railway Express
+2022-10-01,30073CR,23.97,Virginia Railway Express
+2022-11-01,30073CR,25.16,Virginia Railway Express
+2022-12-01,30073CR,26.0,Virginia Railway Express
+2023-01-01,30073CR,27.85,Virginia Railway Express
+2023-02-01,30073CR,29.3,Virginia Railway Express
+2023-03-01,30073CR,30.57,Virginia Railway Express
+2023-04-01,30073CR,31.31,Virginia Railway Express
+2023-05-01,30073CR,32.08,Virginia Railway Express
+2023-06-01,30073CR,32.68,Virginia Railway Express
+2023-07-01,30073CR,33.1,Virginia Railway Express
+2023-08-01,30073CR,33.74,Virginia Railway Express
+2023-09-01,30073CR,33.39,Virginia Railway Express
+2023-10-01,30073CR,33.73,Virginia Railway Express
+2023-11-01,30073CR,34.01,Virginia Railway Express
+2023-12-01,30073CR,34.25,Virginia Railway Express
+2024-01-01,30073CR,34.44,Virginia Railway Express
+2024-02-01,30073CR,34.86,Virginia Railway Express
+2024-03-01,30073CR,34.72,Virginia Railway Express
+2024-04-01,30073CR,35.36,Virginia Railway Express
+2024-05-01,30073CR,35.63,Virginia Railway Express
+2024-06-01,30073CR,35.43,Virginia Railway Express
+2024-07-01,30073CR,35.79,Virginia Railway Express
+2024-08-01,30073CR,35.48,Virginia Railway Express
+2024-09-01,30073CR,35.63,Virginia Railway Express
+2024-10-01,30073CR,35.92,Virginia Railway Express
+2024-11-01,30073CR,35.59,Virginia Railway Express
+2024-12-01,30073CR,35.78,Virginia Railway Express
+2025-01-01,30073CR,35.53,Virginia Railway Express
+2025-02-01,30073CR,35.88,Virginia Railway Express
+2025-03-01,30073CR,38.12,Virginia Railway Express
+2025-04-01,30073CR,40.49,Virginia Railway Express
+2025-05-01,30073CR,42.52,Virginia Railway Express
+2025-06-01,30073CR,44.29,Virginia Railway Express
+2025-07-01,30073CR,46.58,Virginia Railway Express
+2025-08-01,30073CR,48.37,Virginia Railway Express
+2025-09-01,30073CR,50.43,Virginia Railway Express
+2025-10-01,30073CR,50.61,Virginia Railway Express
+2025-11-01,30073CR,51.32,Virginia Railway Express
+2025-12-01,30073CR,52.68,Virginia Railway Express
+2026-01-01,30073CR,53.17,Virginia Railway Express
+2026-02-01,30073CR,53.43,Virginia Railway Express
+2026-03-01,30073CR,52.43,Virginia Railway Express
+2026-04-01,30073CR,51.03,Virginia Railway Express
+2026-05-01,30073CR,49.41,Virginia Railway Express
+2026-06-01,30073CR,48.61,Virginia Railway Express
+2026-07-01,30073CR,47.22,Virginia Railway Express
+2026-08-01,30073CR,45.89,Virginia Railway Express
+2026-09-01,30073CR,44.76,Virginia Railway Express
+2026-10-01,30073CR,44.9,Virginia Railway Express
+2019-12-01,40022HR,100.0,MARTA (Atlanta)
+2020-01-01,40022HR,99.2,MARTA (Atlanta)
+2020-02-01,40022HR,97.61,MARTA (Atlanta)
+2020-03-01,40022HR,93.91,MARTA (Atlanta)
+2020-04-01,40022HR,87.05,MARTA (Atlanta)
+2020-05-01,40022HR,79.54,MARTA (Atlanta)
+2020-06-01,40022HR,73.33,MARTA (Atlanta)
+2020-07-01,40022HR,67.38,MARTA (Atlanta)
+2020-08-01,40022HR,60.95,MARTA (Atlanta)
+2020-09-01,40022HR,55.03,MARTA (Atlanta)
+2020-10-01,40022HR,48.75,MARTA (Atlanta)
+2020-11-01,40022HR,43.71,MARTA (Atlanta)
+2020-12-01,40022HR,38.94,MARTA (Atlanta)
+2021-01-01,40022HR,33.71,MARTA (Atlanta)
+2021-02-01,40022HR,28.79,MARTA (Atlanta)
+2021-03-01,40022HR,26.59,MARTA (Atlanta)
+2021-04-01,40022HR,27.77,MARTA (Atlanta)
+2021-05-01,40022HR,28.94,MARTA (Atlanta)
+2021-06-01,40022HR,30.0,MARTA (Atlanta)
+2021-07-01,40022HR,31.21,MARTA (Atlanta)
+2021-08-01,40022HR,32.52,MARTA (Atlanta)
+2021-09-01,40022HR,33.98,MARTA (Atlanta)
+2021-10-01,40022HR,35.18,MARTA (Atlanta)
+2021-11-01,40022HR,36.29,MARTA (Atlanta)
+2021-12-01,40022HR,37.21,MARTA (Atlanta)
+2022-01-01,40022HR,37.91,MARTA (Atlanta)
+2022-02-01,40022HR,38.8,MARTA (Atlanta)
+2022-03-01,40022HR,39.78,MARTA (Atlanta)
+2022-04-01,40022HR,40.74,MARTA (Atlanta)
+2022-05-01,40022HR,41.61,MARTA (Atlanta)
+2022-06-01,40022HR,42.22,MARTA (Atlanta)
+2022-07-01,40022HR,42.76,MARTA (Atlanta)
+2022-08-01,40022HR,43.5,MARTA (Atlanta)
+2022-09-01,40022HR,44.18,MARTA (Atlanta)
+2022-10-01,40022HR,44.8,MARTA (Atlanta)
+2022-11-01,40022HR,45.27,MARTA (Atlanta)
+2022-12-01,40022HR,45.65,MARTA (Atlanta)
+2023-01-01,40022HR,46.54,MARTA (Atlanta)
+2023-02-01,40022HR,47.18,MARTA (Atlanta)
+2023-03-01,40022HR,47.74,MARTA (Atlanta)
+2023-04-01,40022HR,48.3,MARTA (Atlanta)
+2023-05-01,40022HR,48.87,MARTA (Atlanta)
+2023-06-01,40022HR,49.2,MARTA (Atlanta)
+2023-07-01,40022HR,49.47,MARTA (Atlanta)
+2023-08-01,40022HR,49.88,MARTA (Atlanta)
+2023-09-01,40022HR,50.05,MARTA (Atlanta)
+2023-10-01,40022HR,50.41,MARTA (Atlanta)
+2023-11-01,40022HR,50.69,MARTA (Atlanta)
+2023-12-01,40022HR,51.06,MARTA (Atlanta)
+2024-01-01,40022HR,51.05,MARTA (Atlanta)
+2024-02-01,40022HR,51.17,MARTA (Atlanta)
+2024-03-01,40022HR,51.2,MARTA (Atlanta)
+2024-04-01,40022HR,50.77,MARTA (Atlanta)
+2024-05-01,40022HR,50.44,MARTA (Atlanta)
+2024-06-01,40022HR,50.38,MARTA (Atlanta)
+2024-07-01,40022HR,50.38,MARTA (Atlanta)
+2024-08-01,40022HR,50.01,MARTA (Atlanta)
+2024-09-01,40022HR,49.53,MARTA (Atlanta)
+2024-10-01,40022HR,49.32,MARTA (Atlanta)
+2024-11-01,40022HR,48.87,MARTA (Atlanta)
+2024-12-01,40022HR,48.48,MARTA (Atlanta)
+2025-01-01,40022HR,48.16,MARTA (Atlanta)
+2025-02-01,40022HR,48.1,MARTA (Atlanta)
+2025-03-01,40022HR,48.15,MARTA (Atlanta)
+2025-04-01,40022HR,48.68,MARTA (Atlanta)
+2025-05-01,40022HR,49.01,MARTA (Atlanta)
+2025-06-01,40022HR,49.17,MARTA (Atlanta)
+2025-07-01,40022HR,49.57,MARTA (Atlanta)
+2025-08-01,40022HR,49.75,MARTA (Atlanta)
+2025-09-01,40022HR,50.18,MARTA (Atlanta)
+2025-10-01,40022HR,50.32,MARTA (Atlanta)
+2025-11-01,40022HR,50.1,MARTA (Atlanta)
+2025-12-01,40022HR,49.84,MARTA (Atlanta)
+2026-01-01,40022HR,51.39,MARTA (Atlanta)
+2026-02-01,40022HR,53.18,MARTA (Atlanta)
+2026-03-01,40022HR,55.34,MARTA (Atlanta)
+2026-04-01,40022HR,58.21,MARTA (Atlanta)
+2026-05-01,40022HR,59.83,MARTA (Atlanta)
+2026-06-01,40022HR,62.57,MARTA (Atlanta)
+2026-07-01,40022HR,65.3,MARTA (Atlanta)
+2026-08-01,40022HR,66.32,MARTA (Atlanta)
+2026-09-01,40022HR,67.8,MARTA (Atlanta)
+2026-10-01,40022HR,70.03,MARTA (Atlanta)
+2019-12-01,40034HR,100.0,Metrorail (Miami)
+2020-01-01,40034HR,99.27,Metrorail (Miami)
+2020-02-01,40034HR,99.53,Metrorail (Miami)
+2020-03-01,40034HR,96.61,Metrorail (Miami)
+2020-04-01,40034HR,89.58,Metrorail (Miami)
+2020-05-01,40034HR,82.97,Metrorail (Miami)
+2020-06-01,40034HR,78.81,Metrorail (Miami)
+2020-07-01,40034HR,74.46,Metrorail (Miami)
+2020-08-01,40034HR,69.91,Metrorail (Miami)
+2020-09-01,40034HR,65.63,Metrorail (Miami)
+2020-10-01,40034HR,60.8,Metrorail (Miami)
+2020-11-01,40034HR,56.54,Metrorail (Miami)
+2020-12-01,40034HR,52.86,Metrorail (Miami)
+2021-01-01,40034HR,48.56,Metrorail (Miami)
+2021-02-01,40034HR,44.03,Metrorail (Miami)
+2021-03-01,40034HR,43.42,Metrorail (Miami)
+2021-04-01,40034HR,46.41,Metrorail (Miami)
+2021-05-01,40034HR,49.45,Metrorail (Miami)
+2021-06-01,40034HR,50.08,Metrorail (Miami)
+2021-07-01,40034HR,50.58,Metrorail (Miami)
+2021-08-01,40034HR,51.18,Metrorail (Miami)
+2021-09-01,40034HR,51.96,Metrorail (Miami)
+2021-10-01,40034HR,52.37,Metrorail (Miami)
+2021-11-01,40034HR,53.21,Metrorail (Miami)
+2021-12-01,40034HR,53.72,Metrorail (Miami)
+2022-01-01,40034HR,53.9,Metrorail (Miami)
+2022-02-01,40034HR,54.87,Metrorail (Miami)
+2022-03-01,40034HR,55.8,Metrorail (Miami)
+2022-04-01,40034HR,56.9,Metrorail (Miami)
+2022-05-01,40034HR,57.66,Metrorail (Miami)
+2022-06-01,40034HR,59.05,Metrorail (Miami)
+2022-07-01,40034HR,60.33,Metrorail (Miami)
+2022-08-01,40034HR,62.14,Metrorail (Miami)
+2022-09-01,40034HR,63.34,Metrorail (Miami)
+2022-10-01,40034HR,64.49,Metrorail (Miami)
+2022-11-01,40034HR,65.62,Metrorail (Miami)
+2022-12-01,40034HR,66.74,Metrorail (Miami)
+2023-01-01,40034HR,68.37,Metrorail (Miami)
+2023-02-01,40034HR,69.3,Metrorail (Miami)
+2023-03-01,40034HR,70.15,Metrorail (Miami)
+2023-04-01,40034HR,70.49,Metrorail (Miami)
+2023-05-01,40034HR,71.2,Metrorail (Miami)
+2023-06-01,40034HR,71.71,Metrorail (Miami)
+2023-07-01,40034HR,72.09,Metrorail (Miami)
+2023-08-01,40034HR,72.63,Metrorail (Miami)
+2023-09-01,40034HR,73.38,Metrorail (Miami)
+2023-10-01,40034HR,74.39,Metrorail (Miami)
+2023-11-01,40034HR,73.73,Metrorail (Miami)
+2023-12-01,40034HR,74.36,Metrorail (Miami)
+2024-01-01,40034HR,74.95,Metrorail (Miami)
+2024-02-01,40034HR,75.87,Metrorail (Miami)
+2024-03-01,40034HR,76.23,Metrorail (Miami)
+2024-04-01,40034HR,77.6,Metrorail (Miami)
+2024-05-01,40034HR,78.5,Metrorail (Miami)
+2024-06-01,40034HR,78.64,Metrorail (Miami)
+2024-07-01,40034HR,79.39,Metrorail (Miami)
+2024-08-01,40034HR,79.8,Metrorail (Miami)
+2024-09-01,40034HR,80.32,Metrorail (Miami)
+2024-10-01,40034HR,80.78,Metrorail (Miami)
+2024-11-01,40034HR,82.36,Metrorail (Miami)
+2024-12-01,40034HR,82.5,Metrorail (Miami)
+2025-01-01,40034HR,82.72,Metrorail (Miami)
+2025-02-01,40034HR,82.65,Metrorail (Miami)
+2025-03-01,40034HR,82.82,Metrorail (Miami)
+2025-04-01,40034HR,82.89,Metrorail (Miami)
+2025-05-01,40034HR,82.59,Metrorail (Miami)
+2025-06-01,40034HR,82.82,Metrorail (Miami)
+2025-07-01,40034HR,82.89,Metrorail (Miami)
+2025-08-01,40034HR,82.65,Metrorail (Miami)
+2025-09-01,40034HR,82.89,Metrorail (Miami)
+2025-10-01,40034HR,83.24,Metrorail (Miami)
+2025-11-01,40034HR,82.78,Metrorail (Miami)
+2025-12-01,40034HR,82.83,Metrorail (Miami)
+2026-01-01,40034HR,82.77,Metrorail (Miami)
+2026-02-01,40034HR,82.67,Metrorail (Miami)
+2026-03-01,40034HR,82.6,Metrorail (Miami)
+2026-04-01,40034HR,82.51,Metrorail (Miami)
+2026-05-01,40034HR,82.13,Metrorail (Miami)
+2026-06-01,40034HR,82.66,Metrorail (Miami)
+2026-07-01,40034HR,82.53,Metrorail (Miami)
+2026-08-01,40034HR,82.26,Metrorail (Miami)
+2026-09-01,40034HR,81.81,Metrorail (Miami)
+2026-10-01,40034HR,81.11,Metrorail (Miami)
+2019-12-01,40077CR,100.0,Tri-Rail (South Florida)
+2020-01-01,40077CR,100.13,Tri-Rail (South Florida)
+2020-02-01,40077CR,100.25,Tri-Rail (South Florida)
+2020-03-01,40077CR,97.26,Tri-Rail (South Florida)
+2020-04-01,40077CR,90.07,Tri-Rail (South Florida)
+2020-05-01,40077CR,83.22,Tri-Rail (South Florida)
+2020-06-01,40077CR,78.35,Tri-Rail (South Florida)
+2020-07-01,40077CR,73.33,Tri-Rail (South Florida)
+2020-08-01,40077CR,67.71,Tri-Rail (South Florida)
+2020-09-01,40077CR,63.41,Tri-Rail (South Florida)
+2020-10-01,40077CR,57.98,Tri-Rail (South Florida)
+2020-11-01,40077CR,53.33,Tri-Rail (South Florida)
+2020-12-01,40077CR,49.04,Tri-Rail (South Florida)
+2021-01-01,40077CR,44.2,Tri-Rail (South Florida)
+2021-02-01,40077CR,39.5,Tri-Rail (South Florida)
+2021-03-01,40077CR,38.06,Tri-Rail (South Florida)
+2021-04-01,40077CR,40.68,Tri-Rail (South Florida)
+2021-05-01,40077CR,43.21,Tri-Rail (South Florida)
+2021-06-01,40077CR,45.15,Tri-Rail (South Florida)
+2021-07-01,40077CR,46.9,Tri-Rail (South Florida)
+2021-08-01,40077CR,49.16,Tri-Rail (South Florida)
+2021-09-01,40077CR,50.95,Tri-Rail (South Florida)
+2021-10-01,40077CR,52.74,Tri-Rail (South Florida)
+2021-11-01,40077CR,54.74,Tri-Rail (South Florida)
+2021-12-01,40077CR,56.51,Tri-Rail (South Florida)
+2022-01-01,40077CR,58.16,Tri-Rail (South Florida)
+2022-02-01,40077CR,60.01,Tri-Rail (South Florida)
+2022-03-01,40077CR,62.41,Tri-Rail (South Florida)
+2022-04-01,40077CR,64.53,Tri-Rail (South Florida)
+2022-05-01,40077CR,66.34,Tri-Rail (South Florida)
+2022-06-01,40077CR,67.66,Tri-Rail (South Florida)
+2022-07-01,40077CR,69.03,Tri-Rail (South Florida)
+2022-08-01,40077CR,70.8,Tri-Rail (South Florida)
+2022-09-01,40077CR,72.06,Tri-Rail (South Florida)
+2022-10-01,40077CR,73.45,Tri-Rail (South Florida)
+2022-11-01,40077CR,74.33,Tri-Rail (South Florida)
+2022-12-01,40077CR,75.55,Tri-Rail (South Florida)
+2023-01-01,40077CR,77.34,Tri-Rail (South Florida)
+2023-02-01,40077CR,78.83,Tri-Rail (South Florida)
+2023-03-01,40077CR,80.17,Tri-Rail (South Florida)
+2023-04-01,40077CR,81.01,Tri-Rail (South Florida)
+2023-05-01,40077CR,82.2,Tri-Rail (South Florida)
+2023-06-01,40077CR,83.11,Tri-Rail (South Florida)
+2023-07-01,40077CR,83.77,Tri-Rail (South Florida)
+2023-08-01,40077CR,84.59,Tri-Rail (South Florida)
+2023-09-01,40077CR,85.6,Tri-Rail (South Florida)
+2023-10-01,40077CR,86.65,Tri-Rail (South Florida)
+2023-11-01,40077CR,87.87,Tri-Rail (South Florida)
+2023-12-01,40077CR,88.57,Tri-Rail (South Florida)
+2024-01-01,40077CR,89.51,Tri-Rail (South Florida)
+2024-02-01,40077CR,90.88,Tri-Rail (South Florida)
+2024-03-01,40077CR,91.8,Tri-Rail (South Florida)
+2024-04-01,40077CR,93.44,Tri-Rail (South Florida)
+2024-05-01,40077CR,94.82,Tri-Rail (South Florida)
+2024-06-01,40077CR,95.66,Tri-Rail (South Florida)
+2024-07-01,40077CR,97.12,Tri-Rail (South Florida)
+2024-08-01,40077CR,98.04,Tri-Rail (South Florida)
+2024-09-01,40077CR,98.91,Tri-Rail (South Florida)
+2024-10-01,40077CR,99.29,Tri-Rail (South Florida)
+2024-11-01,40077CR,100.2,Tri-Rail (South Florida)
+2024-12-01,40077CR,101.34,Tri-Rail (South Florida)
+2025-01-01,40077CR,101.93,Tri-Rail (South Florida)
+2025-02-01,40077CR,101.85,Tri-Rail (South Florida)
+2025-03-01,40077CR,101.83,Tri-Rail (South Florida)
+2025-04-01,40077CR,101.89,Tri-Rail (South Florida)
+2025-05-01,40077CR,101.75,Tri-Rail (South Florida)
+2025-06-01,40077CR,101.98,Tri-Rail (South Florida)
+2025-07-01,40077CR,101.84,Tri-Rail (South Florida)
+2025-08-01,40077CR,101.59,Tri-Rail (South Florida)
+2025-09-01,40077CR,101.74,Tri-Rail (South Florida)
+2025-10-01,40077CR,102.3,Tri-Rail (South Florida)
+2025-11-01,40077CR,101.63,Tri-Rail (South Florida)
+2025-12-01,40077CR,101.27,Tri-Rail (South Florida)
+2026-01-01,40077CR,100.51,Tri-Rail (South Florida)
+2026-02-01,40077CR,99.81,Tri-Rail (South Florida)
+2026-03-01,40077CR,99.74,Tri-Rail (South Florida)
+2026-04-01,40077CR,99.47,Tri-Rail (South Florida)
+2026-05-01,40077CR,99.19,Tri-Rail (South Florida)
+2026-06-01,40077CR,99.7,Tri-Rail (South Florida)
+2026-07-01,40077CR,100.0,Tri-Rail (South Florida)
+2026-08-01,40077CR,99.95,Tri-Rail (South Florida)
+2026-09-01,40077CR,99.62,Tri-Rail (South Florida)
+2026-10-01,40077CR,99.2,Tri-Rail (South Florida)
+2019-12-01,40094HR,100.0,Tren Urbano (San Juan)
+2020-01-01,40094HR,97.15,Tren Urbano (San Juan)
+2020-02-01,40094HR,96.79,Tren Urbano (San Juan)
+2020-03-01,40094HR,91.12,Tren Urbano (San Juan)
+2020-04-01,40094HR,82.55,Tren Urbano (San Juan)
+2020-05-01,40094HR,74.27,Tren Urbano (San Juan)
+2020-06-01,40094HR,67.46,Tren Urbano (San Juan)
+2020-07-01,40094HR,61.17,Tren Urbano (San Juan)
+2020-08-01,40094HR,52.89,Tren Urbano (San Juan)
+2020-09-01,40094HR,44.43,Tren Urbano (San Juan)
+2020-10-01,40094HR,34.83,Tren Urbano (San Juan)
+2020-11-01,40094HR,28.03,Tren Urbano (San Juan)
+2020-12-01,40094HR,21.73,Tren Urbano (San Juan)
+2021-01-01,40094HR,17.11,Tren Urbano (San Juan)
+2021-02-01,40094HR,10.79,Tren Urbano (San Juan)
+2021-03-01,40094HR,9.16,Tren Urbano (San Juan)
+2021-04-01,40094HR,11.28,Tren Urbano (San Juan)
+2021-05-01,40094HR,13.56,Tren Urbano (San Juan)
+2021-06-01,40094HR,15.97,Tren Urbano (San Juan)
+2021-07-01,40094HR,17.87,Tren Urbano (San Juan)
+2021-08-01,40094HR,20.89,Tren Urbano (San Juan)
+2021-09-01,40094HR,24.16,Tren Urbano (San Juan)
+2021-10-01,40094HR,27.57,Tren Urbano (San Juan)
+2021-11-01,40094HR,29.69,Tren Urbano (San Juan)
+2021-12-01,40094HR,31.52,Tren Urbano (San Juan)
+2022-01-01,40094HR,32.41,Tren Urbano (San Juan)
+2022-02-01,40094HR,33.85,Tren Urbano (San Juan)
+2022-03-01,40094HR,36.06,Tren Urbano (San Juan)
+2022-04-01,40094HR,37.73,Tren Urbano (San Juan)
+2022-05-01,40094HR,39.44,Tren Urbano (San Juan)
+2022-06-01,40094HR,40.55,Tren Urbano (San Juan)
+2022-07-01,40094HR,41.77,Tren Urbano (San Juan)
+2022-08-01,40094HR,43.43,Tren Urbano (San Juan)
+2022-09-01,40094HR,43.78,Tren Urbano (San Juan)
+2022-10-01,40094HR,44.82,Tren Urbano (San Juan)
+2022-11-01,40094HR,46.01,Tren Urbano (San Juan)
+2022-12-01,40094HR,46.88,Tren Urbano (San Juan)
+2023-01-01,40094HR,49.33,Tren Urbano (San Juan)
+2023-02-01,40094HR,50.7,Tren Urbano (San Juan)
+2023-03-01,40094HR,51.18,Tren Urbano (San Juan)
+2023-04-01,40094HR,51.34,Tren Urbano (San Juan)
+2023-05-01,40094HR,52.03,Tren Urbano (San Juan)
+2023-06-01,40094HR,52.22,Tren Urbano (San Juan)
+2023-07-01,40094HR,51.61,Tren Urbano (San Juan)
+2023-08-01,40094HR,51.87,Tren Urbano (San Juan)
+2023-09-01,40094HR,52.99,Tren Urbano (San Juan)
+2023-10-01,40094HR,53.08,Tren Urbano (San Juan)
+2023-11-01,40094HR,52.74,Tren Urbano (San Juan)
+2023-12-01,40094HR,52.32,Tren Urbano (San Juan)
+2024-01-01,40094HR,53.79,Tren Urbano (San Juan)
+2024-02-01,40094HR,53.87,Tren Urbano (San Juan)
+2024-03-01,40094HR,55.42,Tren Urbano (San Juan)
+2024-04-01,40094HR,58.58,Tren Urbano (San Juan)
+2024-05-01,40094HR,60.85,Tren Urbano (San Juan)
+2024-06-01,40094HR,63.22,Tren Urbano (San Juan)
+2024-07-01,40094HR,66.35,Tren Urbano (San Juan)
+2024-08-01,40094HR,68.9,Tren Urbano (San Juan)
+2024-09-01,40094HR,72.83,Tren Urbano (San Juan)
+2024-10-01,40094HR,77.56,Tren Urbano (San Juan)
+2024-11-01,40094HR,80.93,Tren Urbano (San Juan)
+2024-12-01,40094HR,84.8,Tren Urbano (San Juan)
+2025-01-01,40094HR,89.01,Tren Urbano (San Juan)
+2025-02-01,40094HR,92.26,Tren Urbano (San Juan)
+2025-03-01,40094HR,95.09,Tren Urbano (San Juan)
+2025-04-01,40094HR,96.73,Tren Urbano (San Juan)
+2025-05-01,40094HR,94.65,Tren Urbano (San Juan)
+2025-06-01,40094HR,93.04,Tren Urbano (San Juan)
+2025-07-01,40094HR,93.89,Tren Urbano (San Juan)
+2025-08-01,40094HR,96.07,Tren Urbano (San Juan)
+2025-09-01,40094HR,96.98,Tren Urbano (San Juan)
+2025-10-01,40094HR,97.11,Tren Urbano (San Juan)
+2025-11-01,40094HR,98.18,Tren Urbano (San Juan)
+2025-12-01,40094HR,98.5,Tren Urbano (San Juan)
+2026-01-01,40094HR,98.03,Tren Urbano (San Juan)
+2026-02-01,40094HR,98.54,Tren Urbano (San Juan)
+2026-03-01,40094HR,98.4,Tren Urbano (San Juan)
+2026-04-01,40094HR,98.48,Tren Urbano (San Juan)
+2026-05-01,40094HR,102.4,Tren Urbano (San Juan)
+2026-06-01,40094HR,106.28,Tren Urbano (San Juan)
+2026-07-01,40094HR,106.75,Tren Urbano (San Juan)
+2026-08-01,40094HR,106.49,Tren Urbano (San Juan)
+2026-09-01,40094HR,107.1,Tren Urbano (San Juan)
+2026-10-01,40094HR,108.43,Tren Urbano (San Juan)
+2019-12-01,50015HR,100.0,Cleveland Red Line
+2020-01-01,50015HR,98.63,Cleveland Red Line
+2020-02-01,50015HR,97.02,Cleveland Red Line
+2020-03-01,50015HR,92.59,Cleveland Red Line
+2020-04-01,50015HR,86.01,Cleveland Red Line
+2020-05-01,50015HR,79.64,Cleveland Red Line
+2020-06-01,50015HR,76.62,Cleveland Red Line
+2020-07-01,50015HR,72.14,Cleveland Red Line
+2020-08-01,50015HR,68.08,Cleveland Red Line
+2020-09-01,50015HR,62.53,Cleveland Red Line
+2020-10-01,50015HR,56.89,Cleveland Red Line
+2020-11-01,50015HR,51.41,Cleveland Red Line
+2020-12-01,50015HR,46.56,Cleveland Red Line
+2021-01-01,50015HR,43.02,Cleveland Red Line
+2021-02-01,50015HR,39.6,Cleveland Red Line
+2021-03-01,50015HR,38.16,Cleveland Red Line
+2021-04-01,50015HR,38.68,Cleveland Red Line
+2021-05-01,50015HR,39.08,Cleveland Red Line
+2021-06-01,50015HR,39.25,Cleveland Red Line
+2021-07-01,50015HR,39.46,Cleveland Red Line
+2021-08-01,50015HR,39.8,Cleveland Red Line
+2021-09-01,50015HR,40.36,Cleveland Red Line
+2021-10-01,50015HR,41.03,Cleveland Red Line
+2021-11-01,50015HR,42.08,Cleveland Red Line
+2021-12-01,50015HR,42.71,Cleveland Red Line
+2022-01-01,50015HR,43.4,Cleveland Red Line
+2022-02-01,50015HR,44.18,Cleveland Red Line
+2022-03-01,50015HR,45.34,Cleveland Red Line
+2022-04-01,50015HR,46.15,Cleveland Red Line
+2022-05-01,50015HR,46.57,Cleveland Red Line
+2022-06-01,50015HR,46.56,Cleveland Red Line
+2022-07-01,50015HR,46.98,Cleveland Red Line
+2022-08-01,50015HR,47.65,Cleveland Red Line
+2022-09-01,50015HR,48.24,Cleveland Red Line
+2022-10-01,50015HR,48.88,Cleveland Red Line
+2022-11-01,50015HR,49.14,Cleveland Red Line
+2022-12-01,50015HR,49.56,Cleveland Red Line
+2023-01-01,50015HR,50.74,Cleveland Red Line
+2023-02-01,50015HR,51.91,Cleveland Red Line
+2023-03-01,50015HR,53.08,Cleveland Red Line
+2023-04-01,50015HR,52.94,Cleveland Red Line
+2023-05-01,50015HR,54.75,Cleveland Red Line
+2023-06-01,50015HR,56.19,Cleveland Red Line
+2023-07-01,50015HR,56.9,Cleveland Red Line
+2023-08-01,50015HR,57.98,Cleveland Red Line
+2023-09-01,50015HR,58.58,Cleveland Red Line
+2023-10-01,50015HR,59.19,Cleveland Red Line
+2023-11-01,50015HR,60.14,Cleveland Red Line
+2023-12-01,50015HR,61.28,Cleveland Red Line
+2024-01-01,50015HR,60.78,Cleveland Red Line
+2024-02-01,50015HR,60.21,Cleveland Red Line
+2024-03-01,50015HR,59.28,Cleveland Red Line
+2024-04-01,50015HR,60.2,Cleveland Red Line
+2024-05-01,50015HR,59.5,Cleveland Red Line
+2024-06-01,50015HR,58.55,Cleveland Red Line
+2024-07-01,50015HR,58.29,Cleveland Red Line
+2024-08-01,50015HR,57.39,Cleveland Red Line
+2024-09-01,50015HR,57.0,Cleveland Red Line
+2024-10-01,50015HR,56.76,Cleveland Red Line
+2024-11-01,50015HR,56.2,Cleveland Red Line
+2024-12-01,50015HR,55.62,Cleveland Red Line
+2025-01-01,50015HR,55.64,Cleveland Red Line
+2025-02-01,50015HR,55.58,Cleveland Red Line
+2025-03-01,50015HR,55.4,Cleveland Red Line
+2025-04-01,50015HR,55.1,Cleveland Red Line
+2025-05-01,50015HR,54.58,Cleveland Red Line
+2025-06-01,50015HR,55.02,Cleveland Red Line
+2025-07-01,50015HR,52.97,Cleveland Red Line
+2025-08-01,50015HR,52.89,Cleveland Red Line
+2025-09-01,50015HR,52.82,Cleveland Red Line
+2025-10-01,50015HR,52.16,Cleveland Red Line
+2025-11-01,50015HR,51.45,Cleveland Red Line
+2025-12-01,50015HR,50.48,Cleveland Red Line
+2026-01-01,50015HR,49.34,Cleveland Red Line
+2026-02-01,50015HR,48.47,Cleveland Red Line
+2026-03-01,50015HR,47.89,Cleveland Red Line
+2026-04-01,50015HR,47.73,Cleveland Red Line
+2026-05-01,50015HR,48.4,Cleveland Red Line
+2026-06-01,50015HR,48.58,Cleveland Red Line
+2026-07-01,50015HR,50.44,Cleveland Red Line
+2026-08-01,50015HR,50.32,Cleveland Red Line
+2026-09-01,50015HR,50.24,Cleveland Red Line
+2026-10-01,50015HR,50.58,Cleveland Red Line
+2019-12-01,50066HR,100.0,Chicago ‘L’
+2020-01-01,50066HR,100.51,Chicago ‘L’
+2020-02-01,50066HR,100.48,Chicago ‘L’
+2020-03-01,50066HR,96.72,Chicago ‘L’
+2020-04-01,50066HR,89.34,Chicago ‘L’
+2020-05-01,50066HR,81.57,Chicago ‘L’
+2020-06-01,50066HR,74.33,Chicago ‘L’
+2020-07-01,50066HR,67.53,Chicago ‘L’
+2020-08-01,50066HR,60.59,Chicago ‘L’
+2020-09-01,50066HR,53.9,Chicago ‘L’
+2020-10-01,50066HR,46.66,Chicago ‘L’
+2020-11-01,50066HR,40.41,Chicago ‘L’
+2020-12-01,50066HR,34.81,Chicago ‘L’
+2021-01-01,50066HR,28.61,Chicago ‘L’
+2021-02-01,50066HR,22.82,Chicago ‘L’
+2021-03-01,50066HR,20.5,Chicago ‘L’
+2021-04-01,50066HR,21.75,Chicago ‘L’
+2021-05-01,50066HR,23.35,Chicago ‘L’
+2021-06-01,50066HR,25.09,Chicago ‘L’
+2021-07-01,50066HR,26.8,Chicago ‘L’
+2021-08-01,50066HR,28.54,Chicago ‘L’
+2021-09-01,50066HR,30.57,Chicago ‘L’
+2021-10-01,50066HR,32.53,Chicago ‘L’
+2021-11-01,50066HR,34.45,Chicago ‘L’
+2021-12-01,50066HR,35.99,Chicago ‘L’
+2022-01-01,50066HR,36.95,Chicago ‘L’
+2022-02-01,50066HR,38.29,Chicago ‘L’
+2022-03-01,50066HR,39.99,Chicago ‘L’
+2022-04-01,50066HR,41.51,Chicago ‘L’
+2022-05-01,50066HR,42.97,Chicago ‘L’
+2022-06-01,50066HR,44.18,Chicago ‘L’
+2022-07-01,50066HR,44.81,Chicago ‘L’
+2022-08-01,50066HR,45.54,Chicago ‘L’
+2022-09-01,50066HR,46.09,Chicago ‘L’
+2022-10-01,50066HR,46.66,Chicago ‘L’
+2022-11-01,50066HR,47.05,Chicago ‘L’
+2022-12-01,50066HR,47.39,Chicago ‘L’
+2023-01-01,50066HR,48.5,Chicago ‘L’
+2023-02-01,50066HR,49.04,Chicago ‘L’
+2023-03-01,50066HR,49.48,Chicago ‘L’
+2023-04-01,50066HR,49.87,Chicago ‘L’
+2023-05-01,50066HR,50.44,Chicago ‘L’
+2023-06-01,50066HR,50.89,Chicago ‘L’
+2023-07-01,50066HR,51.2,Chicago ‘L’
+2023-08-01,50066HR,51.87,Chicago ‘L’
+2023-09-01,50066HR,52.26,Chicago ‘L’
+2023-10-01,50066HR,52.83,Chicago ‘L’
+2023-11-01,50066HR,53.3,Chicago ‘L’
+2023-12-01,50066HR,53.76,Chicago ‘L’
+2024-01-01,50066HR,53.93,Chicago ‘L’
+2024-02-01,50066HR,54.64,Chicago ‘L’
+2024-03-01,50066HR,54.97,Chicago ‘L’
+2024-04-01,50066HR,55.55,Chicago ‘L’
+2024-05-01,50066HR,56.09,Chicago ‘L’
+2024-06-01,50066HR,56.33,Chicago ‘L’
+2024-07-01,50066HR,56.91,Chicago ‘L’
+2024-08-01,50066HR,57.2,Chicago ‘L’
+2024-09-01,50066HR,57.48,Chicago ‘L’
+2024-10-01,50066HR,57.99,Chicago ‘L’
+2024-11-01,50066HR,58.17,Chicago ‘L’
+2024-12-01,50066HR,58.34,Chicago ‘L’
+2025-01-01,50066HR,58.71,Chicago ‘L’
+2025-02-01,50066HR,58.57,Chicago ‘L’
+2025-03-01,50066HR,58.95,Chicago ‘L’
+2025-04-01,50066HR,59.43,Chicago ‘L’
+2025-05-01,50066HR,59.76,Chicago ‘L’
+2025-06-01,50066HR,60.31,Chicago ‘L’
+2025-07-01,50066HR,60.96,Chicago ‘L’
+2025-08-01,50066HR,61.67,Chicago ‘L’
+2025-09-01,50066HR,62.29,Chicago ‘L’
+2025-10-01,50066HR,62.75,Chicago ‘L’
+2025-11-01,50066HR,63.0,Chicago ‘L’
+2025-12-01,50066HR,63.35,Chicago ‘L’
+2026-01-01,50066HR,63.43,Chicago ‘L’
+2026-02-01,50066HR,63.77,Chicago ‘L’
+2026-03-01,50066HR,64.01,Chicago ‘L’
+2026-04-01,50066HR,64.12,Chicago ‘L’
+2026-05-01,50066HR,64.26,Chicago ‘L’
+2026-06-01,50066HR,64.56,Chicago ‘L’
+2026-07-01,50066HR,64.81,Chicago ‘L’
+2026-08-01,50066HR,64.89,Chicago ‘L’
+2026-09-01,50066HR,65.16,Chicago ‘L’
+2026-10-01,50066HR,65.51,Chicago ‘L’
+2019-12-01,50118CR,100.0,Metra (Chicago)
+2020-01-01,50118CR,100.71,Metra (Chicago)
+2020-02-01,50118CR,100.91,Metra (Chicago)
+2020-03-01,50118CR,96.86,Metra (Chicago)
+2020-04-01,50118CR,88.53,Metra (Chicago)
+2020-05-01,50118CR,80.13,Metra (Chicago)
+2020-06-01,50118CR,72.3,Metra (Chicago)
+2020-07-01,50118CR,64.29,Metra (Chicago)
+2020-08-01,50118CR,56.25,Metra (Chicago)
+2020-09-01,50118CR,48.89,Metra (Chicago)
+2020-10-01,50118CR,40.65,Metra (Chicago)
+2020-11-01,50118CR,33.77,Metra (Chicago)
+2020-12-01,50118CR,27.22,Metra (Chicago)
+2021-01-01,50118CR,19.63,Metra (Chicago)
+2021-02-01,50118CR,12.78,Metra (Chicago)
+2021-03-01,50118CR,9.9,Metra (Chicago)
+2021-04-01,50118CR,10.78,Metra (Chicago)
+2021-05-01,50118CR,11.9,Metra (Chicago)
+2021-06-01,50118CR,13.2,Metra (Chicago)
+2021-07-01,50118CR,14.81,Metra (Chicago)
+2021-08-01,50118CR,16.39,Metra (Chicago)
+2021-09-01,50118CR,17.93,Metra (Chicago)
+2021-10-01,50118CR,19.61,Metra (Chicago)
+2021-11-01,50118CR,21.45,Metra (Chicago)
+2021-12-01,50118CR,22.91,Metra (Chicago)
+2022-01-01,50118CR,23.77,Metra (Chicago)
+2022-02-01,50118CR,25.03,Metra (Chicago)
+2022-03-01,50118CR,26.94,Metra (Chicago)
+2022-04-01,50118CR,28.78,Metra (Chicago)
+2022-05-01,50118CR,30.5,Metra (Chicago)
+2022-06-01,50118CR,32.11,Metra (Chicago)
+2022-07-01,50118CR,33.12,Metra (Chicago)
+2022-08-01,50118CR,34.47,Metra (Chicago)
+2022-09-01,50118CR,35.74,Metra (Chicago)
+2022-10-01,50118CR,36.92,Metra (Chicago)
+2022-11-01,50118CR,37.92,Metra (Chicago)
+2022-12-01,50118CR,38.71,Metra (Chicago)
+2023-01-01,50118CR,40.67,Metra (Chicago)
+2023-02-01,50118CR,41.97,Metra (Chicago)
+2023-03-01,50118CR,43.09,Metra (Chicago)
+2023-04-01,50118CR,44.01,Metra (Chicago)
+2023-05-01,50118CR,45.36,Metra (Chicago)
+2023-06-01,50118CR,46.46,Metra (Chicago)
+2023-07-01,50118CR,47.32,Metra (Chicago)
+2023-08-01,50118CR,48.47,Metra (Chicago)
+2023-09-01,50118CR,49.28,Metra (Chicago)
+2023-10-01,50118CR,50.42,Metra (Chicago)
+2023-11-01,50118CR,51.29,Metra (Chicago)
+2023-12-01,50118CR,52.05,Metra (Chicago)
+2024-01-01,50118CR,52.78,Metra (Chicago)
+2024-02-01,50118CR,53.49,Metra (Chicago)
+2024-03-01,50118CR,53.69,Metra (Chicago)
+2024-04-01,50118CR,54.55,Metra (Chicago)
+2024-05-01,50118CR,55.04,Metra (Chicago)
+2024-06-01,50118CR,55.26,Metra (Chicago)
+2024-07-01,50118CR,56.06,Metra (Chicago)
+2024-08-01,50118CR,55.85,Metra (Chicago)
+2024-09-01,50118CR,56.22,Metra (Chicago)
+2024-10-01,50118CR,56.75,Metra (Chicago)
+2024-11-01,50118CR,56.77,Metra (Chicago)
+2024-12-01,50118CR,57.04,Metra (Chicago)
+2025-01-01,50118CR,57.02,Metra (Chicago)
+2025-02-01,50118CR,57.11,Metra (Chicago)
+2025-03-01,50118CR,57.72,Metra (Chicago)
+2025-04-01,50118CR,58.34,Metra (Chicago)
+2025-05-01,50118CR,58.46,Metra (Chicago)
+2025-06-01,50118CR,58.93,Metra (Chicago)
+2025-07-01,50118CR,59.59,Metra (Chicago)
+2025-08-01,50118CR,60.37,Metra (Chicago)
+2025-09-01,50118CR,61.12,Metra (Chicago)
+2025-10-01,50118CR,61.5,Metra (Chicago)
+2025-11-01,50118CR,61.67,Metra (Chicago)
+2025-12-01,50118CR,61.91,Metra (Chicago)
+2026-01-01,50118CR,62.15,Metra (Chicago)
+2026-02-01,50118CR,62.69,Metra (Chicago)
+2026-03-01,50118CR,63.09,Metra (Chicago)
+2026-04-01,50118CR,63.16,Metra (Chicago)
+2026-05-01,50118CR,63.31,Metra (Chicago)
+2026-06-01,50118CR,63.72,Metra (Chicago)
+2026-07-01,50118CR,63.81,Metra (Chicago)
+2026-08-01,50118CR,63.93,Metra (Chicago)
+2026-09-01,50118CR,64.06,Metra (Chicago)
+2026-10-01,50118CR,64.1,Metra (Chicago)
+2019-12-01,80001CR,100.0,FrontRunner (Utah)
+2020-01-01,80001CR,100.22,FrontRunner (Utah)
+2020-02-01,80001CR,100.39,FrontRunner (Utah)
+2020-03-01,80001CR,96.53,FrontRunner (Utah)
+2020-04-01,80001CR,89.38,FrontRunner (Utah)
+2020-05-01,80001CR,82.48,FrontRunner (Utah)
+2020-06-01,80001CR,77.28,FrontRunner (Utah)
+2020-07-01,80001CR,71.26,FrontRunner (Utah)
+2020-08-01,80001CR,64.71,FrontRunner (Utah)
+2020-09-01,80001CR,58.11,FrontRunner (Utah)
+2020-10-01,80001CR,51.03,FrontRunner (Utah)
+2020-11-01,80001CR,44.81,FrontRunner (Utah)
+2020-12-01,80001CR,38.98,FrontRunner (Utah)
+2021-01-01,80001CR,32.53,FrontRunner (Utah)
+2021-02-01,80001CR,26.81,FrontRunner (Utah)
+2021-03-01,80001CR,24.96,FrontRunner (Utah)
+2021-04-01,80001CR,26.44,FrontRunner (Utah)
+2021-05-01,80001CR,27.96,FrontRunner (Utah)
+2021-06-01,80001CR,28.8,FrontRunner (Utah)
+2021-07-01,80001CR,30.36,FrontRunner (Utah)
+2021-08-01,80001CR,32.16,FrontRunner (Utah)
+2021-09-01,80001CR,34.38,FrontRunner (Utah)
+2021-10-01,80001CR,35.98,FrontRunner (Utah)
+2021-11-01,80001CR,38.11,FrontRunner (Utah)
+2021-12-01,80001CR,39.71,FrontRunner (Utah)
+2022-01-01,80001CR,41.04,FrontRunner (Utah)
+2022-02-01,80001CR,43.72,FrontRunner (Utah)
+2022-03-01,80001CR,45.82,FrontRunner (Utah)
+2022-04-01,80001CR,47.81,FrontRunner (Utah)
+2022-05-01,80001CR,49.65,FrontRunner (Utah)
+2022-06-01,80001CR,52.45,FrontRunner (Utah)
+2022-07-01,80001CR,54.16,FrontRunner (Utah)
+2022-08-01,80001CR,56.03,FrontRunner (Utah)
+2022-09-01,80001CR,57.86,FrontRunner (Utah)
+2022-10-01,80001CR,59.74,FrontRunner (Utah)
+2022-11-01,80001CR,60.95,FrontRunner (Utah)
+2022-12-01,80001CR,62.2,FrontRunner (Utah)
+2023-01-01,80001CR,64.0,FrontRunner (Utah)
+2023-02-01,80001CR,64.87,FrontRunner (Utah)
+2023-03-01,80001CR,65.85,FrontRunner (Utah)
+2023-04-01,80001CR,66.59,FrontRunner (Utah)
+2023-05-01,80001CR,67.77,FrontRunner (Utah)
+2023-06-01,80001CR,67.69,FrontRunner (Utah)
+2023-07-01,80001CR,68.0,FrontRunner (Utah)
+2023-08-01,80001CR,68.87,FrontRunner (Utah)
+2023-09-01,80001CR,69.46,FrontRunner (Utah)
+2023-10-01,80001CR,70.42,FrontRunner (Utah)
+2023-11-01,80001CR,71.38,FrontRunner (Utah)
+2023-12-01,80001CR,71.94,FrontRunner (Utah)
+2024-01-01,80001CR,73.0,FrontRunner (Utah)
+2024-02-01,80001CR,73.46,FrontRunner (Utah)
+2024-03-01,80001CR,73.99,FrontRunner (Utah)
+2024-04-01,80001CR,75.11,FrontRunner (Utah)
+2024-05-01,80001CR,76.29,FrontRunner (Utah)
+2024-06-01,80001CR,76.75,FrontRunner (Utah)
+2024-07-01,80001CR,77.68,FrontRunner (Utah)
+2024-08-01,80001CR,77.75,FrontRunner (Utah)
+2024-09-01,80001CR,78.07,FrontRunner (Utah)
+2024-10-01,80001CR,79.0,FrontRunner (Utah)
+2024-11-01,80001CR,79.17,FrontRunner (Utah)
+2024-12-01,80001CR,79.49,FrontRunner (Utah)
+2025-01-01,80001CR,79.67,FrontRunner (Utah)
+2025-02-01,80001CR,79.74,FrontRunner (Utah)
+2025-03-01,80001CR,80.2,FrontRunner (Utah)
+2025-04-01,80001CR,80.53,FrontRunner (Utah)
+2025-05-01,80001CR,80.01,FrontRunner (Utah)
+2025-06-01,80001CR,79.99,FrontRunner (Utah)
+2025-07-01,80001CR,80.26,FrontRunner (Utah)
+2025-08-01,80001CR,79.67,FrontRunner (Utah)
+2025-09-01,80001CR,79.77,FrontRunner (Utah)
+2025-10-01,80001CR,79.6,FrontRunner (Utah)
+2025-11-01,80001CR,79.47,FrontRunner (Utah)
+2025-12-01,80001CR,79.84,FrontRunner (Utah)
+2026-01-01,80001CR,79.9,FrontRunner (Utah)
+2026-02-01,80001CR,79.59,FrontRunner (Utah)
+2026-03-01,80001CR,79.68,FrontRunner (Utah)
+2026-04-01,80001CR,79.53,FrontRunner (Utah)
+2026-05-01,80001CR,82.32,FrontRunner (Utah)
+2026-06-01,80001CR,85.66,FrontRunner (Utah)
+2026-07-01,80001CR,88.78,FrontRunner (Utah)
+2026-08-01,80001CR,92.06,FrontRunner (Utah)
+2026-09-01,80001CR,93.95,FrontRunner (Utah)
+2026-10-01,80001CR,96.05,FrontRunner (Utah)
+2019-12-01,80006CR,100.0,Denver commuter rail
+2020-01-01,80006CR,102.34,Denver commuter rail
+2020-02-01,80006CR,104.36,Denver commuter rail
+2020-03-01,80006CR,101.44,Denver commuter rail
+2020-04-01,80006CR,96.12,Denver commuter rail
+2020-05-01,80006CR,89.71,Denver commuter rail
+2020-06-01,80006CR,83.95,Denver commuter rail
+2020-07-01,80006CR,78.08,Denver commuter rail
+2020-08-01,80006CR,71.75,Denver commuter rail
+2020-09-01,80006CR,66.11,Denver commuter rail
+2020-10-01,80006CR,60.77,Denver commuter rail
+2020-11-01,80006CR,55.87,Denver commuter rail
+2020-12-01,80006CR,51.01,Denver commuter rail
+2021-01-01,80006CR,46.36,Denver commuter rail
+2021-02-01,80006CR,42.05,Denver commuter rail
+2021-03-01,80006CR,42.74,Denver commuter rail
+2021-04-01,80006CR,45.53,Denver commuter rail
+2021-05-01,80006CR,48.08,Denver commuter rail
+2021-06-01,80006CR,50.86,Denver commuter rail
+2021-07-01,80006CR,54.13,Denver commuter rail
+2021-08-01,80006CR,57.22,Denver commuter rail
+2021-09-01,80006CR,60.25,Denver commuter rail
+2021-10-01,80006CR,62.89,Denver commuter rail
+2021-11-01,80006CR,65.51,Denver commuter rail
+2021-12-01,80006CR,67.81,Denver commuter rail
+2022-01-01,80006CR,69.38,Denver commuter rail
+2022-02-01,80006CR,71.27,Denver commuter rail
+2022-03-01,80006CR,73.74,Denver commuter rail
+2022-04-01,80006CR,75.7,Denver commuter rail
+2022-05-01,80006CR,77.4,Denver commuter rail
+2022-06-01,80006CR,78.92,Denver commuter rail
+2022-07-01,80006CR,79.62,Denver commuter rail
+2022-08-01,80006CR,81.44,Denver commuter rail
+2022-09-01,80006CR,81.67,Denver commuter rail
+2022-10-01,80006CR,81.35,Denver commuter rail
+2022-11-01,80006CR,81.4,Denver commuter rail
+2022-12-01,80006CR,81.72,Denver commuter rail
+2023-01-01,80006CR,82.58,Denver commuter rail
+2023-02-01,80006CR,82.93,Denver commuter rail
+2023-03-01,80006CR,82.55,Denver commuter rail
+2023-04-01,80006CR,82.29,Denver commuter rail
+2023-05-01,80006CR,82.68,Denver commuter rail
+2023-06-01,80006CR,82.97,Denver commuter rail
+2023-07-01,80006CR,84.6,Denver commuter rail
+2023-08-01,80006CR,85.24,Denver commuter rail
+2023-09-01,80006CR,85.97,Denver commuter rail
+2023-10-01,80006CR,87.01,Denver commuter rail
+2023-11-01,80006CR,87.68,Denver commuter rail
+2023-12-01,80006CR,88.33,Denver commuter rail
+2024-01-01,80006CR,89.26,Denver commuter rail
+2024-02-01,80006CR,90.14,Denver commuter rail
+2024-03-01,80006CR,90.55,Denver commuter rail
+2024-04-01,80006CR,91.13,Denver commuter rail
+2024-05-01,80006CR,91.43,Denver commuter rail
+2024-06-01,80006CR,90.99,Denver commuter rail
+2024-07-01,80006CR,89.32,Denver commuter rail
+2024-08-01,80006CR,87.6,Denver commuter rail
+2024-09-01,80006CR,87.41,Denver commuter rail
+2024-10-01,80006CR,86.89,Denver commuter rail
+2024-11-01,80006CR,86.19,Denver commuter rail
+2024-12-01,80006CR,85.79,Denver commuter rail
+2025-01-01,80006CR,85.0,Denver commuter rail
+2025-02-01,80006CR,83.85,Denver commuter rail
+2025-03-01,80006CR,83.49,Denver commuter rail
+2025-04-01,80006CR,83.51,Denver commuter rail
+2025-05-01,80006CR,82.67,Denver commuter rail
+2025-06-01,80006CR,82.88,Denver commuter rail
+2025-07-01,80006CR,82.79,Denver commuter rail
+2025-08-01,80006CR,84.4,Denver commuter rail
+2025-09-01,80006CR,85.4,Denver commuter rail
+2025-10-01,80006CR,86.75,Denver commuter rail
+2025-11-01,80006CR,88.03,Denver commuter rail
+2025-12-01,80006CR,89.02,Denver commuter rail
+2026-01-01,80006CR,89.93,Denver commuter rail
+2026-02-01,80006CR,91.25,Denver commuter rail
+2026-03-01,80006CR,92.51,Denver commuter rail
+2026-04-01,80006CR,93.55,Denver commuter rail
+2026-05-01,80006CR,94.99,Denver commuter rail
+2026-06-01,80006CR,95.98,Denver commuter rail
+2026-07-01,80006CR,97.13,Denver commuter rail
+2026-08-01,80006CR,97.13,Denver commuter rail
+2026-09-01,80006CR,97.41,Denver commuter rail
+2026-10-01,80006CR,97.62,Denver commuter rail
+2019-12-01,90003HR,100.0,BART
+2020-01-01,90003HR,99.85,BART
+2020-02-01,90003HR,99.91,BART
+2020-03-01,90003HR,94.96,BART
+2020-04-01,90003HR,86.83,BART
+2020-05-01,90003HR,78.77,BART
+2020-06-01,90003HR,71.27,BART
+2020-07-01,90003HR,63.75,BART
+2020-08-01,90003HR,55.97,BART
+2020-09-01,90003HR,48.57,BART
+2020-10-01,90003HR,40.67,BART
+2020-11-01,90003HR,33.92,BART
+2020-12-01,90003HR,27.42,BART
+2021-01-01,90003HR,20.34,BART
+2021-02-01,90003HR,13.64,BART
+2021-03-01,90003HR,11.37,BART
+2021-04-01,90003HR,12.12,BART
+2021-05-01,90003HR,12.93,BART
+2021-06-01,90003HR,13.76,BART
+2021-07-01,90003HR,14.66,BART
+2021-08-01,90003HR,15.79,BART
+2021-09-01,90003HR,17.1,BART
+2021-10-01,90003HR,18.36,BART
+2021-11-01,90003HR,19.68,BART
+2021-12-01,90003HR,20.98,BART
+2022-01-01,90003HR,21.95,BART
+2022-02-01,90003HR,23.16,BART
+2022-03-01,90003HR,24.83,BART
+2022-04-01,90003HR,26.44,BART
+2022-05-01,90003HR,28.04,BART
+2022-06-01,90003HR,29.55,BART
+2022-07-01,90003HR,30.58,BART
+2022-08-01,90003HR,31.83,BART
+2022-09-01,90003HR,33.01,BART
+2022-10-01,90003HR,34.09,BART
+2022-11-01,90003HR,34.86,BART
+2022-12-01,90003HR,35.45,BART
+2023-01-01,90003HR,36.46,BART
+2023-02-01,90003HR,37.32,BART
+2023-03-01,90003HR,37.93,BART
+2023-04-01,90003HR,38.44,BART
+2023-05-01,90003HR,39.01,BART
+2023-06-01,90003HR,39.41,BART
+2023-07-01,90003HR,39.86,BART
+2023-08-01,90003HR,40.38,BART
+2023-09-01,90003HR,40.5,BART
+2023-10-01,90003HR,40.83,BART
+2023-11-01,90003HR,41.14,BART
+2023-12-01,90003HR,41.42,BART
+2024-01-01,90003HR,41.87,BART
+2024-02-01,90003HR,42.22,BART
+2024-03-01,90003HR,42.35,BART
+2024-04-01,90003HR,42.6,BART
+2024-05-01,90003HR,42.83,BART
+2024-06-01,90003HR,42.76,BART
+2024-07-01,90003HR,42.99,BART
+2024-08-01,90003HR,42.96,BART
+2024-09-01,90003HR,43.27,BART
+2024-10-01,90003HR,43.56,BART
+2024-11-01,90003HR,43.5,BART
+2024-12-01,90003HR,43.69,BART
+2025-01-01,90003HR,43.95,BART
+2025-02-01,90003HR,44.05,BART
+2025-03-01,90003HR,44.35,BART
+2025-04-01,90003HR,44.78,BART
+2025-05-01,90003HR,44.99,BART
+2025-06-01,90003HR,45.47,BART
+2025-07-01,90003HR,45.95,BART
+2025-08-01,90003HR,46.37,BART
+2025-09-01,90003HR,46.81,BART
+2025-10-01,90003HR,47.31,BART
+2025-11-01,90003HR,47.75,BART
+2025-12-01,90003HR,48.24,BART
+2026-01-01,90003HR,48.65,BART
+2026-02-01,90003HR,49.14,BART
+2026-03-01,90003HR,49.94,BART
+2026-04-01,90003HR,50.41,BART
+2026-05-01,90003HR,50.92,BART
+2026-06-01,90003HR,51.69,BART
+2026-07-01,90003HR,52.35,BART
+2026-08-01,90003HR,52.95,BART
+2026-09-01,90003HR,53.54,BART
+2026-10-01,90003HR,54.22,BART
+2019-12-01,90134CR,100.0,Caltrain
+2020-01-01,90134CR,100.34,Caltrain
+2020-02-01,90134CR,100.49,Caltrain
+2020-03-01,90134CR,99.63,Caltrain
+2020-04-01,90134CR,92.18,Caltrain
+2020-05-01,90134CR,84.1,Caltrain
+2020-06-01,90134CR,77.3,Caltrain
+2020-07-01,90134CR,70.0,Caltrain
+2020-08-01,90134CR,62.55,Caltrain
+2020-09-01,90134CR,54.58,Caltrain
+2020-10-01,90134CR,44.32,Caltrain
+2020-11-01,90134CR,35.35,Caltrain
+2020-12-01,90134CR,26.81,Caltrain
+2021-01-01,90134CR,18.55,Caltrain
+2021-02-01,90134CR,11.87,Caltrain
+2021-03-01,90134CR,5.45,Caltrain
+2021-04-01,90134CR,5.92,Caltrain
+2021-05-01,90134CR,6.41,Caltrain
+2021-06-01,90134CR,6.87,Caltrain
+2021-07-01,90134CR,7.55,Caltrain
+2021-08-01,90134CR,8.58,Caltrain
+2021-09-01,90134CR,10.27,Caltrain
+2021-10-01,90134CR,11.96,Caltrain
+2021-11-01,90134CR,13.49,Caltrain
+2021-12-01,90134CR,15.1,Caltrain
+2022-01-01,90134CR,16.35,Caltrain
+2022-02-01,90134CR,17.48,Caltrain
+2022-03-01,90134CR,18.41,Caltrain
+2022-04-01,90134CR,19.66,Caltrain
+2022-05-01,90134CR,21.09,Caltrain
+2022-06-01,90134CR,23.01,Caltrain
+2022-07-01,90134CR,24.74,Caltrain
+2022-08-01,90134CR,26.77,Caltrain
+2022-09-01,90134CR,28.12,Caltrain
+2022-10-01,90134CR,29.46,Caltrain
+2022-11-01,90134CR,30.9,Caltrain
+2022-12-01,90134CR,31.81,Caltrain
+2023-01-01,90134CR,33.46,Caltrain
+2023-02-01,90134CR,34.92,Caltrain
+2023-03-01,90134CR,36.86,Caltrain
+2023-04-01,90134CR,37.75,Caltrain
+2023-05-01,90134CR,38.91,Caltrain
+2023-06-01,90134CR,39.79,Caltrain
+2023-07-01,90134CR,40.53,Caltrain
+2023-08-01,90134CR,40.22,Caltrain
+2023-09-01,90134CR,40.34,Caltrain
+2023-10-01,90134CR,40.57,Caltrain
+2023-11-01,90134CR,40.86,Caltrain
+2023-12-01,90134CR,41.2,Caltrain
+2024-01-01,90134CR,41.44,Caltrain
+2024-02-01,90134CR,41.64,Caltrain
+2024-03-01,90134CR,41.63,Caltrain
+2024-04-01,90134CR,41.92,Caltrain
+2024-05-01,90134CR,42.12,Caltrain
+2024-06-01,90134CR,42.02,Caltrain
+2024-07-01,90134CR,42.73,Caltrain
+2024-08-01,90134CR,44.08,Caltrain
+2024-09-01,90134CR,45.29,Caltrain
+2024-10-01,90134CR,48.46,Caltrain
+2024-11-01,90134CR,49.64,Caltrain
+2024-12-01,90134CR,51.12,Caltrain
+2025-01-01,90134CR,52.2,Caltrain
+2025-02-01,90134CR,53.2,Caltrain
+2025-03-01,90134CR,54.8,Caltrain
+2025-04-01,90134CR,57.26,Caltrain
+2025-05-01,90134CR,59.47,Caltrain
+2025-06-01,90134CR,62.49,Caltrain
+2025-07-01,90134CR,64.75,Caltrain
+2025-08-01,90134CR,66.97,Caltrain
+2025-09-01,90134CR,69.24,Caltrain
+2025-10-01,90134CR,69.79,Caltrain
+2025-11-01,90134CR,71.57,Caltrain
+2025-12-01,90134CR,73.26,Caltrain
+2026-01-01,90134CR,75.08,Caltrain
+2026-02-01,90134CR,76.51,Caltrain
+2026-03-01,90134CR,77.81,Caltrain
+2026-04-01,90134CR,78.91,Caltrain
+2026-05-01,90134CR,79.88,Caltrain
+2026-06-01,90134CR,80.6,Caltrain
+2026-07-01,90134CR,82.12,Caltrain
+2026-08-01,90134CR,84.19,Caltrain
+2026-09-01,90134CR,87.03,Caltrain
+2026-10-01,90134CR,89.66,Caltrain
+2019-12-01,90151CR,100.0,Metrolink (Los Angeles)
+2020-01-01,90151CR,99.89,Metrolink (Los Angeles)
+2020-02-01,90151CR,100.24,Metrolink (Los Angeles)
+2020-03-01,90151CR,97.58,Metrolink (Los Angeles)
+2020-04-01,90151CR,89.32,Metrolink (Los Angeles)
+2020-05-01,90151CR,81.18,Metrolink (Los Angeles)
+2020-06-01,90151CR,74.03,Metrolink (Los Angeles)
+2020-07-01,90151CR,67.05,Metrolink (Los Angeles)
+2020-08-01,90151CR,59.99,Metrolink (Los Angeles)
+2020-09-01,90151CR,52.87,Metrolink (Los Angeles)
+2020-10-01,90151CR,45.58,Metrolink (Los Angeles)
+2020-11-01,90151CR,38.83,Metrolink (Los Angeles)
+2020-12-01,90151CR,32.37,Metrolink (Los Angeles)
+2021-01-01,90151CR,25.33,Metrolink (Los Angeles)
+2021-02-01,90151CR,18.51,Metrolink (Los Angeles)
+2021-03-01,90151CR,13.9,Metrolink (Los Angeles)
+2021-04-01,90151CR,14.68,Metrolink (Los Angeles)
+2021-05-01,90151CR,15.65,Metrolink (Los Angeles)
+2021-06-01,90151CR,16.63,Metrolink (Los Angeles)
+2021-07-01,90151CR,17.7,Metrolink (Los Angeles)
+2021-08-01,90151CR,18.85,Metrolink (Los Angeles)
+2021-09-01,90151CR,19.97,Metrolink (Los Angeles)
+2021-10-01,90151CR,21.08,Metrolink (Los Angeles)
+2021-11-01,90151CR,22.18,Metrolink (Los Angeles)
+2021-12-01,90151CR,23.12,Metrolink (Los Angeles)
+2022-01-01,90151CR,23.91,Metrolink (Los Angeles)
+2022-02-01,90151CR,24.89,Metrolink (Los Angeles)
+2022-03-01,90151CR,26.22,Metrolink (Los Angeles)
+2022-04-01,90151CR,27.51,Metrolink (Los Angeles)
+2022-05-01,90151CR,28.76,Metrolink (Los Angeles)
+2022-06-01,90151CR,29.7,Metrolink (Los Angeles)
+2022-07-01,90151CR,29.43,Metrolink (Los Angeles)
+2022-08-01,90151CR,29.25,Metrolink (Los Angeles)
+2022-09-01,90151CR,29.12,Metrolink (Los Angeles)
+2022-10-01,90151CR,28.85,Metrolink (Los Angeles)
+2022-11-01,90151CR,28.93,Metrolink (Los Angeles)
+2022-12-01,90151CR,29.03,Metrolink (Los Angeles)
+2023-01-01,90151CR,29.6,Metrolink (Los Angeles)
+2023-02-01,90151CR,29.96,Metrolink (Los Angeles)
+2023-03-01,90151CR,30.02,Metrolink (Los Angeles)
+2023-04-01,90151CR,29.85,Metrolink (Los Angeles)
+2023-05-01,90151CR,29.63,Metrolink (Los Angeles)
+2023-06-01,90151CR,29.3,Metrolink (Los Angeles)
+2023-07-01,90151CR,29.93,Metrolink (Los Angeles)
+2023-08-01,90151CR,30.65,Metrolink (Los Angeles)
+2023-09-01,90151CR,31.28,Metrolink (Los Angeles)
+2023-10-01,90151CR,32.25,Metrolink (Los Angeles)
+2023-11-01,90151CR,32.64,Metrolink (Los Angeles)
+2023-12-01,90151CR,32.64,Metrolink (Los Angeles)
+2024-01-01,90151CR,32.95,Metrolink (Los Angeles)
+2024-02-01,90151CR,33.1,Metrolink (Los Angeles)
+2024-03-01,90151CR,33.22,Metrolink (Los Angeles)
+2024-04-01,90151CR,33.64,Metrolink (Los Angeles)
+2024-05-01,90151CR,34.03,Metrolink (Los Angeles)
+2024-06-01,90151CR,34.19,Metrolink (Los Angeles)
+2024-07-01,90151CR,35.27,Metrolink (Los Angeles)
+2024-08-01,90151CR,36.12,Metrolink (Los Angeles)
+2024-09-01,90151CR,36.96,Metrolink (Los Angeles)
+2024-10-01,90151CR,37.94,Metrolink (Los Angeles)
+2024-11-01,90151CR,38.76,Metrolink (Los Angeles)
+2024-12-01,90151CR,40.0,Metrolink (Los Angeles)
+2025-01-01,90151CR,40.5,Metrolink (Los Angeles)
+2025-02-01,90151CR,41.34,Metrolink (Los Angeles)
+2025-03-01,90151CR,42.32,Metrolink (Los Angeles)
+2025-04-01,90151CR,43.48,Metrolink (Los Angeles)
+2025-05-01,90151CR,44.17,Metrolink (Los Angeles)
+2025-06-01,90151CR,44.85,Metrolink (Los Angeles)
+2025-07-01,90151CR,45.08,Metrolink (Los Angeles)
+2025-08-01,90151CR,45.21,Metrolink (Los Angeles)
+2025-09-01,90151CR,45.55,Metrolink (Los Angeles)
+2025-10-01,90151CR,45.79,Metrolink (Los Angeles)
+2025-11-01,90151CR,45.89,Metrolink (Los Angeles)
+2025-12-01,90151CR,46.04,Metrolink (Los Angeles)
+2026-01-01,90151CR,46.44,Metrolink (Los Angeles)
+2026-02-01,90151CR,46.57,Metrolink (Los Angeles)
+2026-03-01,90151CR,46.71,Metrolink (Los Angeles)
+2026-04-01,90151CR,46.55,Metrolink (Los Angeles)
+2026-05-01,90151CR,46.48,Metrolink (Los Angeles)
+2026-06-01,90151CR,47.06,Metrolink (Los Angeles)
+2026-07-01,90151CR,47.4,Metrolink (Los Angeles)
+2026-08-01,90151CR,47.57,Metrolink (Los Angeles)
+2026-09-01,90151CR,47.7,Metrolink (Los Angeles)
+2026-10-01,90151CR,47.84,Metrolink (Los Angeles)
+2019-12-01,90154HR,100.0,Los Angeles subway
+2020-01-01,90154HR,99.51,Los Angeles subway
+2020-02-01,90154HR,99.36,Los Angeles subway
+2020-03-01,90154HR,95.84,Los Angeles subway
+2020-04-01,90154HR,90.01,Los Angeles subway
+2020-05-01,90154HR,84.59,Los Angeles subway
+2020-06-01,90154HR,80.59,Los Angeles subway
+2020-07-01,90154HR,76.05,Los Angeles subway
+2020-08-01,90154HR,71.47,Los Angeles subway
+2020-09-01,90154HR,67.39,Los Angeles subway
+2020-10-01,90154HR,62.99,Los Angeles subway
+2020-11-01,90154HR,59.11,Los Angeles subway
+2020-12-01,90154HR,54.52,Los Angeles subway
+2021-01-01,90154HR,49.28,Los Angeles subway
+2021-02-01,90154HR,44.47,Los Angeles subway
+2021-03-01,90154HR,43.13,Los Angeles subway
+2021-04-01,90154HR,44.28,Los Angeles subway
+2021-05-01,90154HR,45.09,Los Angeles subway
+2021-06-01,90154HR,45.21,Los Angeles subway
+2021-07-01,90154HR,45.68,Los Angeles subway
+2021-08-01,90154HR,46.45,Los Angeles subway
+2021-09-01,90154HR,47.25,Los Angeles subway
+2021-10-01,90154HR,48.28,Los Angeles subway
+2021-11-01,90154HR,49.45,Los Angeles subway
+2021-12-01,90154HR,51.22,Los Angeles subway
+2022-01-01,90154HR,52.9,Los Angeles subway
+2022-02-01,90154HR,54.47,Los Angeles subway
+2022-03-01,90154HR,56.78,Los Angeles subway
+2022-04-01,90154HR,58.19,Los Angeles subway
+2022-05-01,90154HR,59.29,Los Angeles subway
+2022-06-01,90154HR,60.02,Los Angeles subway
+2022-07-01,90154HR,60.66,Los Angeles subway
+2022-08-01,90154HR,61.29,Los Angeles subway
+2022-09-01,90154HR,61.78,Los Angeles subway
+2022-10-01,90154HR,62.02,Los Angeles subway
+2022-11-01,90154HR,61.95,Los Angeles subway
+2022-12-01,90154HR,61.68,Los Angeles subway
+2023-01-01,90154HR,62.09,Los Angeles subway
+2023-02-01,90154HR,62.63,Los Angeles subway
+2023-03-01,90154HR,62.26,Los Angeles subway
+2023-04-01,90154HR,62.72,Los Angeles subway
+2023-05-01,90154HR,63.57,Los Angeles subway
+2023-06-01,90154HR,64.28,Los Angeles subway
+2023-07-01,90154HR,64.76,Los Angeles subway
+2023-08-01,90154HR,64.95,Los Angeles subway
+2023-09-01,90154HR,64.42,Los Angeles subway
+2023-10-01,90154HR,63.88,Los Angeles subway
+2023-11-01,90154HR,62.92,Los Angeles subway
+2023-12-01,90154HR,62.0,Los Angeles subway
+2024-01-01,90154HR,60.92,Los Angeles subway
+2024-02-01,90154HR,59.78,Los Angeles subway
+2024-03-01,90154HR,58.59,Los Angeles subway
+2024-04-01,90154HR,57.31,Los Angeles subway
+2024-05-01,90154HR,55.84,Los Angeles subway
+2024-06-01,90154HR,54.68,Los Angeles subway
+2024-07-01,90154HR,53.83,Los Angeles subway
+2024-08-01,90154HR,53.14,Los Angeles subway
+2024-09-01,90154HR,53.11,Los Angeles subway
+2024-10-01,90154HR,53.02,Los Angeles subway
+2024-11-01,90154HR,53.43,Los Angeles subway
+2024-12-01,90154HR,53.79,Los Angeles subway
+2025-01-01,90154HR,53.71,Los Angeles subway
+2025-02-01,90154HR,53.59,Los Angeles subway
+2025-03-01,90154HR,53.56,Los Angeles subway
+2025-04-01,90154HR,53.54,Los Angeles subway
+2025-05-01,90154HR,53.32,Los Angeles subway
+2025-06-01,90154HR,52.65,Los Angeles subway
+2025-07-01,90154HR,52.23,Los Angeles subway
+2025-08-01,90154HR,51.82,Los Angeles subway
+2025-09-01,90154HR,51.48,Los Angeles subway
+2025-10-01,90154HR,51.13,Los Angeles subway
+2025-11-01,90154HR,50.44,Los Angeles subway
+2025-12-01,90154HR,50.25,Los Angeles subway
+2026-01-01,90154HR,50.12,Los Angeles subway
+2026-02-01,90154HR,49.81,Los Angeles subway
+2026-03-01,90154HR,49.69,Los Angeles subway
+2026-04-01,90154HR,49.66,Los Angeles subway
+2026-05-01,90154HR,50.22,Los Angeles subway
+2026-06-01,90154HR,51.33,Los Angeles subway
+2026-07-01,90154HR,52.07,Los Angeles subway
+2026-08-01,90154HR,52.87,Los Angeles subway
+2026-09-01,90154HR,53.91,Los Angeles subway
+2026-10-01,90154HR,55.03,Los Angeles subway
