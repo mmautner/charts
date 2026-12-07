@@ -4,3 +4,5 @@ __pycache__/
 *.zip
 CLAUDE.md
 raw/
+.env
+logos/
