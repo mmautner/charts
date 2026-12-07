@@ -1,0 +1,526 @@
+make,model,crashes
+Chevrolet,Silverado,9255
+Chevrolet,Malibu,2893
+Chevrolet,Tahoe,2615
+Chevrolet,Impala,2412
+Chevrolet,Equinox,2300
+Chevrolet,Suburban,1399
+Chevrolet,Cruze,1330
+Chevrolet,Trailblazer,1208
+Chevrolet,GMT-400,1172
+Chevrolet,Camaro,1075
+Chevrolet,Colorado,886
+Chevrolet,Traverse,866
+Chevrolet,Express,818
+Chevrolet,Cobalt,724
+Chevrolet,S-10 Pickup,699
+Chevrolet,Blazer,614
+Chevrolet,Avalanche,524
+Chevrolet,Trax,459
+Chevrolet,Corvette,452
+Chevrolet,HHR,387
+Chevrolet,Sonic,348
+Chevrolet,Cavalier,337
+Chevrolet,Spark,249
+Chevrolet,Monte Carlo,214
+Chevrolet,Aveo,184
+Chevrolet,Astro Van,141
+Chevrolet,Tracker,120
+Chevrolet,C/K Pickup,118
+Chevrolet,Silverado HD,118
+Chevrolet,Uplander,115
+Chevrolet,Captiva Sport,101
+Chevrolet,Venture,87
+Chevrolet,Volt,74
+Chevrolet,Impala Limited,73
+Chevrolet,Lumina,68
+Chevrolet,Silverado LTD,63
+Chevrolet,Malibu Classic,62
+Chevrolet,Caprice,60
+Chevrolet,G-Series,52
+Chevrolet,Unknown,51
+Chevrolet,Malibu Limited,45
+Chevrolet,Silverado LD,42
+Chevrolet,S-10 Blazer,37
+Chevrolet,Geo Prizm,35
+Chevrolet,Bolt EV,33
+Chevrolet,Other,32
+Chevrolet,Cruze Limited,27
+Chevrolet,El Camino,22
+Chevrolet,Caprice Police Vehicle,16
+Chevrolet,SS,16
+Chevrolet,Nova,13
+Chevrolet,R Conventional,11
+Chevrolet,Bolt EUV,11
+Chevrolet,Corsica,11
+Chevrolet,City Express,8
+Chevrolet,Metro,8
+Chevrolet,SSR,7
+Chevrolet,Celebrity,7
+Chevrolet,V Conventional,6
+Chevrolet,P Truck Forward,5
+Chevrolet,Lumina APV,4
+Chevrolet,P - Series,3
+Chevrolet,T-Series,2
+Chevrolet,Beretta,2
+Chevrolet,Bolt Incomplete,1
+Chevrolet,LUV,1
+Chevrolet,Optra,1
+Chevrolet,Traverse Limited,1
+Ford,F-150,8159
+Ford,F-250,3030
+Ford,Explorer,2723
+Ford,Escape,2458
+Ford,Fusion,2400
+Ford,Focus,2070
+Ford,Mustang,1924
+Ford,Ranger,1884
+Ford,Taurus,1198
+Ford,Edge,1153
+Ford,Expedition,1036
+Ford,Transit,573
+Ford,Crown Victoria,443
+Ford,Fiesta,441
+Ford,F-350,430
+Ford,E-350,355
+Ford,Explorer Sport Trac,283
+Ford,E-250,248
+Ford,Flex,213
+Ford,E-150,199
+Ford,Transit Connect,191
+Ford,Ecosport,183
+Ford,Excursion,138
+Ford,Expedition MAX,133
+Ford,Five Hundred,124
+Ford,Bronco,112
+Ford,Freestyle,90
+Ford,Bronco Sport,90
+Ford,Windstar,88
+Ford,Escort,78
+Ford,C-max,72
+Ford,Freestar,58
+Ford,F-150 Heritage,49
+Ford,Unknown,49
+Ford,Maverick,48
+Ford,Thunderbird,39
+Ford,Other,39
+Ford,Expedition EL,30
+Ford,Taurus X,25
+Ford,F-Super Duty,24
+Ford,Explorer Sport,22
+Ford,ZX2,20
+Ford,Contour,20
+Ford,Mustang Mach-E,16
+Ford,F-100,14
+Ford,Aerostar,11
+Ford,Probe,9
+Ford,Tempo,8
+Ford,LTD,6
+Ford,Festiva,6
+Ford,Bronco II,6
+Ford,Aspire,4
+Ford,Courier,2
+Ford,Fairmont,1
+Ford,F-600,1
+Toyota,Camry,5669
+Toyota,Corolla,4053
+Toyota,Tacoma,2634
+Toyota,RAV4,2295
+Toyota,Tundra,1721
+Toyota,4-Runner,1383
+Toyota,Highlander,1334
+Toyota,Sienna,1103
+Toyota,PRIUS,949
+Toyota,Avalon,825
+Toyota,SCION tC,400
+Toyota,Yaris,358
+Toyota,Sequoia,350
+Toyota,SCION xB,259
+Toyota,Pick-Up,250
+Toyota,Camry Solara,241
+Toyota,Corolla Matrix,209
+Toyota,Venza,185
+Toyota,FJ Cruiser,106
+Toyota,C-HR,95
+Toyota,Prius C,93
+Toyota,Celica,87
+Toyota,Prius V,87
+Toyota,Echo,78
+Toyota,SCION xD,70
+Toyota,SCION xA,69
+Toyota,Yaris iA,62
+Toyota,T100,60
+Toyota,Land Cruiser,55
+Toyota,Prius Prime,50
+Toyota,COROLLA CROSS,37
+Toyota,Scion FR-S,37
+Toyota,Tercel,33
+Toyota,Unknown,26
+Toyota,Scion iA,25
+Toyota,Supra,22
+Toyota,COROLLA iM,20
+Toyota,86,17
+Toyota,Scion iQ,16
+Toyota,MR2,15
+Toyota,Scion iM,15
+Toyota,RAV4 Prime,15
+Toyota,GR86,11
+Toyota,Prius Plug-in,11
+Toyota,Grand Highlander,10
+Toyota,Previa,9
+Toyota,CROWN,8
+Toyota,Other,5
+Toyota,bZ4X,4
+Toyota,Paseo,3
+Toyota,Mirai,2
+Toyota,Van,1
+Toyota,GR COROLLA,1
+Honda,Accord,5845
+Honda,Civic,5098
+Honda,CR-V,2476
+Honda,Pilot,1180
+Honda,Odyssey,1087
+Honda,Fit,390
+Honda,HR-V,359
+Honda,Ridgeline,232
+Honda,Element,174
+Honda,Passport,94
+Honda,Insight,77
+Honda,Crosstour,43
+Honda,Prelude,36
+Honda,Accord Crosstour,31
+Honda,S2000,27
+Honda,Unknown,24
+Honda,CR-Z,18
+Honda,Clarity,13
+Honda,del Sol,11
+Honda,Civic Type R,10
+Honda,CIVIC SI,6
+Honda,Other,1
+Honda,Honda Utility Vehicle,1
+Honda,FCX Clarity,1
+Nissan,Altima,4206
+Nissan,Sentra,2228
+Nissan,Rogue,1914
+Nissan,Maxima,1058
+Nissan,Frontier,1053
+Nissan,Versa,1040
+Nissan,Pathfinder,799
+Nissan,Murano,714
+Nissan,Titan,593
+Nissan,Xterra,366
+Nissan,Armada,314
+Nissan,Rogue Sport,248
+Nissan,Kicks,202
+Nissan,Versa Note,177
+Nissan,Pickup,174
+Nissan,350Z,170
+Nissan,Juke,151
+Nissan,Quest,136
+Nissan,370Z,93
+Nissan,NV,92
+Nissan,NV200,78
+Nissan,Cube,55
+Nissan,Rogue Select,45
+Nissan,Leaf,25
+Nissan,300ZX,15
+Nissan,240SX,13
+Nissan,Unknown,13
+Nissan,200SX,8
+Nissan,GT-R,8
+Nissan,ARIYA,6
+Nissan,Other,4
+Nissan,NX/Sentra,4
+Nissan,NV3500,2
+Nissan,Sentra Classic,1
+Nissan,Stanza,1
+Nissan,Van,1
+Dodge,Ram,3406
+Dodge,Charger,1889
+Dodge,Durango,1055
+Dodge,Grand Caravan,983
+Dodge,Challenger,911
+Dodge,Journey,845
+Dodge,Dakota,785
+Dodge,Caravan/Grand Caravan,571
+Dodge,Avenger,405
+Dodge,Dart,301
+Dodge,Caliber,233
+Dodge,Nitro,155
+Dodge,Neon,143
+Dodge,Stratus,82
+Dodge,Magnum,67
+Dodge,Ram Van,67
+Dodge,W-Series,40
+Dodge,Caravan,29
+Dodge,Ram Wagon,26
+Dodge,Intrepid,26
+Dodge,D-Series,26
+Dodge,Unknown,20
+Dodge,Viper,14
+Dodge,Sprinter,14
+Dodge,RAM 50,10
+Dodge,Ram Chassis Cab,8
+Dodge,Ramcharger,6
+Dodge,SHADOW,6
+Dodge,Stealth,4
+Dodge,Dynasty,4
+Dodge,Other,3
+Dodge,Spirit,3
+Dodge,Raider,2
+Dodge,ARIES,1
+Dodge,HORNET,1
+Dodge,DIPLOMAT,1
+Dodge,D50,1
+Dodge,Monaco,1
+Jeep,Grand Cherokee,2684
+Jeep,Wrangler,2122
+Jeep,Cherokee,1177
+Jeep,Compass,666
+Jeep,Liberty,662
+Jeep,Patriot,497
+Jeep,Renegade,311
+Jeep,Gladiator,167
+Jeep,Commander,114
+Jeep,Wrangler JK,76
+Jeep,Grand Cherokee L,56
+Jeep,Wagoneer,33
+Jeep,Unknown,23
+Jeep,CJ-7,17
+Jeep,Grand Wagoneer,11
+Jeep,CJ-5,7
+Jeep,Comanche,5
+Jeep,Other,4
+Jeep,Wagoneer L,2
+Jeep,CJ-8 Scrambler,2
+Jeep,Grand Wagoneer L,1
+GMC,Sierra,3739
+GMC,Yukon,1042
+GMC,Terrain,761
+GMC,Acadia,760
+GMC,Yukon XL,577
+GMC,Envoy,513
+GMC,Savana,267
+GMC,Canyon,246
+GMC,Sonoma,208
+GMC,Jimmy Utility,103
+GMC,Suburban,66
+GMC,Sierra HD,52
+GMC,Safari,36
+GMC,Sierra Limited,35
+GMC,C/K Pickup,23
+GMC,Rally,11
+GMC,GMT-400,11
+GMC,S15 Pickup,10
+GMC,Unknown,8
+GMC,R Conventional,5
+GMC,S15 Utility,4
+GMC,V Conventional,3
+GMC,Hummer EV SUV,3
+GMC,Jimmy,2
+GMC,Other,2
+GMC,Vandura,2
+GMC,Caballero,1
+GMC,Cutaway Van,1
+Hyundai,Elantra,2244
+Hyundai,Sonata,1988
+Hyundai,Santa Fe,933
+Hyundai,Tucson,709
+Hyundai,Accent,629
+Hyundai,Kona,192
+Hyundai,Veloster,142
+Hyundai,Genesis,138
+Hyundai,Santa Fe Sport,116
+Hyundai,Palisade,111
+Hyundai,Genesis Coupe,89
+Hyundai,Azera,82
+Hyundai,Tiburon,81
+Hyundai,Venue,52
+Hyundai,Ioniq,41
+Hyundai,Veracruz,33
+Hyundai,Elantra GT,31
+Hyundai,SANTA CRUZ,28
+Hyundai,Entourage,19
+Hyundai,XG 350,12
+Hyundai,Elantra Touring,9
+Hyundai,Santa Fe XL,8
+Hyundai,Unknown,6
+Hyundai,Equus,6
+Hyundai,Elantra N,6
+Hyundai,XG350,5
+Hyundai,Kona N,3
+Hyundai,Veloster N,3
+Hyundai,IONIQ 5,3
+Hyundai,XG300,3
+Hyundai,Kona Electric,2
+Hyundai,Ioniq 6,1
+Hyundai,Excel,1
+Hyundai,Other,1
+Kia,Optima,1252
+Kia,Forte,1165
+Kia,Soul,1099
+Kia,Sorento,1026
+Kia,Sportage,682
+Kia,Rio,453
+Kia,Sedona,256
+Kia,Spectra,188
+Kia,K5,168
+Kia,Telluride,114
+Kia,Niro,83
+Kia,Stinger,74
+Kia,Seltos,73
+Kia,Cadenza,43
+Kia,Rondo,36
+Kia,Amanti,26
+Kia,Carnival,18
+Kia,K900,12
+Kia,EV6,12
+Kia,Borrego,11
+Kia,Spectra LD,11
+Kia,Unknown,7
+Kia,Sephia II/Spectra,3
+Kia,Forte Koup,3
+Kia,Sephia,2
+Kia,EV9,2
+Kia,Soul EV,1
+Ram,1500,2693
+Ram,2500,984
+Ram,Promaster 2500,86
+Ram,Promaster 1500,67
+Ram,Promaster 3500,51
+Ram,Promaster City,49
+Ram,Cargo Van,11
+Ram,3500,3
+Chrysler,Town and Country,999
+Chrysler,300,860
+Chrysler,200,663
+Chrysler,Pacifica,421
+Chrysler,PT Cruiser,288
+Chrysler,Sebring,251
+Chrysler,300C,151
+Chrysler,Voyager,70
+Chrysler,Aspen,39
+Chrysler,Concorde,33
+Chrysler,Crossfire,17
+Chrysler,LHS,9
+Chrysler,LeBaron,7
+Chrysler,New Yorker,6
+Chrysler,Cirrus,6
+Chrysler,Grand Voyager,5
+Chrysler,FIFTH AVENUE,3
+Chrysler,Unknown,2
+Chrysler,Conquest,1
+Chrysler,NEWPORT,1
+Chrysler,Concorde/LHS,1
+Chrysler,TC,1
+Subaru,Forester,906
+Subaru,Outback,770
+Subaru,Legacy,564
+Subaru,Impreza,560
+Subaru,Crosstrek,270
+Subaru,WRX,171
+Subaru,XV CrossTrek,78
+Subaru,Ascent,69
+Subaru,B9 Tribeca,44
+Subaru,BRZ,34
+Subaru,Baja,15
+Subaru,Unknown,5
+Subaru,Solterra,2
+Subaru,GL,1
+Subaru,SVX,1
+Buick,LeSabre,537
+Buick,LaCrosse,521
+Buick,Enclave,434
+Buick,Encore,370
+Buick,Century,329
+Buick,Regal,273
+Buick,Lucerne,257
+Buick,Verano,152
+Buick,Envision,133
+Buick,Park Avenue,130
+Buick,Rendezvous,128
+Buick,Encore GX,87
+Buick,Rainier,43
+Buick,Roadmaster,22
+Buick,Terraza,15
+Buick,Riviera,14
+Buick,Skylark,14
+Buick,Cascada,11
+Buick,Envista,8
+Buick,Electra,7
+Buick,Unknown,6
+Buick,Reatta,2
+Buick,Regal TourX,2
+Volkswagen,Jetta,1198
+Volkswagen,Passat,611
+Volkswagen,Tiguan,342
+Volkswagen,Beetle,242
+Volkswagen,Atlas,114
+Volkswagen,Golf,105
+Volkswagen,GTI,92
+Volkswagen,Golf GTI,59
+Volkswagen,Touareg,49
+Volkswagen,Rabbit,39
+Volkswagen,Jetta SportWagen,30
+Volkswagen,Eos,29
+Volkswagen,Taos,27
+Volkswagen,Atlas Cross Sport,26
+Volkswagen,Routan,25
+Volkswagen,Golf R,24
+Volkswagen,CC,19
+Volkswagen,Golf SportWagen,16
+Volkswagen,Golf Alltrack,15
+Volkswagen,Tiguan 4Motion,13
+Volkswagen,ID.4,11
+Volkswagen,Jetta Wagon,11
+Volkswagen,Cabrio,10
+Volkswagen,Atlas 4Motion,10
+Volkswagen,Unknown,9
+Volkswagen,Atlas Cross Sport 4Motion,9
+Volkswagen,Vanagon,7
+Volkswagen,Arteon,7
+Volkswagen,Jetta GLI,5
+Volkswagen,CABRIOLET,5
+Volkswagen,Taos 4Motion,4
+Volkswagen,e-Golf,4
+Volkswagen,R32,3
+Volkswagen,Other,2
+Volkswagen,KOMBI,2
+Volkswagen,Arteon 4Motion,2
+Volkswagen,Tiguan Limited,2
+Volkswagen,EuroVan,2
+Volkswagen,Scirocco,1
+Volkswagen,GLI,1
+Tesla,Model 3,308
+Tesla,Model Y,182
+Tesla,Model S,87
+Tesla,Model X,48
+Tesla,Cybertruck,2
+Tesla,Other,1
+Tesla,Unknown,1
+Porsche,Cayenne,91
+Porsche,911,67
+Porsche,Macan,48
+Porsche,Boxster,23
+Porsche,Panamera,18
+Porsche,Cayman,10
+Porsche,Taycan,4
+Porsche,718,3
+Porsche,718 Cayman,2
+Porsche,944,2
+Porsche,Unknown,2
+Porsche,718 Boxster,1
+Porsche,718 Boxster Spyder,1
+Porsche,911 Dakar,1
+Porsche,928,1
+Lamborghini,Huracan,7
+Lamborghini,URUS,7
+Lamborghini,Gallardo,3
+Ferrari,458 Spider,2
+Ferrari,California T,2
+Ferrari,328 GTS,1
+Ferrari,360 Spider,1
+Ferrari,456 GT,1
+Ferrari,812 Superfast,1
+Ferrari,F430 Coupe,1
+Ferrari,F8 Tributo,1

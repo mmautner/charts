@@ -1,0 +1,31 @@
+year,model,crashes,deaths,vehicles
+2020,Model 3,17,19,17
+2020,Model S,7,9,7
+2020,Model X,5,5,5
+2020,Model Y,2,2,2
+2021,Model 3,35,45,35
+2021,Model S,16,20,16
+2021,Model X,6,7,6
+2021,Model Y,15,18,15
+2022,Model 3,72,82,72
+2022,Model S,23,29,23
+2022,Model X,6,7,6
+2022,Model Y,33,36,33
+2022,Other,1,1,1
+2022,Unknown,1,1,1
+2023,Model 3,87,101,87
+2023,Model S,19,20,19
+2023,Model X,16,25,16
+2023,Model Y,64,83,64
+2024,Cybertruck,2,4,2
+2024,Model 3,97,114,97
+2024,Model S,22,30,22
+2024,Model X,15,16,15
+2024,Model Y,68,76,70
+all,Cybertruck,2,4,2
+all,Model 3,308,361,308
+all,Model S,87,108,87
+all,Model X,48,60,48
+all,Model Y,182,215,184
+all,Other,1,1,1
+all,Unknown,1,1,1
