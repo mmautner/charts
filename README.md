@@ -25,6 +25,7 @@ Each folder is one post. `style.py` holds the shared look.
 | [In the US, trains carry freight. In Japan, they carry people.](https://maxmautner.com/rail-freight) | [`2026-11-24-rail-freight`](2026-11-24-rail-freight) |
 | [Darkness kills pedestrians](https://maxmautner.com/after-dark) | [`2026-11-28-after-dark`](2026-11-28-after-dark) |
 | [Increase service, increase ridership](https://maxmautner.com/more-trains) | [`2026-12-04-caltrain-more-trains`](2026-12-04-caltrain-more-trains) |
+| [Headlines pick which cars look dangerous](https://maxmautner.com/crash-headlines) | [`2026-12-05-crash-headlines`](2026-12-05-crash-headlines) |
 
 ## Running a post's charts
 
