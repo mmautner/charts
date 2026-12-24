@@ -1,0 +1,6 @@
+neighborhood,borough,open_street,comparison_street,open_street_change_pct,comparison_change_pct,borough_change_pct
+Astoria,Queens,"Ditmars Boulevard, 33rd to 36th streets","Ditmars Avenue, 28th to 33rd streets",44,-7,6
+Park Slope,Brooklyn,"5th Avenue, Union to 4th streets","7th Avenue, Union to 4th streets",26,-17,6
+Prospect Heights,Brooklyn,"Vanderbilt Avenue, Atlantic Avenue to Park Place","Flatbush Avenue, Dean Street to 8th Avenue",20,-40,6
+Koreatown,Manhattan,"East 32nd Street, Broadway to Madison Avenue","West 36th Street, 6th to Madison avenues",15,-49,-22
+Chinatown,Manhattan,"Pell Street, Bowery to Mott Street, and Doyers Street, Pell Street to Bowery","Bowery, Grand Street to Chatham Square",-8,-31,-22

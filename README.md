@@ -7,6 +7,7 @@ Each folder is one post. `style.py` holds the shared look.
 
 | Post | Folder |
 |---|---|
+| [What Happens to Business When You Close a Street to Cars](https://maxmautner.com/2026/02/22/pedestrianization.html) | [`2026-02-23-pedestrianization`](2026-02-23-pedestrianization) |
 | [When we talk about traffic violence](https://maxmautner.com/crashes) | [`2026-09-28-traffic-violence`](2026-09-28-traffic-violence) |
 | [California chose its housing shortage](https://maxmautner.com/infill) | [`2026-09-29-sprawl-infill`](2026-09-29-sprawl-infill) |
 | [1 in 4 new California homes is in someone's backyard](https://maxmautner.com/adus) | [`2026-10-02-backyard-homes`](2026-10-02-backyard-homes) |
