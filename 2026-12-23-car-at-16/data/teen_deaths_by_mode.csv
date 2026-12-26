@@ -1,0 +1,7 @@
+mode,deaths,n_trips,bn_miles_per_year,miles_se,deaths_per_100m_miles,rate_se,moe90
+"car, truck or SUV",3362,12580,58.540,5.180,1.149,0.104,0.170
+"driving a car, truck or SUV",1807,5783,16.413,1.212,2.202,0.171,0.281
+walking,391,1419,1.919,0.829,4.076,1.773,2.916
+biking,97,154,0.138,0.033,14.086,3.700,6.086
+walking or biking,488,1573,2.056,0.828,4.747,1.922,3.162
+other,309,1582,20.806,5.650,0.297,0.082,0.136

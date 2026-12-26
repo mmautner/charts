@@ -1,0 +1,7 @@
+group,n_parents,minutes_per_day,se,moe90
+youngest 5-11,14101.000,15.919,0.637,1.048
+youngest 12-15,8025.000,15.196,0.426,0.701
+"youngest 16-17, licensed",2663.000,6.966,0.878,1.445
+"youngest 16-17, unlicensed",1347.000,10.506,2.156,3.547
+12-15 minus 16-17 licensed,,8.230,0.974,1.602
+16-17 unlicensed minus licensed,,3.540,1.943,3.196
