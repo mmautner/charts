@@ -27,6 +27,7 @@ Each folder is one post. `style.py` holds the shared look.
 | [Darkness kills pedestrians](https://maxmautner.com/after-dark) | [`2026-11-28-after-dark`](2026-11-28-after-dark) |
 | [Increase service, increase ridership](https://maxmautner.com/more-trains) | [`2026-12-04-caltrain-more-trains`](2026-12-04-caltrain-more-trains) |
 | [Headlines pick which cars look dangerous](https://maxmautner.com/crash-headlines) | [`2026-12-05-crash-headlines`](2026-12-05-crash-headlines) |
+| [Who gets a car at 16?](https://maxmautner.com/car-at-16) | [`2026-12-23-car-at-16`](2026-12-23-car-at-16) |
 
 ## Running a post's charts
 
